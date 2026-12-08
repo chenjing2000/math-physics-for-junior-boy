@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=1.25cm,y=.115cm]
+  \fill[BookBlue!5] (0,-34) rectangle (1,34);
+  \draw[gray!65,-{Stealth}] (-6.6,0)--(2.1,0) node[right,font=\small] {实部};
+  \draw[gray!65,-{Stealth}] (0,-35)--(0,35) node[above,font=\small] {虚部};
+  \draw[BookBlue,dashed,thick] (.5,-34)--(.5,34);
+  \draw[gray,dotted] (1,-34)--(1,34);
+  \foreach \x in {-6,-4,-2,1}{
+    \draw (\x,-.7)--(\x,.7) node[below=2pt,font=\scriptsize] {$\x$};
+  }
+  \node[font=\scriptsize,anchor=north east] at (0,-1) {$0$};
+  \node[font=\scriptsize,BookBlue,anchor=west] at (.6,33) {临界线 $\operatorname{Re}(s)=1/2$};
+  \foreach \x in {-6,-4,-2}{\fill[gray] (\x,0) circle (2.3pt);}
+  \foreach \y in {14.1347,21.0220,25.0109,30.4249}{
+    \fill[BookBlue] (.5,\y) circle (2.3pt);
+    \fill[BookBlue] (.5,-\y) circle (2.3pt);
+  }
+  \node[font=\small,gray,anchor=north] at (-4,-4) {平凡零点};
+  \node[font=\small,BookBlue,anchor=east] at (-.2,22) {非平凡零点};
+\end{tikzpicture}

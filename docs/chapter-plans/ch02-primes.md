@@ -24,7 +24,7 @@
 
 ## 当前状态基线
 
-素数定理已证明；黎曼猜想仍未证明。哥德巴赫猜想仅作为相关问题短栏，不在本章展开完整历史。
+素数定理已证明；2026-11-20 宣布黎曼猜想形式化证明并有独立机器核验记录，CMI 2026-12-04 声明强调后续理解和评价。哥德巴赫猜想仅作为相关问题短栏，不在本章展开完整历史。
 
 **核查要求：** 上述状态是选题阶段的写作基线，不是最终出版表述。正式撰写时必须重新查阅权威资料，记录核查日期，并区分定理证明、实验观测、理论解释和开放问题。
 
@@ -39,3 +39,19 @@
 ## 章节写作建议
 
 建议篇幅：10—12 页。篇幅可根据样章阅读测试和内容需要调整。建议按“问题入口—历史背景—学者接力—难点解释—关键突破—当前进展—开放思考”的逻辑组织。
+
+## 样章实现与资料核查（2026-12-09）
+
+- 欧几里得《几何原本》IX.20：https://www.euclids-elements.org/elements/books/bookIX/propositions/propIX20/
+- 数论历史： https://mathshistory.st-andrews.ac.uk/HistTopics/Prime_numbers/
+- 黎曼 1859 手稿： https://www.claymath.org/collections/riemanns-1859-manuscript/
+- 函数与零点： https://dlmf.nist.gov/25.2 、 https://dlmf.nist.gov/25.10
+- 2021 年严格有限范围计算： https://doi.org/10.1112/blms.12460
+- 2026 年形式化证明核验记录： https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/
+- CMI 2026-12-04 声明： https://www.claymath.org/news/millennium-prize-problems-update/
+- 大奖规则： https://www.claymath.org/millennium-problems/rules/
+- 三元哥德巴赫： https://arxiv.org/abs/1312.7748
+
+将机器核验与数学界理解、广泛接受、正式授奖区分开。正式出版前再次核查，不将 2021 年结果称为最新计算纪录。2026 年证明的技术路线暂不讲解，避免在理解与研究仍在推进的阶段给出不准确的解释。
+
+已完成样章第一稿、5 幅矢量图及 BibLaTeX 条目。艺术插画、实机编译、实际页数和试读尚待验收。读者延伸阅读优先推荐 MacTutor 质数史（英文，适合在教师帮助下阅读）及 CMI 黎曼手稿（有数学兴趣的读者可选读）；DLMF 和论文供进阶参考。
