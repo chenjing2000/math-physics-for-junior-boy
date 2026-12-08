@@ -1,0 +1,58 @@
+% XeLaTeX 专用字体与宏包设置。
+\usepackage{fontspec}
+\usepackage{xeCJK}
+
+\setmainfont{Source Serif 4}[Ligatures=TeX]
+\setsansfont{Source Sans 3}[Ligatures=TeX]
+\setmonofont{JetBrains Mono}
+\setCJKmainfont{Source Han Serif SC}
+\setCJKsansfont{Source Han Sans SC}
+\setCJKmonofont{Source Han Sans SC}
+
+\usepackage{amsmath}
+\usepackage{mathtools}
+\usepackage{unicode-math}
+\setmathfont{STIX Two Math}
+
+\usepackage[dvipsnames,svgnames]{xcolor}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{siunitx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.pathreplacing,patterns}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[most]{tcolorbox}
+\usepackage{caption}
+\usepackage{csquotes}
+\usepackage{xurl}
+
+\usepackage[
+  backend=biber,
+  style=authoryear,
+  sorting=nyt,
+  maxcitenames=2,
+  maxbibnames=99,
+  giveninits=true
+]{biblatex}
+\addbibresource{bibliography/references.bib}
+
+\usepackage{hyperref}
+\hypersetup{
+  unicode=true,
+  colorlinks=true,
+  linkcolor=MidnightBlue,
+  citecolor=DarkGreen,
+  urlcolor=MidnightBlue,
+  pdftitle={从一个问题开始：数学与物理的探索之旅}
+}
+\usepackage[nameinlink,noabbrev]{cleveref}
+
+% 每章在自己的 refsection 中调用此命令输出参考资料与延伸阅读。
+\newcommand{\chapterreferences}{%
+  \printbibliography[heading=subbibliography,title={参考资料与延伸阅读}]%
+}

@@ -1,0 +1,36 @@
+% 全书统一的提示框。正文只调用环境，不在章节内单独设置颜色和边框。
+\definecolor{BookBlue}{HTML}{244A73}
+\definecolor{BookTeal}{HTML}{287A78}
+\definecolor{BookGold}{HTML}{A87928}
+\definecolor{BookGray}{HTML}{59636E}
+
+\newtcolorbox{storybox}[1][]{
+  enhanced,breakable,colback=BookBlue!4,colframe=BookBlue!55,
+  boxrule=0.55pt,arc=1.2mm,left=3mm,right=3mm,top=2mm,bottom=2mm,
+  title=从一个问题开始,fonttitle=\bfseries,#1
+}
+\newtcolorbox{conceptbox}[1][]{
+  enhanced,breakable,colback=BookTeal!4,colframe=BookTeal!55,
+  boxrule=0.5pt,arc=1.2mm,left=3mm,right=3mm,top=2mm,bottom=2mm,
+  title=概念解释,fonttitle=\bfseries,#1
+}
+\newtcolorbox{historybox}[1][]{
+  enhanced,breakable,colback=BookGray!5,colframe=BookGray!45,
+  boxrule=0.5pt,arc=1.2mm,left=3mm,right=3mm,top=2mm,bottom=2mm,
+  title=历史上的探索,fonttitle=\bfseries,#1
+}
+\newtcolorbox{thinkbox}[1][]{
+  enhanced,breakable,colback=BookGold!6,colframe=BookGold!60,
+  boxrule=0.5pt,arc=1.2mm,left=3mm,right=3mm,top=2mm,bottom=2mm,
+  title=想一想,fonttitle=\bfseries,#1
+}
+\newtcolorbox{deepdivebox}[1][]{
+  enhanced,breakable,colback=black!2,colframe=black!35,
+  boxrule=0.5pt,arc=1.2mm,left=3mm,right=3mm,top=2mm,bottom=2mm,
+  title=再深入一步,fonttitle=\bfseries,#1
+}
+\newtcolorbox{statusbox}[1][]{
+  enhanced,breakable,colback=BookTeal!3,colframe=BookTeal!65,
+  boxrule=0.6pt,arc=1.2mm,left=3mm,right=3mm,top=2mm,bottom=2mm,
+  title=今天，我们走到了哪里？,fonttitle=\bfseries,#1
+}

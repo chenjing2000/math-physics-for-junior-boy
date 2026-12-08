@@ -1,17 +1,15 @@
 # 从一个问题开始：数学与物理的探索之旅
 
-面向 10—14 岁读者的数学与物理科学史科普书项目。
+面向 10—14 岁读者的数学与物理科学史科普书项目。全书以重要科学问题的发展历程为主线，讲述问题如何产生、学者如何接力探索、关键思想如何形成，以及今天人类已经知道什么、仍然不知道什么。
 
-本书以重要科学问题的发展历程为主线，讲述问题如何产生、学者如何接力探索、关键思想如何形成，以及今天人类已经知道什么、仍然不知道什么。
+## 已确认的编辑方案
 
-## 编辑定位
-
-- **读者**：约 10—14 岁；以初中知识为基础，适当引入高中和大学层次的思想。
-- **规模**：第一版暂定 15 个专题，目标约 160—220 页。
-- **叙事**：以科学问题的发展历史为主线，兼顾人物、数学/物理解释和现代研究现状。
-- **插图**：科学原理图采用严谨矢量图；历史与概念场景采用艺术插画。
-- **参考资料**：每章末尾列出参考资料与延伸阅读，正文适当标注来源。
-- **排版**：XeLaTeX；中文思源宋体，英文 Source Serif 4，数学字体 STIX Two Math。
+- 读者：10—14 岁；以初中知识为基础，适当引入高中和大学思想。
+- 规模：第一版 15 个专题，目标约 160—220 页。
+- 叙事：科学问题发展史为主线，人物、数学/物理解释和现代研究现状为支撑。
+- 插图：科学原理图采用严谨矢量图；历史与概念场景采用艺术插画。
+- 参考资料：每章末尾列出参考资料与延伸阅读，正文适当标注。
+- 排版：XeLaTeX；中文思源宋体，英文 Source Serif 4，数学字体 STIX Two Math。
 
 ## 目录
 
@@ -38,25 +36,30 @@
 
 ## 项目结构
 
-- `main.tex`：全书唯一编译入口。
-- `config/`：字体、页面、颜色、提示框和排版设置。
-- `chapters/`：每章独立的 LaTeX 正文。
-- `figures/chXX-*/`：每章独立的插图资源目录。
-- `docs/`：编辑方案、章节研究提纲、写作规范和工作流程。
-- `bibliography/references.bib`：全书 BibLaTeX 数据库；参考文献按章节分组打印。
-- `frontmatter/`、`backmatter/`：前言及书末内容。
+- main.tex：全书唯一编译入口。
+- config/：字体、页面、颜色、提示框和排版设置。
+- chapters/：每章独立的 LaTeX 正文。
+- figures/chXX-*/：每章独立的插图资源目录。
+- docs/：编辑方案、逐章研究提纲、写作规范和工作流程。
+- bibliography/references.bib：全书 BibLaTeX 数据库，各章分别输出参考资料。
+- frontmatter/、backmatter/：前言及书末内容。
 
 ## 编译
 
-需要安装 XeLaTeX、Biber，以及下列字体：
+需要安装 XeLaTeX、Biber，以及 Source Han Serif SC、Source Serif 4、Source Han Sans SC、Source Sans 3、STIX Two Math、JetBrains Mono 字体。
 
-- Source Han Serif SC
-- Source Serif 4
-- Source Han Sans SC
-- Source Sans 3
-- STIX Two Math
-- JetBrains Mono
+含参考文献时执行 XeLaTeX → Biber → XeLaTeX → XeLaTeX。具体说明见 docs/LATEX_AND_BUILD.md。
 
-建议使用 XeLaTeX 编译；含有参考文献时执行 XeLaTeX → Biber → XeLaTeX → XeLaTeX。
+当前章节文件是结构骨架，尚不代表正文已经完成。
 
-具体构建说明见 `docs/LATEX_AND_BUILD.md`。当前章节文件是结构骨架，尚不代表正文已经完成。
+## 项目文档
+
+- docs/PROJECT_PLAN.md：总体策划
+- docs/CONTENT_OUTLINE.md：正式目录
+- docs/EDITORIAL_GUIDELINES.md：编辑与写作规范
+- docs/RESEARCH_AND_REFERENCES.md：资料研究与引用规范
+- docs/ILLUSTRATION_GUIDELINES.md：插图规范
+- docs/LATEX_AND_BUILD.md：排版与编译说明
+- docs/WORKFLOW.md：章节制作流程
+- docs/DECISIONS.md：已确认决策
+- docs/chapter-plans/：逐章研究提纲
