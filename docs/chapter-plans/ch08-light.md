@@ -39,3 +39,21 @@
 ## 章节写作建议
 
 建议篇幅：9—11 页。篇幅可根据样章阅读测试和内容需要调整。建议按“问题入口—历史背景—学者接力—难点解释—关键突破—当前进展—开放思考”的逻辑组织。
+
+## 样章研究与实现（2026-12-09）
+
+采用“实验对理论提出挑战”的叙事主线，从光加光为何可能变暗开场，以棱镜、干涉、电磁场、光电效应、单光子干涉等实验串联历史。牛顿微粒模型与现代光子理论不等同；第 8 章只解释光的量子性质，第 10 章承担物质波、量子测量、纠缠等更一般的问题。
+
+已核查的主要参考资料：
+- Georgetown University Library：Capturing Light: A Time Machine from Aristotle to Feynman，https://library.georgetown.edu/exhibition/capturing-light-time-machine-aristotle-feynman
+- MacTutor History of Mathematics：Light through the ages: Ancient Greece to Maxwell，https://mathshistory.st-andrews.ac.uk/HistTopics/Light_1/
+- American Physical Society：This Month in Physics History: Thomas Young and light interference，https://www.aps.org/apsnews/2008/05/this-month-in-physics-history
+- OpenStax：University Physics Volume 3: Young's Double-Slit Interference，https://openstax.org/books/university-physics-volume-3/pages/3-1-youngs-double-slit-interference
+- OpenStax：University Physics Volume 2: Maxwell's Equations and Electromagnetic Waves，https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves
+- OpenStax：University Physics Volume 3: Photoelectric Effect，https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect
+- OpenStax：University Physics Volume 3: Introduction to Photons and Matter Waves，https://openstax.org/books/university-physics-volume-3/pages/6-introduction
+- OpenStax：University Physics Volume 3: The Compton Effect，https://openstax.org/books/university-physics-volume-3/pages/6-3-the-compton-effect
+- National Institute of Standards and Technology：Frequency Conversion Interfaces for Photonic Quantum Systems，https://www.nist.gov/programs-projects/frequency-conversion-interfaces-photonic-quantum-systems
+- OpenStax：University Physics Volume 3: Wave-Particle Duality，https://openstax.org/books/university-physics-volume-3/pages/6-6-wave-particle-duality
+
+图形：一幅艺术插画及五幅科学原理图，全部可编辑，无第三方图片授权依赖。单光子累积图为模型抽样而非观测数据。正文初稿完成，尚待实际编译、视觉审读及试读。

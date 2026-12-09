@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=.95cm,y=1cm,>=Stealth]
+\foreach \off/\col/\lab in {0/red/{低频光：$hf<W$},6/blue/{高频光：$hf>W$}}{
+\begin{scope}[xshift=\off cm]
+\fill[BookGray!17] (.1,.3) rectangle (4.9,1.55);
+\draw[BookGray,thick] (.1,1.55)--(4.9,1.55);
+\foreach \x in {.9,2,3.1,4.2}{
+ \fill[BookTeal] (\x,.8) circle(2.1pt);
+ \node[font=\tiny,below] at (\x,.75) {$-$};
+}
+\draw[\col,thick,->] (.5,3.7)--(2.1,1.6);
+\node[above,font=\small] at (2.5,4) {\lab};
+\node[font=\small] at (2.5,.05) {金属表面};
+\end{scope}}
+\draw[BookGray,dashed] (5.6,0)--(5.6,4.3);
+\draw[BookTeal,->,thick] (8.1,1.65)--(9.5,3.2);
+\fill[BookTeal] (9.5,3.2) circle(2.4pt);
+\node[right,font=\small] at (9.55,3.2) {$e^-$};
+\node[font=\scriptsize] at (2.9,2.1) {无单光子逸出};
+\node[font=\scriptsize] at (9.8,2.25) {$K_{\max}=hf-W$};
+\end{tikzpicture}
