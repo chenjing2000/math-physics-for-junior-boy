@@ -2,19 +2,20 @@
 \usepackage{fontspec}
 \usepackage{xeCJK}
 
-\setmainfont{Source Serif 4}[Ligatures=TeX]
+\setmainfont{Source Serif 4}[Ligatures=TeX,Numbers=Lining]
 \setsansfont{Source Sans 3}[Ligatures=TeX]
 \setmonofont{JetBrains Mono}
-\setCJKmainfont{Source Han Serif SC}
+% 中文正文采用 Windows 宋体；中文粗体使用黑体，不使用合成粗体或斜体。
+\setCJKmainfont{SimSun}[BoldFont={SimHei}]
 \setCJKsansfont{Source Han Sans SC}
 \setCJKmonofont{Source Han Sans SC}
 % fontset=none 时显式定义 ctex 的中文标题字体族。
 \setCJKfamilyfont{zhhei}{Source Han Sans SC}
-\setCJKfamilyfont{zhsong}{Source Han Serif SC}
+\setCJKfamilyfont{zhsong}{SimSun}[BoldFont={SimHei}]
 
 \usepackage{amsmath}
 \usepackage{unicode-math}
-\setmathfont{STIX Two Math}
+\setmathfont{Latin Modern Math}
 
 \usepackage[dvipsnames,svgnames]{xcolor}
 \usepackage{graphicx}

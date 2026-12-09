@@ -15,11 +15,12 @@
 | 参考资料 | 每章末尾列出参考资料与延伸阅读；正文适当标注 |
 | 文档类 | ctexbook |
 | 编译引擎 | XeLaTeX |
-| 中文正文 | Source Han Serif SC（思源宋体） |
-| 英文正文 | Source Serif 4 |
+| 中文正文 | SimSun（Windows 宋体；方案 B 试排） |
+| 英文正文 | Source Serif 4（等高数字） |
+| 中文正文粗体 | SimHei（Windows 黑体） |
 | 中文标题 | Source Han Sans SC（思源黑体） |
 | 英文标题 | Source Sans 3 |
-| 数学字体 | STIX Two Math |
+| 数学字体 | Latin Modern Math（方案 B 试排） |
 | 等宽字体 | JetBrains Mono |
 | 页面 | 170 × 240 mm，单栏 |
 | 章节结构 | 每章一个独立 LaTeX 文件 |

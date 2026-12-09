@@ -4,7 +4,7 @@
 
 - 文档类：ctexbook。
 - 编译引擎：XeLaTeX。
-- 数学：amsmath + unicode-math，数学字体 STIX Two Math；没有实际依赖时不加载 mathtools。
+- 数学：amsmath + unicode-math，数学字体 Latin Modern Math；没有实际依赖时不加载 mathtools。
 - 参考文献：BibLaTeX + Biber。
 - 矢量绘图：TikZ、PGFPlots。
 - 彩色提示框：tcolorbox。
@@ -15,12 +15,15 @@
 
 | 用途 | 字体 |
 |---|---|
-| 中文正文 | Source Han Serif SC（思源宋体） |
-| 英文正文 | Source Serif 4 |
+| 中文正文 | SimSun（Windows 宋体） |
+| 英文正文 | Source Serif 4（Numbers=Lining，等高数字） |
+| 中文正文粗体 | SimHei（Windows 黑体） |
 | 中文标题 | Source Han Sans SC（思源黑体） |
 | 英文标题 | Source Sans 3 |
-| 数学公式 | STIX Two Math |
+| 数学公式 | Latin Modern Math |
 | 等宽文字 | JetBrains Mono |
+
+方案 B 为字体试排配置，待用户检查实际 PDF 后确定。SimSun 和 SimHei 使用 Windows 系统字体；Latin Modern Math 通常由 TeX Live 或 MiKTeX 提供。正文普通数字仍由 Source Serif 4 排印，数学模式数字由 Latin Modern Math 排印，不将正文数字批量改成数学模式。
 
 字体需安装在编译机器上。若 XeLaTeX 报字体不存在，应先检查系统字体名称和安装状态，不要悄悄改用不一致的替代字体。不同操作系统的字体内部 family name 可能不同，必要时在 config/preamble.tex 中统一调整。
 
@@ -36,7 +39,7 @@
 
 - 双面排版允许正文底部高度不同（\raggedbottom），不强制纵向拉伸。
 - 目录只显示篇和章（tocdepth=0），正文小节编号不受影响。
-- 中文正文采用思源宋体常规正体；中文强调按需采用粗体，不使用仿斜体或无原生字形的斜体。英文书名等仍可使用真正的英文斜体。
+- 中文正文采用 SimSun 常规正体；中文粗体显式使用 SimHei，不使用合成粗体、仿斜体或无原生字形的斜体。英文书名等仍可使用真正的英文斜体。
 - 矢量使用 unicode-math 的 \symbf{E} 等数学粗体正体命令，标量仍用数学斜体。
 - 提示框默认允许跨页，首段至少预留四行；已知能够在单页容纳的短框可局部使用 unbreakable。研究现状框不重复小节标题。
 

@@ -9,7 +9,7 @@
 - 叙事：科学问题发展史为主线，人物、数学/物理解释和现代研究现状为支撑。
 - 插图：科学原理图采用严谨矢量图；历史与概念场景采用艺术插画。
 - 参考资料：每章末尾列出参考资料与延伸阅读，正文适当标注。
-- 排版：XeLaTeX；中文思源宋体，英文 Source Serif 4，数学字体 STIX Two Math。
+- 排版：XeLaTeX；中文宋体 SimSun，英文 Source Serif 4（等高数字），数学字体 Latin Modern Math（方案 B 试排）。
 
 ## 目录
 
@@ -46,11 +46,11 @@
 
 ## 编译
 
-需要安装 XeLaTeX、Biber，以及 Source Han Serif SC、Source Serif 4、Source Han Sans SC、Source Sans 3、STIX Two Math、JetBrains Mono 字体。
+需要安装 XeLaTeX、Biber，以及 SimSun（宋体）、SimHei（黑体）、Source Serif 4、Source Han Sans SC、Source Sans 3、Latin Modern Math、JetBrains Mono 字体。SimSun 和 SimHei 使用 Windows 系统字体，Latin Modern Math 通常随 TeX 发行版安装。
 
 含参考文献时执行 XeLaTeX → Biber → XeLaTeX → XeLaTeX。具体说明见 docs/LATEX_AND_BUILD.md。
 
-第 2 章与第 8 章已完成样章初稿，各含 5 幅原创科学原理图与 1 幅历史概念插画；尚未通过正式字体编译及试读验收，其余章节仍为结构骨架。
+第 2 章与第 8 章已完成样章初稿，各含 5 幅原创科学原理图与 1 幅历史概念插画；此前版本已通过用户本机无错误、无警告编译；方案 B 字体试排和试读尚待验收，其余章节仍为结构骨架。
 
 ## 项目文档
 
