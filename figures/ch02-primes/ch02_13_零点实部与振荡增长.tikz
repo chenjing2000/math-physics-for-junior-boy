@@ -1,0 +1,10 @@
+\begin{tikzpicture}
+\begin{axis}[width=.98\linewidth,height=5.6cm,xmin=0,xmax=8,ymin=-.85,ymax=.85,
+xlabel={$u=\ln x$},ylabel={归一化单项},grid=major,grid style={gray!15},tick label style={font=\scriptsize},
+legend style={draw=none,font=\scriptsize,at={(.02,.98)},anchor=north west}]
+\addplot[BookBlue,thick,domain=0:8,samples=501]{(.5*cos(deg(14*x))+14*sin(deg(14*x)))/(.5^2+14^2)};
+\addlegendentry{$\beta=0.5$}
+\addplot[BookGold,thick,domain=0:8,samples=501]{exp(.3*x)*(.8*cos(deg(14*x))+14*sin(deg(14*x)))/(.8^2+14^2)};
+\addlegendentry{$\beta=0.8$（假设）}
+\end{axis}
+\end{tikzpicture}

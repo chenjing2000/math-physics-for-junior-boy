@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=1.58cm,y=.57cm,font=\small]
+\foreach \k/\expr/\lab/\clr in {0/{sin(deg(3*\x))}/{第一种振荡}/BookBlue,1/{.45*sin(deg(11*\x+.8))}/{第二种振荡}/BookGold,2/{sin(deg(3*\x))+.45*sin(deg(11*\x+.8))}/{叠加}/BookTeal}{
+ \begin{scope}[shift={(0,-4*\k)}]
+ \draw[BookGray!50] (0,0)--(6.283185,0);
+ \draw[\clr,thick,domain=0:6.283185,samples=201,smooth,variable=\x] plot (\x,{\expr});
+ \node[anchor=south west,font=\scriptsize] at (0,1.6) {\lab};
+ \end{scope}
+}
+\end{tikzpicture}

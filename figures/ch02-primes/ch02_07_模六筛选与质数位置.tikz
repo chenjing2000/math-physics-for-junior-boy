@@ -1,0 +1,39 @@
+\begin{tikzpicture}[font=\small,x=1.35cm,y=.64cm]
+\foreach \c in {1,2,3,4,5,6}{\pgfmathtruncatemacro{\r}{mod(\c,6)}\node at (\c,0) {余 \r};}
+\node[draw=white,fill=BookBlue!83,text=white,minimum width=1.28cm,minimum height=.58cm] at (1,-1) {7};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (2,-1) {8};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (3,-1) {9};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (4,-1) {10};
+\node[draw=white,fill=BookBlue!83,text=white,minimum width=1.28cm,minimum height=.58cm] at (5,-1) {11};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (6,-1) {12};
+\node[draw=white,fill=BookBlue!83,text=white,minimum width=1.28cm,minimum height=.58cm] at (1,-2) {13};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (2,-2) {14};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (3,-2) {15};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (4,-2) {16};
+\node[draw=white,fill=BookBlue!83,text=white,minimum width=1.28cm,minimum height=.58cm] at (5,-2) {17};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (6,-2) {18};
+\node[draw=white,fill=BookBlue!83,text=white,minimum width=1.28cm,minimum height=.58cm] at (1,-3) {19};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (2,-3) {20};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (3,-3) {21};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (4,-3) {22};
+\node[draw=white,fill=BookBlue!83,text=white,minimum width=1.28cm,minimum height=.58cm] at (5,-3) {23};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (6,-3) {24};
+\node[draw=white,fill=BookGold!25,text=black,minimum width=1.28cm,minimum height=.58cm] at (1,-4) {25};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (2,-4) {26};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (3,-4) {27};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (4,-4) {28};
+\node[draw=white,fill=BookBlue!83,text=white,minimum width=1.28cm,minimum height=.58cm] at (5,-4) {29};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (6,-4) {30};
+\node[draw=white,fill=BookBlue!83,text=white,minimum width=1.28cm,minimum height=.58cm] at (1,-5) {31};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (2,-5) {32};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (3,-5) {33};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (4,-5) {34};
+\node[draw=white,fill=BookGold!25,text=black,minimum width=1.28cm,minimum height=.58cm] at (5,-5) {35};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (6,-5) {36};
+\node[draw=white,fill=BookBlue!83,text=white,minimum width=1.28cm,minimum height=.58cm] at (1,-6) {37};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (2,-6) {38};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (3,-6) {39};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (4,-6) {40};
+\node[draw=white,fill=BookBlue!83,text=white,minimum width=1.28cm,minimum height=.58cm] at (5,-6) {41};
+\node[draw=white,fill=BookGray!12,text=black,minimum width=1.28cm,minimum height=.58cm] at (6,-6) {42};
+\end{tikzpicture}

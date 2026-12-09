@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Stealth,scale=1.65,font=\small]
+\draw[->,BookGray] (-1.6,0)--(1.7,0) node[right]{实部};
+\draw[->,BookGray] (0,-1.6)--(0,1.7) node[above]{虚部};
+\draw[BookGray!45] (0,0) circle(1);
+\foreach \a/\lab/\pos in {0/1/below right,90/i/above right,180/{-1}/above left,270/{-i}/below left}{
+ \draw[->,BookBlue,thick] (0,0)--(\a:1);
+ \fill[BookBlue] (\a:1) circle(.8pt) node[\pos] {$\lab$};
+ \draw[->,BookGold,thick] (\a:1.22) arc[start angle=\a,end angle={\a+82},radius=1.22];
+}
+\draw[->,BookTeal,thick] (0,0)--(36:1) node[above right] {$e^{i\theta}$};
+\draw[BookTeal] (.36,0) arc[start angle=0,end angle=36,radius=.36];
+\node[BookTeal] at (18:.52) {$\theta$};
+\end{tikzpicture}
