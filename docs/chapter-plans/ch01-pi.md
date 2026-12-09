@@ -39,3 +39,42 @@
 ## 章节写作建议
 
 建议篇幅：8—10 页。篇幅可根据样章阅读测试和内容需要调整。建议按“问题入口—历史背景—学者接力—难点解释—关键突破—当前进展—开放思考”的逻辑组织。
+
+## 正文初稿与研究档案（2026-12-09）
+
+本章叙事以“测量—严格夹逼—级数计算—数的本性—现代计算与未知”为线索，兼顾中、希、印和中亚数学史。开篇使用可复现测量建议，不虚构实测数据。正文覆盖 10 节，深层推导集中于深入框。新增 5 幅原理图、1 幅原创概念插画及 12 条参考资料。
+
+| 时期 | 人物/来源 | 关键贡献及限制 |
+|---|---|---|
+| 古代 | 巴比伦、埃及 | 实用近似；埃及面积规则换算为 256/81，不倒置现代符号 |
+| 公元前 3 世纪 | 阿基米德 | 96 边形，223/71 < π < 22/7；现代三角函数数值不冒充原始计算 |
+| 263 年 | 刘徽 | 九章算术注释，内接多边形及面积误差思想；避免将不同史料中的具体边数混同 |
+| 5 世纪 | 祖冲之 | 3.1415926 < π < 3.1415927，355/113 为分数近似而非上界内的精确值；《缀术》失传，不虚构具体算法 |
+| 约 1400 年 | 马达瓦及喀拉拉学派 | 无穷级数；依据后续文献传统归属 |
+| 15 世纪 | 卡希 | 多边形高精度计算 |
+| 17–18 世纪 | 格雷戈里、莱布尼茨、梅钦 | 反正切级数及快速计算 |
+| 1761/1768 | 兰伯特 | 无理性；区分获得结果与发表时间 |
+| 1882 | 林德曼 | 超越性与尺规化圆为方不可能 |
+| 1873 及后续 | 尚克斯 | 707 位公布结果，前 527 位正确 |
+| 2025-11 | StorageReview / Micron | 吉尼斯官方记录页 314 万亿位；记录会变化，采用带日期的案例，不宣称无条件最新 |
+
+### 核查来源及作用
+
+- pi-history：MacTutor History of Mathematics，A history of Pi，https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/
+- pi-mathworld：Eric W. Weisstein，Pi，https://mathworld.wolfram.com/Pi.html
+- pi-liuhui：MacTutor History of Mathematics，Liu Hui，https://mathshistory.st-andrews.ac.uk/Biographies/Liu_Hui/
+- pi-zuchongzhi：MacTutor History of Mathematics，Zu Chongzhi，https://mathshistory.st-andrews.ac.uk/Biographies/Zu_Chongzhi/
+- pi-madhava：MacTutor History of Mathematics，Madhava，https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/
+- pi-lambert：MacTutor History of Mathematics，Johann Heinrich Lambert，https://mathshistory.st-andrews.ac.uk/Biographies/Lambert/
+- pi-lindemann：MacTutor History of Mathematics，Ferdinand von Lindemann，https://mathshistory.st-andrews.ac.uk/Biographies/Lindemann/
+- pi-formulas：Eric W. Weisstein，Pi Formulas，https://mathworld.wolfram.com/PiFormulas.html
+- pi-normal：Eric W. Weisstein，Normal Number，https://mathworld.wolfram.com/NormalNumber.html
+- pi-guinness：Guinness World Records，Most accurate value of pi，https://www.guinnessworldrecords.com/world-records/66179-most-accurate-value-of-pi
+- pi-ycruncher：Alexander J. Yee，Records set by y-cruncher，https://www.numberworld.org/y-cruncher/records.html
+- pi-nasa：NASA/JPL Education，How Many Decimals of Pi Do We Really Need?，https://www.jpl.nasa.gov/edu/news/how-many-decimals-of-pi-do-we-really-need/
+
+吉尼斯新闻页标题出现 340 万亿而正文及独立记录页为 314 万亿，采用独立记录页并与 y-cruncher 记录交叉对照，不引用矛盾标题。NASA 页面 2026-03-04 更新；15 位精度仅用于文中指定导航及理想圆例子。正规性定义及未证状态依据 MathWorld 专题，并明确有限统计结果非证明。全部数学图为现代原创示意，不是古代原始图。正多边形表使用 n sin(π/n)、n tan(π/n)，部分和图按 4Σ(-1)^(k-1)/(2k-1) 计算。
+
+### 验收状态
+
+正文、图形、文献与研究记录已完成初稿；需 Windows 正式字体 XeLaTeX/Biber 完整编译、图文逐页检查、学生试读。参考文献与历史细节出版前再次核查。暂不更新其他章节正文或全局排版配置。

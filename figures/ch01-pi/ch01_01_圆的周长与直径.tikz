@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth]
+\foreach \x/\r/\lab in {0/1/{},5/2/2}{
+  \begin{scope}[shift={(\x,0)}]
+    \fill[BookBlue!5] (0,0) circle (\r);
+    \draw[BookBlue,line width=1.2pt] (0,0) circle (\r);
+    \draw[BookGold,<->,thick] (-\r,0)--(\r,0)
+      node[midway,below=3pt,fill=white,inner sep=1pt] {$\lab d$};
+    \fill[BookGray] (0,0) circle (1.2pt);
+    \node[BookBlue,above] at (0,\r) {周长 $\lab C$};
+  \end{scope}
+}
+\node[font=\small] at (0,-2.6) {原来的圆};
+\node[font=\small] at (5,-2.6) {放大两倍};
+\end{tikzpicture}
