@@ -91,7 +91,8 @@ xelatex main.tex
 - TikZ 原理图可直接写在章节中，也可保存在该章 figures/chNN-*/ 目录中作为独立源文件。
 - 独立图形优先导出为 PDF/SVG 等矢量格式；需要位图时使用足够的分辨率。
 - 正文引用图片时使用相对项目根目录的明确路径。
-- 每幅图都应有 \label，正文使用 \cref 引用。
+- 每幅图都应有 \label，正文使用 \cref 引用。全局 cleveref 将 figure、table 分别命名为“图”“表”。
+- 若图必须位于 tcolorbox 等非浮动环境中，在局部分组内、插图之前调用 \captionsetup{type=figure}，随后使用 \caption 与 \label；不要在图后直接使用 \captionof{figure} 触发 hypcap 锚点警告。不关闭全局 hypcap。
 - 不把临时截图、未核查图片或来源不明图片放入正式正文。
 
 ## 常见问题
