@@ -13,6 +13,8 @@
 
 \usepackage{setspace}
 \setstretch{1.42}
+% 双面排版允许正文底部高度不同，保持自然段落和行间距。
+\raggedbottom
 \setlength{\parindent}{2em}
 \setlength{\parskip}{0.25em}
 \setlength{\emergencystretch}{2em}
@@ -39,6 +41,8 @@
   }
 }
 \setcounter{secnumdepth}{2}
+% 目录显示篇和章，正文仍保留小节编号。
+\setcounter{tocdepth}{0}
 
 \usepackage{fancyhdr}
 \pagestyle{fancy}

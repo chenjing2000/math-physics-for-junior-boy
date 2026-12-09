@@ -4,7 +4,7 @@
 
 - 文档类：ctexbook。
 - 编译引擎：XeLaTeX。
-- 数学字体：unicode-math + STIX Two Math。
+- 数学：amsmath + unicode-math，数学字体 STIX Two Math；没有实际依赖时不加载 mathtools。
 - 参考文献：BibLaTeX + Biber。
 - 矢量绘图：TikZ、PGFPlots。
 - 彩色提示框：tcolorbox。
@@ -33,6 +33,12 @@
 - 双面印刷页边距：内侧 22 mm、外侧 18 mm；上 20 mm、下 22 mm。
 - 正文段首缩进 2 个汉字。
 - 标题、图注、页眉页脚和提示框由 config/ 统一管理。
+
+- 双面排版允许正文底部高度不同（\raggedbottom），不强制纵向拉伸。
+- 目录只显示篇和章（tocdepth=0），正文小节编号不受影响。
+- 中文正文采用思源宋体常规正体；中文强调按需采用粗体，不使用仿斜体或无原生字形的斜体。英文书名等仍可使用真正的英文斜体。
+- 矢量使用 unicode-math 的 \symbf{E} 等数学粗体正体命令，标量仍用数学斜体。
+- 提示框默认允许跨页，首段至少预留四行；已知能够在单页容纳的短框可局部使用 unbreakable。研究现状框不重复小节标题。
 
 这些参数是第一版基线，样章试排后允许基于实际阅读效果调整。
 
@@ -69,9 +75,13 @@ xelatex main.tex
 
 ## 章节参考文献
 
-每个章节在自己的 refsection 中编写，正文使用 \textcite{key} 或 \parencite{key}。章末调用 \chapterreferences。只作为延伸阅读的资料可使用 \nocite{key} 加入本章列表。
+每个章节在自己的 refsection 中编写，正文使用 \textcite{key} 或 \parencite{key}。已有引用或延伸阅读的章节在章末调用 \chapterreferences；未完成且无文献的章节不调用该命令。只作为延伸阅读的资料可使用 \nocite{key} 加入本章列表。
 
 不要在章节中重新加载 BibLaTeX，也不要为每章复制一份独立 .bib 文件。
+
+参考资料采用独立的小字号（\small，约 10 pt）、1.15 倍行距、左对齐及与正文相同的 URL 字体。xurl 在 biblatex 后加载，允许长 URL 自然断行。作者名缩写使用 giveninits=true、uniquename=init。出版年份只取实际 date/year，缺失时显示无日期（n.d.），urldate 仅记录访问日期；不得补造年份。
+
+最终验收以完整 XeLaTeX/Biber 编译日志和 PDF 为准：无编译错误、空文献、未定义引用、字体替代、宏包冲突或横向/纵向溢出。个别 underfull 提示结合视觉效果评估，不屏蔽警告。
 
 ## 插图调用
 

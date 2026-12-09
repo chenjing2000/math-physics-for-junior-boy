@@ -8,7 +8,7 @@
  \draw[BookBlue!65,->] (\x,0,0)--(\x,{sin(90*\x)},0);
  \draw[BookTeal!65,->] (\x,0,0)--(\x,0,{sin(90*\x)});
 }
-\node[BookBlue,above] at (5,1.12,0) {电场 $\boldsymbol E$};
-\node[BookTeal,below] at (5,0,1.25) {磁场 $\boldsymbol B$};
+\node[BookBlue,above] at (5,1.12,0) {电场 $\symbf{E}$};
+\node[BookTeal,below] at (5,0,1.25) {磁场 $\symbf{B}$};
 \draw[<->,BookGray] (1,1.55,0)--(5,1.55,0) node[midway,above] {$\lambda$};
 \end{tikzpicture}

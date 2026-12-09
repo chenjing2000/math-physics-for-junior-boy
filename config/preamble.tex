@@ -13,7 +13,6 @@
 \setCJKfamilyfont{zhsong}{Source Han Serif SC}
 
 \usepackage{amsmath}
-\usepackage{mathtools}
 \usepackage{unicode-math}
 \setmathfont{STIX Two Math}
 
@@ -32,7 +31,6 @@
 \usepackage[most]{tcolorbox}
 \usepackage{caption}
 \usepackage{csquotes}
-\usepackage{xurl}
 
 \usepackage[
   backend=biber,
@@ -40,9 +38,18 @@
   sorting=nyt,
   maxcitenames=2,
   maxbibnames=99,
-  giveninits=true
+  giveninits=true,
+  uniquename=init
 ]{biblatex}
 \addbibresource{bibliography/references.bib}
+% 访问日期仅用于来源记录，不作为出版年份或引用年份的回退值。
+\DeclareLabeldate{%
+  \field{date}
+  \field{year}
+  \literal{nodate}
+}
+% xurl 在 biblatex 之后加载，启用文献 URL 断行设置。
+\usepackage{xurl}
 
 \usepackage{hyperref}
 \hypersetup{
@@ -55,7 +62,15 @@
 }
 \usepackage[nameinlink,noabbrev]{cleveref}
 
-% 每章在自己的 refsection 中调用此命令输出参考资料与延伸阅读。
+% 参考文献采用独立的紧凑排版，不影响正文。
+\renewcommand*{\bibfont}{%
+  \normalfont\small\setstretch{1.15}\raggedright\urlstyle{same}%
+}
+% 仅在本章已有引用或延伸阅读时调用。
 \newcommand{\chapterreferences}{%
+  \begingroup
+  \setlength{\bibitemsep}{0.35em}%
+  \setlength{\bibparsep}{0pt}%
   \printbibliography[heading=subbibliography,title={参考资料与延伸阅读}]%
+  \endgroup
 }
