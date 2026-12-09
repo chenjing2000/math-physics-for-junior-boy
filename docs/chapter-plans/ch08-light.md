@@ -57,3 +57,10 @@
 - OpenStax：University Physics Volume 3: Wave-Particle Duality，https://openstax.org/books/university-physics-volume-3/pages/6-6-wave-particle-duality
 
 图形：一幅艺术插画及五幅科学原理图，全部可编辑，无第三方图片授权依赖。单光子累积图为模型抽样而非观测数据。正文初稿完成，尚待实际编译、视觉审读及试读。
+
+## 第二轮审校（2026-12-09）
+
+- APS 2008 年 5 月文章确认杨早期使用薄卡片而非现代双缝装置；补充史实并区分现代装置。
+- NIST 2014-04-28 实验论文记录：https://www.nist.gov/publications/time-resolved-double-slit-interference-pattern-measurement-entangled-photons ，DOI 10.1038/srep04685，直接支持单光子干涉累积叙述。
+- 补充波前、相位、逸出功、概率振幅的解释，明确对称同相照明条件。现状框允许自然分页。
+- 用户提供的正式字体 PDF（61 页，修订前）第 29–40 页为本章。修订后需再次编译和试读。

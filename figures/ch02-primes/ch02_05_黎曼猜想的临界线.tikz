@@ -8,6 +8,10 @@
     \draw (\x,-.7)--(\x,.7) node[below=2pt,font=\scriptsize] {$\x$};
   }
   \node[font=\scriptsize,anchor=north east] at (0,-1) {$0$};
+  \foreach \t in {-30,-20,-10,10,20,30}{
+    \draw[gray!80] (-.10,\t)--(.10,\t);
+    \node[font=\scriptsize,anchor=east] at (-.16,\t) {$\t$};
+  }
   \node[font=\scriptsize,BookBlue,anchor=west] at (.6,33) {临界线 $\operatorname{Re}(s)=1/2$};
   \foreach \x in {-6,-4,-2}{\fill[gray] (\x,0) circle (2.3pt);}
   \foreach \y in {14.1347,21.0220,25.0109,30.4249}{

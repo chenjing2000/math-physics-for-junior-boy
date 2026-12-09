@@ -2,11 +2,11 @@
 \fill[cyan!8] (4,.2)--(7,.2)--(5.5,3.1)--cycle;
 \draw[BookBlue,thick] (4,.2)--(7,.2)--(5.5,3.1)--cycle;
 \node[above,font=\small] at (5.5,3.2) {玻璃棱镜};
-\draw[BookGold!85!black,line width=2pt,->] (.3,2.1)--(4.98,2.1);
+\draw[BookGold!85!black,line width=2pt,->] (.3,2.1)--(4.9827586,2.1);
 \node[above,font=\small] at (2.3,2.1) {入射白光};
 \foreach \co/\a/\b/\lab in {red/1.73/1.1/红,orange/1.69/.83/橙,green!65!black/1.65/.56/绿,blue/1.61/.29/蓝,violet/1.57/.02/紫}{
  \pgfmathsetmacro{\xx}{7-(\a-.2)*1.5/2.9}
- \draw[\co,thick] (4.98,2.1)--(\xx,\a);
+ \draw[\co,thick] (4.9827586,2.1)--(\xx,\a);
  \draw[\co,thick,->] (\xx,\a)--(11,\b);
  \node[right,font=\scriptsize,text=\co] at (11,\b) {\lab};
 }
