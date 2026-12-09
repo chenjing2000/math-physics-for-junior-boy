@@ -39,3 +39,28 @@
 ## 章节写作建议
 
 建议篇幅：10—12 页。篇幅可根据样章阅读测试和内容需要调整。建议按“问题入口—历史背景—学者接力—难点解释—关键突破—当前进展—开放思考”的逻辑组织。
+
+## 正文初稿与研究记录（2026-12-09）
+
+叙事路线：勾股数 → 费马批注 → 指数归约与无穷递降 → 热尔曼的辅助质数 → 库默尔的分解思想 → 椭圆曲线、有限域点计数与模形式 → 弗雷、塞尔、里贝与怀尔斯的反证路线 → 1993 年缺口、1994 年修补及 1995 年发表 → 2001 年完整模性定理。正文不将现代证明伪装为初等证明。
+
+### 来源与核查事项
+
+- fermat-babylon：MacTutor History of Mathematics，Babylonian Pythagoras，https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_Pythagoras/
+- fermat-zhoubi：MacTutor History of Mathematics，Chinese mathematics，https://mathshistory.st-andrews.ac.uk/HistTopics/Chinese_overview/
+- fermat-history：MacTutor History of Mathematics，Fermat's last theorem，https://mathshistory.st-andrews.ac.uk/HistTopics/Fermat%27s_last_theorem/
+- fermat-mathworld：Weisstein, Eric W.，Fermat's Last Theorem，https://mathworld.wolfram.com/FermatsLastTheorem.html
+- fermat-germain：MacTutor History of Mathematics，Sophie Germain，https://mathshistory.st-andrews.ac.uk/Biographies/Germain/
+- fermat-wiles-bio：MacTutor History of Mathematics，Andrew Wiles，https://mathshistory.st-andrews.ac.uk/Biographies/Wiles/
+- fermat-abel：The Abel Prize，2016: Sir Andrew J. Wiles，https://abelprize.no/abel-prize-laureates/2016
+- fermat-abel-intro：Harkness, Timandra，An introduction to the laureate's work，https://abelprize.no/page/introduction-laureates-work-timandra-harkness
+- fermat-bsd：Clay Mathematics Institute，Birch and Swinnerton-Dyer Conjecture，https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/
+- Wiles (1995), Annals 141(3), 443–551：https://annals.math.princeton.edu/1995/141-3/p01
+- Taylor & Wiles (1995), Annals 141(3), 553–572：https://annals.math.princeton.edu/1995/141-3/p02
+- Breuil, Conrad, Diamond & Taylor (2001), JAMS 14(4), 843–939，DOI 10.1090/S0894-0347-01-00370-8。
+
+史实限制：费马约 1637 年批注，1670 年身后刊载，完整一般证明未见可靠证据；四次幂由更强的平方结论推出；欧拉三次幂论证有可修补缺口；热尔曼的第一种情形不能写成所有解均排除；库默尔的正规质数不是十进制正规数。1986 年里贝结果、1993 年宣布、1994 年修补、1995 年论文发表应区分。2001 年全部有理数椭圆曲线的模性不是怀尔斯 1995 年单独证明的范围。第 3 章对 BSD 仅作关联主题介绍，不新增未核实的解决状态断言。
+
+教学推导：模 7 立方余数逐项核对；模 5 曲线点计数 7+1=8；无穷递降例子完整但不替代 n=4 原证明；二次和三次归一化曲线正有理点与正整数解等价；弗雷曲线仅在标准化反例假设下说明半稳定非模性质。五幅原理及逻辑图、一幅艺术概念插画均为原创。
+
+本次初稿尚需正式字体 XeLaTeX/Biber 编译、图文视觉复核、科学复核和学生试读。未修改其他章正文或全局排版。

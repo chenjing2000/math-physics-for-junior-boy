@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Stealth,font=\small,
+ box/.style={draw=BookBlue,fill=BookBlue!5,rounded corners=2pt,align=center,minimum height=10mm,inner sep=4pt}]
+\node[box,text width=9cm] (a) at (0,0) {假设存在费马方程的反例\\$a^p+b^p=c^p,\quad p\ge5$ 为质数};
+\node[box,text width=9cm] (b) at (0,-1.65) {构造半稳定弗雷曲线\\$y^2=x(x-a^p)(x+b^p)$};
+\node[box,text width=4.1cm] (c) at (-2.7,-3.55) {弗雷、塞尔、里贝\\该曲线不可能是模的};
+\node[box,text width=4.1cm] (d) at (2.7,-3.55) {怀尔斯、泰勒\\半稳定曲线必定是模的};
+\node[draw=BookGold,fill=BookGold!12,rounded corners,align=center,text width=6.5cm,minimum height=10mm] (e) at (0,-5.35) {矛盾：假设的反例不存在};
+\draw[->,BookGray,thick] (a)--(b);
+\draw[->,BookGray,thick] (b.south)--++(0,-.30)-|(c.north);
+\draw[->,BookGray,thick] (b.south)--++(0,-.30)-|(d.north);
+\draw[->,BookGray,thick] (c.south)--++(0,-.30)-|(e.north west);
+\draw[->,BookGray,thick] (d.south)--++(0,-.30)-|(e.north east);
+\end{tikzpicture}
