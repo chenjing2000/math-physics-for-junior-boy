@@ -19,5 +19,5 @@
     \fill[BookBlue] (.5,-\y) circle (2.3pt);
   }
   \node[font=\small,gray,anchor=north] at (-4,-4) {平凡零点};
-  \node[font=\small,BookBlue,anchor=east] at (-.2,22) {非平凡零点};
+  \node[font=\small,BookBlue,anchor=east] at (-1.05,24) {非平凡零点};
 \end{tikzpicture}
