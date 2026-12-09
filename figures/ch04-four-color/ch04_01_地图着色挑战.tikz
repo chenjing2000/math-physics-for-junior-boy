@@ -1,0 +1,23 @@
+\begin{tikzpicture}[font=\small,line join=round]
+\begin{scope}
+\draw[BookGray,thick] (0,0) rectangle (3.8,3.8);
+\draw[BookGray,thick] (1.9,0)--(1.9,3.8) (0,1.9)--(3.8,1.9);
+\foreach \x/\y/\s in {.95/2.85/A,2.85/2.85/B,.95/.95/C,2.85/.95/D}
+  \node at (\x,\y) {\s};
+\node at (1.9,-.45) {地图甲};
+\end{scope}
+\begin{scope}[xshift=5.1cm]
+\draw[BookGray,thick] (0,0) rectangle (5,3.8);
+\coordinate (a) at (.7,.55);
+\coordinate (b) at (4.3,.55);
+\coordinate (c) at (2.5,3.35);
+\coordinate (o) at (2.5,1.48);
+\draw[BookGray,thick] (a)--(b)--(c)--cycle;
+\draw[BookGray,thick] (o)--(a) (o)--(b) (o)--(c);
+\node at (2.5,.89) {A};
+\node at (1.65,1.87) {B};
+\node at (3.35,1.87) {C};
+\node at (4.45,3.35) {D};
+\node at (2.5,-.45) {地图乙};
+\end{scope}
+\end{tikzpicture}
