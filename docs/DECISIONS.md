@@ -15,12 +15,12 @@
 | 参考资料 | 每章末尾列出参考资料与延伸阅读；正文适当标注 |
 | 文档类 | ctexbook |
 | 编译引擎 | XeLaTeX |
-| 中文正文 | SimSun（Windows 宋体；方案 B 试排） |
+| 中文正文 | SimSun（Windows 宋体） |
 | 英文正文 | Source Serif 4（等高数字） |
 | 中文正文粗体 | SimHei（Windows 黑体） |
 | 中文标题 | Source Han Sans SC（思源黑体） |
 | 英文标题 | Source Sans 3 |
-| 数学字体 | Latin Modern Math（方案 B 试排） |
+| 数学字体 | Latin Modern Math |
 | 等宽字体 | JetBrains Mono |
 | 页面 | 170 × 240 mm，单栏 |
 | 章节结构 | 每章一个独立 LaTeX 文件 |
@@ -29,6 +29,8 @@
 | 图片管理 | 每章一个独立 figures/chNN-* 目录 |
 | 研究资料 | 集中存放 docs/，逐章研究提纲独立归档 |
 | 参考文献数据库 | 全书统一 references.bib，按章节 refsection 输出 |
+
+字体方案 B 已于 2026-12-09 经用户确认，以上字体为正式规范。后续修改以科学准确性、可读性、排版协调和项目实际需要为依据，不刻意限制必要的系统性调整。
 
 ## 样章阶段可调整
 

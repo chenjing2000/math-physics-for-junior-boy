@@ -23,7 +23,7 @@
 | 数学公式 | Latin Modern Math |
 | 等宽文字 | JetBrains Mono |
 
-方案 B 为字体试排配置，待用户检查实际 PDF 后确定。SimSun 和 SimHei 使用 Windows 系统字体；Latin Modern Math 通常由 TeX Live 或 MiKTeX 提供。正文普通数字仍由 Source Serif 4 排印，数学模式数字由 Latin Modern Math 排印，不将正文数字批量改成数学模式。
+当前字体搭配（原方案 B）已于 2026-12-09 经用户确认，作为全书正式字体规范。SimSun 和 SimHei 使用 Windows 系统字体；Latin Modern Math 通常由 TeX Live 或 MiKTeX 提供。正文普通数字仍由 Source Serif 4 排印，数学模式数字由 Latin Modern Math 排印，不将正文数字批量改成数学模式。
 
 字体需安装在编译机器上。若 XeLaTeX 报字体不存在，应先检查系统字体名称和安装状态，不要悄悄改用不一致的替代字体。不同操作系统的字体内部 family name 可能不同，必要时在 config/preamble.tex 中统一调整。
 
@@ -43,7 +43,7 @@
 - 矢量使用 unicode-math 的 \symbf{E} 等数学粗体正体命令，标量仍用数学斜体。
 - 提示框默认允许跨页，首段至少预留四行；已知能够在单页容纳的短框可局部使用 unbreakable。研究现状框不重复小节标题。
 
-这些参数是第一版基线，样章试排后允许基于实际阅读效果调整。
+上述设置为当前全书统一排版基线；后续若确有阅读体验或整体协调方面的改进需求，可经讨论后统一调整。
 
 ## 文件职责
 

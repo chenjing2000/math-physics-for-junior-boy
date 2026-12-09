@@ -66,7 +66,7 @@
 - 历史与概念场景：统一风格艺术插画；真实历史图片须核实来源和使用条件。
 - 中文正文：SimSun（Windows 宋体，粗体使用 SimHei）；英文正文：Source Serif 4（等高数字）。
 - 中文标题：Source Han Sans SC；英文标题：Source Sans 3。
-- 数学字体：Latin Modern Math；等宽字体：JetBrains Mono。上述字体为方案 B 试排，待 PDF 视觉验收。
+- 数学字体：Latin Modern Math；等宽字体：JetBrains Mono。当前字体搭配已于 2026-12-09 经用户确认，作为正式字体规范。
 - 页面：170 × 240 mm，单栏。
 
 ## 成稿质量目标
