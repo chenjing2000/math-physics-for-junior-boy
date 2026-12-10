@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=1.48cm,y=-.85cm,>=Stealth]
+\node[font=\small] at (3,0) {分子 $p$};
+\node[font=\small,rotate=90] at (-.9,3) {分母 $q$};
+\foreach \p in {1,...,5}{
+ \foreach \q in {1,...,5}{
+  \pgfmathtruncatemacro{\g}{ifthenelse((mod(\p,2)==0 && mod(\q,2)==0)||(\p==3 && \q==3)||(\p==5 && \q==5),2,1)}
+  \ifnum\g=1
+   \node[font=\small,draw=BookBlue!45,fill=BookBlue!5,minimum width=11mm,minimum height=6.8mm] at (\p,\q) {$\p/\q$};
+  \else
+   \node[font=\small,draw=BookGray!25,text=BookGray,fill=BookGray!8,minimum width=11mm,minimum height=6.8mm] at (\p,\q) {$\p/\q$};
+  \fi
+ }
+}
+\foreach \s in {3,...,6}{
+ \pgfmathtruncatemacro{\m}{\s-1}
+ \draw[->,BookGold,thick,dashed] (.52,{\m-.37})--({\m-.52},.63);
+}
+\node at (6,3) {$\cdots$};
+\node at (3,6) {$\vdots$};
+\end{tikzpicture}

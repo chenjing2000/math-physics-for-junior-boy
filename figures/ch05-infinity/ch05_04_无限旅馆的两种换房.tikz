@@ -1,0 +1,30 @@
+\begin{tikzpicture}[>=Stealth,x=1.1cm,y=1cm,every node/.style={font=\small}]
+\foreach \yy/\mode in {0/1,-3.1/2}{
+ \begin{scope}[yshift=\yy cm]
+ \foreach \i in {1,...,6}{
+  \node[draw=BookGray,fill=BookGray!7,minimum width=8mm,minimum height=7mm] (r\i) at (\i,0) {$\i$};
+  \ifnum\mode=1
+   \ifnum\i<6
+    \node[draw=BookBlue,fill=BookBlue!12,circle,inner sep=2pt] (g\i) at (\i,1.1) {$\i$};
+    \pgfmathtruncatemacro{\j}{\i+1}
+    \draw[->,BookBlue] (g\i)--(r\j);
+   \fi
+  \else
+   \ifnum\i<4
+    \node[draw=BookBlue,fill=BookBlue!12,circle,inner sep=2pt] (g\i) at (\i,1.1) {$\i$};
+    \pgfmathtruncatemacro{\j}{2*\i}
+    \draw[->,BookBlue] (g\i)--(r\j);
+   \fi
+  \fi
+ }
+ \ifnum\mode=1
+  \node[below=3pt,BookTeal] at (r1.south) {空};
+ \else
+  \foreach \i in {1,3,5}{\node[below=3pt,BookTeal] at (r\i.south) {空};}
+ \fi
+ \node at (7,0) {$\cdots$};
+ \node[anchor=east] at (.4,1.1) {客人};
+ \node[anchor=east] at (.4,0) {房间};
+ \end{scope}
+}
+\end{tikzpicture}

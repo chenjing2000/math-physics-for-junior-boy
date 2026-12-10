@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth]
+\draw[BookGray,thick] (0,0)--(10,0);
+\foreach \x/\lab in {0/0,5/{1/2},7.5/{3/4},8.75/{7/8},10/1}{
+ \draw[BookGray] (\x,-.12)--(\x,.12);
+ \node[below=3pt,font=\small] at (\x,0) {$\lab$};
+}
+\foreach \a/\b/\y/\lab/\col in {0/5/.6/{1/2}/BookBlue,5/7.5/1.2/{1/4}/BookTeal,7.5/8.75/1.8/{1/8}/BookGold}{
+ \draw[<->,\col,thick] (\a,\y)--(\b,\y) node[midway,above,font=\small] {$\lab$};
+ \draw[dotted,BookGray] (\a,0)--(\a,\y);
+ \draw[dotted,BookGray] (\b,0)--(\b,\y);
+}
+\draw[->,BookGray,dashed] (8.75,.55)--(10,.55);
+\node[above,font=\small] at (9.4,.55) {$\cdots$};
+\end{tikzpicture}

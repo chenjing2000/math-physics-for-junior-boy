@@ -1,0 +1,10 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small},b/.style={draw=BookBlue!65,fill=BookBlue!6,rounded corners,minimum width=2.55cm,minimum height=.85cm,align=center}]
+\node[b] (a) at (0,0) {$|\mathbb N|=\aleph_0$};
+\node[b] (c) at (3.65,0) {$|\mathcal P(\mathbb N)|=\mathfrak c$};
+\node[b] (d) at (7.3,0) {$|\mathcal P(\mathcal P(\mathbb N))|$};
+\draw[->,BookGray,thick] (a)--node[above,font=\scriptsize] {严格小于} (c);
+\draw[->,BookGray,thick] (c)--node[above,font=\scriptsize] {严格小于} (d);
+\node[draw=BookGold,dashed,rounded corners,align=center,inner sep=5pt] (q) at (1.85,-1.55) {中间还有\\其他基数吗？};
+\draw[BookGold,dotted] (q.north)--(1.85,-.05);
+\node[font=\small] at (6,-1.55) {幂集可继续进行};
+\end{tikzpicture}

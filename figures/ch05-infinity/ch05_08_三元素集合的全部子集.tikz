@@ -1,0 +1,5 @@
+\begin{tikzpicture}[every node/.style={font=\small}]
+\foreach \x/\y/\bits/\subset in {0/0/000/{\varnothing},2.5/0/001/{\{c\}},5/0/010/{\{b\}},7.5/0/011/{\{b,c\}},0/-1.55/100/{\{a\}},2.5/-1.55/101/{\{a,c\}},5/-1.55/110/{\{a,b\}},7.5/-1.55/111/{\{a,b,c\}}}{
+ \node[draw=BookTeal!65,rounded corners,fill=BookTeal!5,minimum width=2.05cm,minimum height=1.2cm,align=center] at (\x,\y) {$\subset$\\[2pt]\texttt{\bits}};
+}
+\end{tikzpicture}

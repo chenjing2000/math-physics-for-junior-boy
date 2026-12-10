@@ -1,0 +1,25 @@
+\begin{tikzpicture}[x=.37cm,y=.37cm]
+\foreach \i in {1,...,100}{
+ \pgfmathtruncatemacro{\xx}{mod(\i-1,10)}
+ \pgfmathtruncatemacro{\yy}{9-floor((\i-1)/10)}
+ \fill[BookGray!13] (\xx,\yy) rectangle ++(.8,.8);
+}
+\foreach \n in {1,...,10}{
+ \pgfmathtruncatemacro{\i}{\n*\n}
+ \pgfmathtruncatemacro{\xx}{mod(\i-1,10)}
+ \pgfmathtruncatemacro{\yy}{9-floor((\i-1)/10)}
+ \fill[BookGold!70] (\xx,\yy) rectangle ++(.8,.8);
+}
+\node[font=\small] at (4.9,-.85) {100 个数中的 10 个平方数};
+\begin{scope}[shift={(13,0)}]
+\foreach \n in {1,...,5}{
+ \pgfmathtruncatemacro{\q}{\n*\n}
+ \node[font=\small] (a\n) at (1,{9-1.75*(\n-1)}) {$\n$};
+ \node[font=\small] (b\n) at (6,{9-1.75*(\n-1)}) {$\q$};
+ \draw[->,BookBlue,thick] (a\n)--(b\n);
+}
+\node at (1,0) {$\vdots$};
+\node at (6,0) {$\vdots$};
+\node[font=\small] at (3.5,-.85) {$n\longmapsto n^2$};
+\end{scope}
+\end{tikzpicture}
