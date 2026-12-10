@@ -55,6 +55,31 @@
 - figures/chNN-*/：对应章节的插图源文件与导出文件。
 - bibliography/references.bib：全书 BibLaTeX 数据库，章节使用独立 refsection。
 
+## 单章编译与 PDF 审阅（VSCode）
+
+日常开发只审阅一个章节。根目录 main.tex 仍是唯一编译入口，使用 LaTeX 的 \includeonly 选择当前章节，不单独编译章节 .tex 文件，也不注释其他章节的 \include 调用。
+
+main.tex 的导言区保留注释模板：
+
+\`\`\`latex
+% 本地单章审阅（VSCode）：临时启用并替换为目标章节路径；不要提交启用状态。
+% \includeonly{chapters/mathematics/ch01-pi}
+\`\`\`
+
+每轮只取消注释并填写当前章节路径，例如：
+
+- 第 1 章：chapters/mathematics/ch01-pi
+- 第 2 章：chapters/mathematics/ch02-primes
+- 第 3 章：chapters/mathematics/ch03-fermat
+- 第 4 章：chapters/mathematics/ch04-four-color
+- 第 8 章：chapters/physics/ch08-light
+
+路径不带 .tex 后缀。修改完成后，在 VSCode 中编译根目录 main.tex。不要把启用状态提交到 Git。
+
+\includeonly 会跳过未选章节的正文，并读取这些章节已有的辅助文件；封面、目录、篇标题和其他前后置内容仍可能出现在 PDF 中。单章编译适合检查本章文字、公式、图片、提示框、参考文献和局部分页；如果改动影响章节顺序、全局编号、标签或跨章引用，最终仍须完整编译核对。
+
+所有章节完成阶段性验收后，注释或移除 \includeonly，再通过 VSCode 编译完整 main.tex。最终整书验收以完整 XeLaTeX/Biber 日志和 PDF 为准。
+
 ## 编译命令
 
 安装 TeX Live 或 MiKTeX，并确保 XeLaTeX、Biber 可从终端调用。
