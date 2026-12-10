@@ -1,0 +1,6 @@
+\begin{tikzpicture}
+\begin{axis}[width=.94\linewidth,height=6cm,xlabel={$v/c$},ylabel={$\gamma$},xmin=0,xmax=1,ymin=0,ymax=8,grid=major,tick label style={font=\small},label style={font=\small}]
+\addplot[BookBlue,very thick,domain=0:.99,samples=100]{1/sqrt(1-x^2)};
+\addplot[only marks,mark=*,BookGold] coordinates {(.6,1.25) (.8,1.66667) (.9,2.29416)};
+\end{axis}
+\end{tikzpicture}

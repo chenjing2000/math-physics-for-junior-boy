@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\begin{scope}
+\draw[BookGray,thick] (0,0)--(3,0);
+\draw[->,BookBlue,thick] (0,.24)--(3,.24) node[midway,above] {$c-v$};
+\draw[->,BookBlue,thick] (3,-.24)--(0,-.24) node[midway,below] {$c+v$};
+\draw[<->,BookGray] (0,-.85)--(3,-.85) node[midway,below] {$L$};
+\node at (1.5,-1.7) {纵向：相对装置的速度};
+\end{scope}
+\begin{scope}[shift={(5.6,-.6)}]
+\draw[->,BookBlue,very thick] (0,0)--(1.45,2.1)--(2.9,0);
+\draw[BookGray,dashed] (0,0)--(0,2.1)--(1.45,2.1);
+\draw[BookGray,dashed] (1.45,0)--(1.45,2.1);
+\draw[<->,BookGray] (-.3,0)--(-.3,2.1) node[midway,left] {$L$};
+\draw[->,BookGold] (0,-.3)--(1.45,-.3) node[midway,below] {$v$ 方向};
+\node at (1.45,-1.1) {横向：以太系中的光路};
+\end{scope}
+\end{tikzpicture}

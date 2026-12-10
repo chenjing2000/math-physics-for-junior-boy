@@ -6,8 +6,8 @@
 \input{config/layout}
 \input{config/boxes}
 
-% 开发分支章节审阅：本轮连续审阅第 6、7 章；计数器设在首章前，整书验收前移除两处审阅设置。
-\includeonly{chapters/mathematics/ch06-godel,chapters/mathematics/ch07-p-np}
+% 开发分支章节审阅：本轮审阅第 6、7、9 章；每个连续目标组首章前设置章号，整书验收前移除所有临时设置。
+\includeonly{chapters/mathematics/ch06-godel,chapters/mathematics/ch07-p-np,chapters/physics/ch09-time}
 
 \begin{document}
 \frontmatter
@@ -29,6 +29,8 @@
 
 \part{物理——自然界隐藏的规律}
 \include{chapters/physics/ch08-light}
+% 本轮跳过第 8 章，明确下一目标章的正式章号。
+\setcounter{chapter}{8}
 \include{chapters/physics/ch09-time}
 \include{chapters/physics/ch10-quantum}
 \include{chapters/physics/ch11-turbulence}

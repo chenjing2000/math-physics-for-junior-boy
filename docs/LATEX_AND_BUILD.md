@@ -57,7 +57,7 @@
 
 ## 单章编译与 PDF 审阅（VSCode）
 
-日常开发默认只审阅一个章节；用户指定时可联合编译连续数章，并分别审查。根目录 main.tex 仍是唯一编译入口，使用 LaTeX 的 \includeonly 选择当前章节，不单独编译章节 .tex 文件，也不注释其他章节的 \include 调用。
+日常开发默认只审阅一个章节；用户指定时可联合编译数章（包括不连续章节），并分别审查。根目录 main.tex 仍是唯一编译入口，使用 LaTeX 的 \includeonly 选择当前章节，不单独编译章节 .tex 文件，也不注释其他章节的 \include 调用。
 
 开发分支 main.tex 的导言区由章节提交者设置当前目标：
 
@@ -74,7 +74,7 @@
 - 第 4 章：chapters/mathematics/ch04-four-color
 - 第 8 章：chapters/physics/ch08-light
 
-连续章节联合编译时，路径以逗号分隔，例如 \includeonly{chapters/mathematics/ch06-godel,chapters/mathematics/ch07-p-np}；只在首个目标 include 前设置章计数器（此例为 5），后续连续章自然递增。路径不带 .tex 后缀。开发分支提交启用状态；用户同步后在 VSCode 中直接编译根目录 main.tex，不需要自行编辑。合并前恢复整书模式。
+多章联合编译时，路径以逗号分隔，例如 \includeonly{chapters/mathematics/ch06-godel,chapters/mathematics/ch07-p-np}；每个连续目标组只在首个目标 include 前设置章计数器（此例为 5），后续连续章自然递增。若另选第 9 章而跳过第 8 章，须在第 9 章 include 前另设 chapter=8，不依赖跳过章节的 aux。路径不带 .tex 后缀。开发分支提交启用状态；用户同步后在 VSCode 中直接编译根目录 main.tex，不需要自行编辑。合并前恢复整书模式。
 
 \includeonly 会跳过未选章节的正文，并读取这些章节已有的辅助文件；封面、目录、篇标题和其他前后置内容仍可能出现在 PDF 中。单章编译适合检查本章文字、公式、图片、提示框、参考文献和局部分页；如果改动影响章节顺序、全局编号、标签或跨章引用，最终仍须完整编译核对。
 
@@ -85,9 +85,9 @@
 \include{chapters/mathematics/ch05-infinity}
 ```
 
-切换审阅目标时，将这一条临时 setcounter 移到新的目标 include 前，并设为目标章号减 1（直接写整数）。其他章节调用不变。这样章号及从属于章的图表和小节编号不依赖旧 aux；整书页码和跨章引用仍以完整编译为准。
+切换审阅目标时，为每个连续目标组的首章设置临时 setcounter，设为首章号减 1（直接写整数），移除不再需要的临时设置。其他章节调用不变。这样章号及从属于章的图表和小节编号不依赖旧 aux；整书页码和跨章引用仍以完整编译为准。
 
-所有章节完成阶段性验收后，注释或移除 \includeonly 及临时 \setcounter，再通过 VSCode 编译完整 main.tex。最终整书验收以完整 XeLaTeX/Biber 日志和 PDF 为准。
+所有章节完成阶段性验收后，注释或移除 \includeonly 及所有临时 \setcounter，再通过 VSCode 编译完整 main.tex。最终整书验收以完整 XeLaTeX/Biber 日志和 PDF 为准。
 
 ## 编译命令
 

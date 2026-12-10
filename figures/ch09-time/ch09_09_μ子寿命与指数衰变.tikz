@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+\begin{axis}[width=.94\linewidth,height=5.9cm,xlabel={实验室经过时间（微秒）},ylabel={存活比例},xmin=0,xmax=150,ymin=0,ymax=1,grid=major,legend pos=north east,legend style={font=\small},tick label style={font=\small},label style={font=\small}]
+\addplot[BookGray,thick,domain=0:150,samples=150]{exp(-x/2.197)};
+\addlegendentry{静止}
+\addplot[BookTeal,very thick,domain=0:150,samples=100]{exp(-x/(2.197*29.33))};
+\addlegendentry{高速运动}
+\end{axis}
+\end{tikzpicture}
