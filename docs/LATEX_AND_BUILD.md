@@ -61,10 +61,10 @@
 
 main.tex 的导言区保留注释模板：
 
-\`\`\`latex
+```latex
 % 本地单章审阅（VSCode）：临时启用并替换为目标章节路径；不要提交启用状态。
 % \includeonly{chapters/mathematics/ch01-pi}
-\`\`\`
+```
 
 每轮只取消注释并填写当前章节路径，例如：
 
