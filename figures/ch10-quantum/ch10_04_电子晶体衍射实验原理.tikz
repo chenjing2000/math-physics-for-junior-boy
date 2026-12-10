@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[BookGray,rounded corners] (-.4,2.5) rectangle (1.5,3.2);
+\node at (.55,2.85) {电子枪};
+\draw[->,BookBlue,very thick] (1.5,2.8)--(4,0);
+\foreach \i in {0,...,5}{\foreach \j in {0,...,2}{\fill[BookGray!65] ({2.8+.45*\i},{-.22-.35*\j}) circle (2pt);}}
+\draw[BookGray,thick] (2.6,0)--(5.3,0);
+\node[below] at (4,-1.05) {镍晶体};
+\draw[->,BookTeal,very thick] (4,0)--(6.05,2.45);
+\draw[BookGray,dashed] (4,0)--(4,3.05);
+\draw[BookGray,dashed] (4.1,3.1) arc[start angle=88,end angle=15,radius=3.1];
+\begin{scope}[shift={(6.05,2.45)},rotate=-40]
+\draw[BookGray,fill=BookGray!10] (-.55,-.22) rectangle (.55,.22);
+\end{scope}
+\node[above right] at (5.8,2.6) {探测器};
+\node[align=center] at (6.3,.35) {改变探测方向\\记录散射强度};
+\end{tikzpicture}
