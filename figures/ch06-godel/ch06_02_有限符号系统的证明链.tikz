@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small},b/.style={draw=BookBlue!70,rounded corners,fill=BookBlue!5,minimum height=8mm,minimum width=15mm}]
+\node[b] (a) at (0,0) {\texttt{A}};
+\node[b] (b) at (2.3,0) {\texttt{AAA}};
+\node[b] (c) at (4.8,0) {\texttt{AAAAA}};
+\node[b] (d) at (7.6,0) {\texttt{AAAAAAA}};
+\draw[->,BookGray] (a)--node[above,font=\scriptsize] {加 AA} (b);
+\draw[->,BookGray] (b)--node[above,font=\scriptsize] {加 AA} (c);
+\draw[->,BookGray] (c)--node[above,font=\scriptsize] {加 AA} (d);
+\node[BookGray] at (0,-.7) {1};
+\node[BookGray] at (2.3,-.7) {3};
+\node[BookGray] at (4.8,-.7) {5};
+\node[BookGray] at (7.6,-.7) {7};
+\node at (9,0) {$\cdots$};
+\end{tikzpicture}

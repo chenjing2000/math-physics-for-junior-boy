@@ -7,7 +7,7 @@
 \input{config/boxes}
 
 % 开发分支单章审阅：切换目标时同步移动下方章节计数器；整书验收前移除两处审阅设置。
-\includeonly{chapters/mathematics/ch05-infinity}
+\includeonly{chapters/mathematics/ch06-godel}
 
 \begin{document}
 \frontmatter
@@ -21,9 +21,9 @@
 \include{chapters/mathematics/ch02-primes}
 \include{chapters/mathematics/ch03-fermat}
 \include{chapters/mathematics/ch04-four-color}
-% 单章审阅：明确正式章号，不依赖前面章节的 aux 检查点。
-\setcounter{chapter}{4}
 \include{chapters/mathematics/ch05-infinity}
+% 单章审阅：明确正式章号，不依赖前面章节的 aux 检查点。
+\setcounter{chapter}{5}
 \include{chapters/mathematics/ch06-godel}
 \include{chapters/mathematics/ch07-p-np}
 

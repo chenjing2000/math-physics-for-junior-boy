@@ -1,0 +1,10 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small},b/.style={draw=BookGray,rounded corners,fill=BookBlue!5,align=center,minimum height=.85cm,inner sep=5pt}]
+\node[b] (x) at (0,0) {输入程序代码 $x$};
+\node[b] (h) at (0,-1.4) {询问 $H(x,x)$};
+\node[b,fill=BookGold!12] (l) at (-2.5,-3.1) {进入无限循环};
+\node[b,fill=BookTeal!9] (r) at (2.5,-3.1) {立即停机};
+\draw[->,BookGray] (x)--(h);
+\draw[->,BookGray] (h)--node[midway,above left,font=\scriptsize] {会停机} (l);
+\draw[->,BookGray] (h)--node[midway,above right,font=\scriptsize] {不停机} (r);
+\node at (0,-4.1) {取 $x$ 为 $D$ 自己的代码};
+\end{tikzpicture}

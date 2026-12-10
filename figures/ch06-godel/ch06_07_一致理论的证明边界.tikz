@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\foreach \x/\lab in {0/$T$,5.1/$T'$}{
+ \draw[BookGray,rounded corners] (\x,0) rectangle ++(4,3.5);
+ \node at ({\x+2},3.1) {理论 \lab};
+ \fill[BookBlue!16,rounded corners] ({\x+.25},1.7) rectangle ({\x+3.75},2.65);
+ \node at ({\x+2},2.2) {可证明};
+ \fill[BookGray!15,rounded corners] ({\x+.25},.95) rectangle ({\x+3.75},1.55);
+ \node at ({\x+2},1.25) {可反驳};
+ \fill[BookGold!18,rounded corners] ({\x+.25},.2) rectangle ({\x+3.75},.8);
+}
+\node at (2,.5) {$G$ 未决定};
+\node at (7.1,.5) {新的未决定命题};
+\node[BookBlue] at (7.1,2.2) {$G$ 可证明};
+\draw[->,BookGray,thick] (4.1,1.75)--(5,1.75);
+\node[above,font=\scriptsize] at (4.55,1.75) {加公理};
+\end{tikzpicture}

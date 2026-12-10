@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small},b/.style={draw=BookBlue!70,fill=BookBlue!6,rounded corners,minimum height=.9cm,align=center,inner sep=5pt}]
+\node[b] (a) at (0,0) {构造公式 $B(x)$};
+\node[b] (b) at (4.7,0) {求其编码 $b$};
+\node[b] (c) at (4.7,-1.6) {代入数码 $\overline b$};
+\node[b,fill=BookTeal!8] (d) at (0,-1.6) {句子 $G=B(\overline b)$};
+\node[b,fill=BookGold!10] (e) at (0,-3.15) {$G$ 与 $F(\overline{\ulcorner G\urcorner})$\\在理论中等价};
+\draw[->,BookGray] (a)--(b);
+\draw[->,BookGray] (b)--(c);
+\draw[->,BookGray] (c)--(d);
+\draw[->,BookGray] (d)--(e);
+\end{tikzpicture}
