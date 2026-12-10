@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth, every node/.style={font=\small},vertex/.style={circle,draw=BookGray,thick,minimum size=7mm,inner sep=0pt}]
+\draw[BookGray,thick] (0,0)--(2.8,0);
+\draw[BookGray,thick] (5.1,0)--(7.9,0);
+\draw[BookTeal,dashed,rounded corners] (.98,-.49) rectangle (3.24,.49);
+\draw[BookTeal,dashed,rounded corners] (4.68,-.49) rectangle (5.52,.49);
+\draw[BookTeal,dashed,rounded corners] (7.48,-.49) rectangle (8.32,.49);
+\foreach \x/\lab/\val/\shade in {0/A/1/{BookBlue!22},1.4/B/2/{BookGold!38},2.8/C/3/{BookTeal!28},5.1/A/2/{BookGold!38},6.5/B/1/{BookBlue!22},7.9/C/3/{BookTeal!28}}{
+ \node[vertex,fill=\shade] at (\x,0) {\val};
+ \node[above=5mm] at (\x,0) {$\lab$};
+}
+\draw[->,thick,BookGray] (3.35,0)--(4.55,0) node[midway,above,font=\scriptsize] {换色};
+\node at (1.4,-.9) {2、3 连通};
+\node at (6.5,-.9) {2、3 不连通};
+\end{tikzpicture}
