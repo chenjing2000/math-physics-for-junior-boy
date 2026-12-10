@@ -123,3 +123,7 @@ main(4).pdf 中第一章书内 2–15 页，共 14 页；中文图引用正常�
 - Lam, Lay-Yong and Ang, Tian-Se, “Circle Measurements in Ancient China,” *Historia Mathematica* 13(4), 1986, pp. 325–340, DOI: 10.1016/0315-0860(86)90055-8。用于核查刘徽面积公式、192 边形计算、3.14 与 3.1416 的历史叙述，以及祖冲之方法已失传这一限制。
 - Klyve, Dominic, “How to Calculate π: Buffon's Needle (Calculus Version),” Mathematical Association of America, 2022-05-23。用于核查布丰投针的 1777 年背景及几何概率教学推导。
 - Weisstein, Eric W., “Buffon's Needle Problem,” MathWorld。用于交叉核查短针条件 \(\ell\leq d\)、相交概率 \(2\ell/(\pi d)\) 及统计估计的适用条件。
+
+## 扩写版 PDF 视觉复核（2026-12-10）
+
+main(3).pdf 共 28 页，本章 21 页（书内 2–22），8 图及 15 条文献正常显示，用户报告无错误、无警告。已逐页检查缩略图。原图 1.6 仅画近似矩形，修订为真实扇形交错排列；同时区分刘徽割圆论证与现代扇形拼图，并注明 3927/1250 记载归属存在历史讨论（Lam 与 Ang 1986）。布丰研究的原问题是相交概率，不是计算圆周率（MAA Convergence, DOI 10.4169/convergence20220501）。局部修订及参考文献分页待复编。

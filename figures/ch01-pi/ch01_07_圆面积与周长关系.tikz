@@ -1,24 +1,34 @@
 \begin{tikzpicture}[>=Stealth]
-\def\r{1.25}
-\begin{scope}[shift={(-3.2,0)}]
-  \fill[BookBlue!8] (0,0) circle (\r);
-  \draw[BookGray,thick] (0,0) circle (\r);
-  \foreach \k in {0,...,23}{
-    \draw[BookBlue!55] (0,0)--({15*\k}:\r);
+\def\rad{1.22}
+\pgfmathsetmacro{\halfwidth}{\rad*sin(15)}
+\pgfmathsetmacro{\stepwidth}{2*\halfwidth}
+\pgfmathsetmacro{\sectheight}{\rad*cos(15)}
+\begin{scope}[shift={(-3.25,0)}]
+  \foreach \k in {0,...,11}{
+    \pgfmathsetmacro{\ang}{30*\k}
+    \ifodd\k\def\sectorcolor{BookGold!38}\else\def\sectorcolor{BookBlue!20}\fi
+    \draw[BookGray,thin,fill=\sectorcolor] (0,0)--(\ang:\rad)
+      arc[start angle=\ang,delta angle=30,radius=\rad]--cycle;
   }
-  \node[font=\small] at (0,-1.72) {原来的圆：许多扇形};
+  \node[font=\small] at (0,-1.62) {原来的圆};
 \end{scope}
-\draw[->,BookGray,thick] (-1.55,0)--(0.55,0)
-  node[midway,above,font=\small] {切分并交错排列};
-\begin{scope}[shift={(3.0,0)}]
-  \draw[BookBlue,thick,fill=BookBlue!8] (-2,-0.62) rectangle (2,0.62);
-  \foreach \k in {1,...,15}{
-    \draw[BookBlue!35] ({-2+4*\k/16},-0.62)--({-2+4*\k/16},0.62);
+\draw[->,BookGray,thick] (-1.65,0)--(-0.03,0)
+ node[midway,above,font=\small] {交错排列};
+\begin{scope}[shift={(0.65,-0.58)}]
+  \foreach \k in {0,...,5}{
+    \begin{scope}[shift={({\k*\stepwidth},0)}]
+      \draw[BookGray,thin,fill=BookBlue!20] (0,0)--(75:\rad)
+        arc[start angle=75,end angle=105,radius=\rad]--cycle;
+    \end{scope}
+    \begin{scope}[shift={({\k*\stepwidth+\halfwidth},\sectheight)}]
+      \draw[BookGray,thin,fill=BookGold!38] (0,0)--(255:\rad)
+        arc[start angle=255,end angle=285,radius=\rad]--cycle;
+    \end{scope}
   }
-  \node[font=\small] at (0,-1.72) {接近平行四边形};
-  \draw[<->,BookGold,thick] (-2,-0.94)--(2,-0.94)
-    node[midway,below,font=\small,black] {$C/2$};
-  \draw[<->,BookTeal,thick] (2.28,-0.62)--(2.28,0.62)
-    node[midway,right,font=\small,black] {$r$};
+  \draw[<->,BookGold,thick] (0,-0.38)--({6*\stepwidth},-0.38)
+     node[midway,below,font=\small,black] {趋近 $C/2$};
+  \draw[<->,BookTeal,thick] ({6*\stepwidth+0.26},0)--({6*\stepwidth+0.26},\sectheight)
+     node[midway,right,font=\small,black] {趋近 $r$};
+  \node[font=\small] at ({3*\stepwidth},-1.04) {扇形仍保留原来的弧边};
 \end{scope}
 \end{tikzpicture}
