@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=1.5,>=Latex, every node/.style={font=\small}]
+\fill[BookBlue!7] (-.45,-2.05) rectangle (4.45,0);
+\draw[thick] (-.45,0)--(4.45,0);
+\node[anchor=west] at (-.43,1.65) {介质 1};
+\node[anchor=west] at (-.43,-1.85) {介质 2};
+\coordinate (A) at (0,0); \coordinate (B) at (1.44,1.92);
+\coordinate (C) at (4,0); \coordinate (R) at (2.56,1.92);
+\coordinate (T) at (1,-1.73205);
+\draw[BookBlue,very thick] (A)--(B);
+\draw[BookTeal,very thick] (C)--(R);
+\draw[BookGold,very thick] (C)--(T);
+\draw[BookBlue,thick,->] (B)--(C);
+\draw[BookTeal,thick,->] (A)--(R);
+\draw[BookGold,thick,->] (A)--(T);
+\draw[BookTeal,dashed] (1.835,2.621) arc[start angle=55,end angle=16,radius=3.2];
+\draw[BookGold,dashed] (0,-2) arc[start angle=-90,end angle=-20,radius=2];
+\foreach \p/\pos/\lab in {A/below left/A,B/above/B,C/right/C,R/above/D_r,T/below/D_t}
+ {\fill (\p) circle (1.1pt) node[\pos] {$\lab$};}
+\node[BookBlue,rotate=53] at (.65,1.12) {入射波前};
+\node[BookTeal,rotate=-53] at (3.42,1.18) {反射波前};
+\node[BookGold,rotate=30] at (2.85,-1.03) {折射波前};
+\end{tikzpicture}

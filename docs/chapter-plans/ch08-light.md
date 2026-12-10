@@ -76,3 +76,24 @@
 5. 康普顿散射的光子动量与能量、动量守恒；单光子探测事件积累与路径信息对干涉的影响。2014 年实验优先引用原始论文 DOI 10.1038/srep04685。量子纠缠、贝尔不等式及测量问题主要留给第 10 章。
 
 正式写作时逐项查证史实、实验与理论，补充必要科学原理图、真实文献、研究档案，随后正式编译与 PDF 检查。此处为扩写任务说明，尚未修改第 8 章正文。
+
+
+## 系统扩写源码交付（2026-12-10）
+
+保留样章的历史叙事、六幅原图和全局排版，按已确认计划增补七幅可编辑原理图（共十三幅）。增加完整初等几何、双缝近轴公式、光电能量守恒及康普顿公式的代数推导；麦克斯韦波动方程与相对论能量关系明确作为进阶工具，不要求读者掌握高阶理论。增加偏振、傅科转镜思想、法拉第实验、密立根检验以及预告式单光子实验的具体说明。不展开纠缠和贝尔不等式。
+
+关键资料复核（2026-12-10）：
+
+| 资料 | 支撑的内容 |
+|---|---|
+| [OpenStax：Huygens's Principle](https://openstax.org/books/university-physics-volume-3/pages/1-6-huygenss-principle) | 子波、波前包络、反射与折射几何 |
+| [MacTutor：Classical light](https://mathshistory.st-andrews.ac.uk/HistTopics/Light_1/)；[Fresnel](https://mathshistory.st-andrews.ac.uk/Biographies/Fresnel/)；[APS 光学史](https://www.aps.org/apsnews/2016/07/fresnel-wave-theory-light) | 1818–1819 年竞赛、泊松预测、阿拉戈检验；1850 年傅科空气与水速度比较 |
+| [皇家研究院铁环实物](https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus)；[Maxwell 原文馆藏](https://library.si.edu/digital-library/book/dynamicaltheoryo00maxw)；[OpenStax 电磁方程](https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves) | 感应、电场变化项、真空波速与赫兹验证 |
+| [OpenStax 光电效应](https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect)；[Millikan 1916](https://doi.org/10.1103/PhysRev.7.355)；[APS 2025](https://physics.aps.org/articles/v18/12)；[NIST SI 常数](https://www.nist.gov/si-redefinition/meet-constants) | 遏止电压、频率与光强区别、斜率及数值常数；真实电极需校准 |
+| [Compton 1923](https://doi.org/10.1103/PhysRev.21.483)；[OpenStax 康普顿效应](https://openstax.org/books/university-physics-volume-3/pages/6-3-the-compton-effect) | 散射角与波长移动；自由静止电子假设，区分实际谱线与教学计算 |
+| [Kolenderski 等 2014](https://doi.org/10.1038/srep04685)；[PubMed 论文记录及图注](https://pubmed.ncbi.nlm.nih.gov/24770360/) | 双折射双路径、32 像素探测阵列、20/200/2000 预告事件；将原机构网页文献替换为正式论文 |
+| [NIST 路径信息与退相干](https://www.nist.gov/publications/measurement-induced-decoherence-and-information-double-slit-interference)；[NIST 光子频率转换](https://www.nist.gov/programs-projects/frequency-conversion-interfaces-photonic-quantum-systems) | 区分路径可区分性和意识；现代量子技术研究实例 |
+
+科学边界：几何光学、经典波、光子量子模型不能混用；光电公式针对通常单光子过程；半经典物质模型可解释部分光电结果，不能仅以该实验宣称证明完整量子光场；模拟和理论曲线均明确不是历史数据。转镜公式为简化模型，不冒充傅科实验原始标定公式。
+
+当前阶段：扩写源码及文献已整理，待正式 Windows XeLaTeX/Biber 编译、逐页 PDF 视觉检查及年龄适配试读。22–26 页仍为参考，实际页数以新 PDF 为准。通过验收后进入第 3 章。

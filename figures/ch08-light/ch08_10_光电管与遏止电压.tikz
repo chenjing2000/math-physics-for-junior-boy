@@ -1,0 +1,29 @@
+\begin{tikzpicture}[>=Latex,every node/.style={font=\small}]
+\draw[rounded corners=12pt,gray,thick] (-2.5,-1) rectangle (2.5,1.45);
+\node[gray] at (0,1.18) {真空光电管};
+\draw[BookBlue,line width=3pt] (-1.65,-.65)--(-1.65,.8);
+\draw[BookTeal,line width=3pt] (1.65,-.65)--(1.65,.8);
+\node[above] at (-1.65,.84) {$K$}; \node[above] at (1.65,.84) {$A$};
+\foreach \y in {.05,.35,.65}
+ {\draw[BookGold,->,thick] (-3.1,\y+.45)--(-1.72,\y);}
+\node[BookGold,left] at (-3.05,.7) {单色光};
+\draw[BookBlue,->,thick] (-1.54,.1)--(1.52,.1);
+\node[above] at (0,.15) {电子};
+\draw[BookTeal,<-] (-.55,-.42)--(.55,-.42);
+\node[below] at (0,-.42) {电场力};
+\draw[thick] (-1.65,-.65)--(-1.65,-2.25)--(-.18,-2.25);
+\draw[thick] (.18,-2.25)--(2.8,-2.25)--(2.8,-1.2);
+\draw[thick] (2.8,-.4)--(2.8,-.05)--(1.65,-.05);
+\draw[thick] (2.8,-.8) circle (.4);
+\node at (2.8,-.8) {I};
+\draw[thick] (-.18,-2.6)--(-.18,-1.9);
+\draw[thick] (.18,-2.43)--(.18,-2.07);
+\draw[->] (-.45,-2.75)--(.46,-1.72);
+\node[below] at (-.45,-2.62) {$+$};
+\node[below] at (.45,-2.62) {$-$};
+\node[below] at (0,-3.05) {可调电压};
+\draw[thick] (-1.65,-1.45)--(-.4,-1.45);
+\draw[thick] (.4,-1.45)--(1.65,-1.45)--(1.65,-.65);
+\draw[thick] (0,-1.45) circle (.4);
+\node at (0,-1.45) {V};
+\end{tikzpicture}
