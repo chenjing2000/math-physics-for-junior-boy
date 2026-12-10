@@ -3,6 +3,8 @@
  \begin{scope}[yshift=\yy cm]
  \foreach \i in {1,...,6}{
   \node[draw=BookGray,fill=BookGray!7,minimum width=8mm,minimum height=7mm] (r\i) at (\i,0) {$\i$};
+ }
+ \foreach \i in {1,...,6}{
   \ifnum\mode=1
    \ifnum\i<6
     \node[draw=BookBlue,fill=BookBlue!12,circle,inner sep=2pt] (g\i) at (\i,1.1) {$\i$};
