@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth]
+\def\r{1.25}
+\begin{scope}[shift={(-3.2,0)}]
+  \fill[BookBlue!8] (0,0) circle (\r);
+  \draw[BookGray,thick] (0,0) circle (\r);
+  \foreach \k in {0,...,23}{
+    \draw[BookBlue!55] (0,0)--({15*\k}:\r);
+  }
+  \node[font=\small] at (0,-1.72) {原来的圆：许多扇形};
+\end{scope}
+\draw[->,BookGray,thick] (-1.55,0)--(0.55,0)
+  node[midway,above,font=\small] {切分并交错排列};
+\begin{scope}[shift={(3.0,0)}]
+  \draw[BookBlue,thick,fill=BookBlue!8] (-2,-0.62) rectangle (2,0.62);
+  \foreach \k in {1,...,15}{
+    \draw[BookBlue!35] ({-2+4*\k/16},-0.62)--({-2+4*\k/16},0.62);
+  }
+  \node[font=\small] at (0,-1.72) {接近平行四边形};
+  \draw[<->,BookGold,thick] (-2,-0.94)--(2,-0.94)
+    node[midway,below,font=\small,black] {$C/2$};
+  \draw[<->,BookTeal,thick] (2.28,-0.62)--(2.28,0.62)
+    node[midway,right,font=\small,black] {$r$};
+\end{scope}
+\end{tikzpicture}
