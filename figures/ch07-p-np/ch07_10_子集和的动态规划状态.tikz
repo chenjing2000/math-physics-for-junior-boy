@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=.88cm,y=-.8cm,every node/.style={font=\small}]
+\foreach \s in {0,...,8}{\node at (\s,0) {\s};}
+\foreach \r/\lab in {1/初始,2/加入3,3/加入5,4/加入6}{
+ \node[anchor=east] at (-.55,\r) {\lab};
+ \foreach \s in {0,...,8}{\draw[BookGray!55] ({\s-.4},{\r-.35}) rectangle ++(.8,.7);}
+}
+\foreach \r/\s in {1/0,2/0,2/3,3/0,3/3,3/5,3/8,4/0,4/3,4/5,4/6,4/8}{
+ \fill[BookTeal!25] ({\s-.39},{\r-.34}) rectangle ++(.78,.68);
+ \node[BookTeal] at (\s,\r) {$1$};
+}
+\draw[BookGold,very thick] (7.6,3.65) rectangle (8.4,4.35);
+\end{tikzpicture}

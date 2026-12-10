@@ -1,0 +1,21 @@
+\begin{tikzpicture}[every node/.style={font=\scriptsize}]
+\node[draw=BookGray,rounded corners] (r) at (0,0) {开始};
+\foreach \i in {0,1}{
+ \node[draw=BookBlue,rounded corners,fill=BookBlue!5] (a\i) at ({(\i-.5)*4.8},-1) {$x=\i$};
+ \draw[BookGray] (r)--(a\i);
+}
+\foreach \i in {0,...,3}{
+ \pgfmathtruncatemacro{\p}{floor(\i/2)}
+ \pgfmathtruncatemacro{\v}{mod(\i,2)}
+ \node[draw=BookBlue,rounded corners,fill=BookBlue!5] (b\i) at ({(\i-1.5)*2.4},-2) {$y=\v$};
+ \draw[BookGray] (a\p)--(b\i);
+}
+\foreach \i in {0,...,7}{
+ \pgfmathtruncatemacro{\p}{floor(\i/2)}
+ \pgfmathtruncatemacro{\a}{floor(\i/4)}
+ \pgfmathtruncatemacro{\b}{mod(floor(\i/2),2)}
+ \pgfmathtruncatemacro{\c}{mod(\i,2)}
+ \node[draw=BookTeal,rounded corners,fill=BookTeal!5] (c\i) at ({(\i-3.5)*1.2},-3.3) {\a\b\c};
+ \draw[BookGray] (b\p)--(c\i);
+}
+\end{tikzpicture}

@@ -1,0 +1,10 @@
+\begin{tikzpicture}
+\begin{semilogyaxis}[width=.94\linewidth,height=6.3cm,xlabel={输入规模 $n$},ylabel={操作次数（对数刻度）},xmin=1,xmax=30,ymin=1,ymax=2e9,grid=major,legend pos=north west,legend style={font=\small},tick label style={font=\small},label style={font=\small}]
+\addplot[BookTeal,thick,domain=1:30,samples=30]{x};
+\addlegendentry{$n$}
+\addplot[BookBlue,thick,domain=1:30,samples=30]{x^2};
+\addlegendentry{$n^2$}
+\addplot[BookGold,thick,domain=1:30,samples=30]{2^x};
+\addlegendentry{$2^n$}
+\end{semilogyaxis}
+\end{tikzpicture}
