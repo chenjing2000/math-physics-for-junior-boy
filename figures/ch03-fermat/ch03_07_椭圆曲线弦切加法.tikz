@@ -8,10 +8,11 @@
 \addplot[BookTeal,thick,domain=1.4142:2.55,samples=141]{sqrt(max(0,x^3-2*x))};
 \addplot[BookTeal,thick,domain=1.4142:2.55,samples=141]{-sqrt(max(0,x^3-2*x))};
 \addplot[BookGold,dashed,thick,domain=-1.4:2.4,samples=2]{x/3+4/3};
+\addplot[gray,dotted] coordinates {(-0.8888889,1.037037) (-0.8888889,-1.037037)};
 \addplot[BookBlue,only marks,mark=*,mark size=2.3pt] coordinates
  {(2,2) (-1,1) (-0.8888889,1.037037) (-0.8888889,-1.037037)};
 \node[BookBlue,anchor=south west,font=\small] at (axis cs:2,2) {$P$};
-\node[BookBlue,anchor=south east,font=\small] at (axis cs:-1,1) {$Q$};
+\node[BookBlue,anchor=north east,font=\small] at (axis cs:-1,1) {$Q$};
 \node[BookGold!70!black,anchor=south west,font=\small] at (axis cs:-0.8888889,1.037037) {$R$};
 \node[BookBlue,anchor=north west,font=\small] at (axis cs:-0.8888889,-1.037037) {$P+Q$};
 \end{axis}
