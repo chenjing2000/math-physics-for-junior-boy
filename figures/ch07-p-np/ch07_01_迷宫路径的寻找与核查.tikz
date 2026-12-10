@@ -8,7 +8,7 @@
  \fill[BookTeal] (.5,.5) circle (2.5pt) node[above left,font=\scriptsize] {起};
  \fill[BookGold] (4.5,4.5) circle (2.5pt) node[above left,font=\scriptsize] {终};
  \ifnum\sol=1
-  \draw[BookBlue,very thick,rounded corners] (.5,.5)--(.5,3.5)--(1.5,3.5)--(1.5,.5)--(2.5,.5)--(2.5,1.5)--(2.5,2.5)--(3.5,2.5)--(3.5,4.5)--(4.5,4.5);
+  \draw[BookBlue,very thick,rounded corners] (.5,.5)--(.5,3.5)--(1.5,3.5)--(1.5,1.5)--(2.5,1.5)--(2.5,4.5)--(4.5,4.5);
  \fi
  \end{scope}
 }

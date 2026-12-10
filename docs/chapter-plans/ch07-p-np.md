@@ -51,3 +51,5 @@ NP 不是 non-polynomial 的缩写；NP 不是“难题集合”；密码学影�
 - SEP 与 Baker/Gill/Solovay 1975：预言机证明障碍，不推断 P 与 NP 对 ZFC 独立。Clay 官方页本次核查仍标为 Unsolved；不宣称量子计算能通用地解决 NP 完全问题或 P≠NP 自动保证密码学安全。
 
 新增十幅原创 TikZ/PGFPlots 插图、两张运算/增长表。所有例子为自行编写教学模型，非历史场景。建议篇幅 20–26 页，实际以正式 PDF 为准。与第 6 章联合编译验收；不改全局排版。
+
+提交后复核：迷宫路线逐段检查不穿墙；3-SAT 示例图的 20 条边按文字相容性独立生成；补齐十幅图的正文引用；补充与门的三子句等价构造，解释 3-SAT 的表达能力。新增 Levin 1973 英译原文索引（Math-Net.Ru）、Princeton Intractability、IBM Quantum Learning 三条资料，分别支撑独立历史贡献、分解复杂性及量子算法边界。实际编译和版面仍待验收。
