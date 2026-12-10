@@ -97,3 +97,8 @@
 科学边界：几何光学、经典波、光子量子模型不能混用；光电公式针对通常单光子过程；半经典物质模型可解释部分光电结果，不能仅以该实验宣称证明完整量子光场；模拟和理论曲线均明确不是历史数据。转镜公式为简化模型，不冒充傅科实验原始标定公式。
 
 当前阶段：扩写源码及文献已整理，待正式 Windows XeLaTeX/Biber 编译、逐页 PDF 视觉检查及年龄适配试读。22–26 页仍为参考，实际页数以新 PDF 为准。通过验收后进入第 3 章。
+
+
+补充核查：[Mandel 与 Wolf 的光量子光学专著第 9 章](https://www.cambridge.org/core/books/abs/optical-coherence-and-quantum-optics/semiclassical-theory-of-photoelectric-detection-of-light/7876C22B3F081EF3D131A7A5648C3822)（1995 年纸本）支持半经典光电探测的区分；[Grangier、Roger、Aspect 1986](https://doi.org/10.1209/0295-5075/1/4/004) 支持分束器反符合实验及单光子干涉的证据链，避免将弱光或离散探测事件本身当成单光子制备的充分证据。新增资料后，全书文献库为 80 条，本章引用 24 条。
+
+正式字体检查：当前容器存在 XeLaTeX、Biber，但不具备项目要求的 SimSun、SimHei 等正式字体，亦不能通过 Git 网络访问仓库；本轮未执行正式全书编译，不擅自替换字体。静态核对正文引用键、图形标签、图形输入路径、LaTeX 环境配对及第 9 章交叉引用。仍需用户本机编译和 PDF 视觉复核。

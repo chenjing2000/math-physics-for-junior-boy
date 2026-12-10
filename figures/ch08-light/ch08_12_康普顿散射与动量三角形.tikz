@@ -1,8 +1,8 @@
 \begin{tikzpicture}[>=Latex,every node/.style={font=\small}]
-\draw[BookGold,very thick,->] (0,0)--(2.3,0) node[midway,above] {$p=h/\lambda$};
+\draw[BookGold,very thick,->] (-.95,0)--(2.3,0) node[midway,above] {$p=h/\lambda$};
 \fill (2.3,0) circle (2pt);
 \draw[BookGold,very thick,->] (2.3,0)--(4,1.55) node[above] {$p'=h/\lambda'$};
-\draw[BookBlue,very thick,->] (2.3,0)--(4,-1.25) node[right] {电子};
+\draw[BookBlue,very thick,->] (2.3,0)--(3.85,-1.55) node[right] {电子};
 \draw[dashed] (2.3,0)--(4.1,0);
 \draw (2.95,0) arc[start angle=0,end angle=42,radius=.65];
 \node at (3.14,.3) {$\theta$};
