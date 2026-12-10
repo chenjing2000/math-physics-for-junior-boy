@@ -1,7 +1,10 @@
-\begin{tikzpicture}[x=1.9cm,y=-1.25cm,every node/.style={font=\small}]
-\foreach \r in {1,2,3}{
- \node[anchor=east] at (.5,\r) {$C_{\r}$};
- \foreach \j in {1,2,3}{\coordinate (v\r\j) at (\j,\r);}
+\begin{tikzpicture}[every node/.style={font=\small}]
+% Nine distinct vertices on a convex circle; the highlighted clique is noncollinear.
+\foreach \id/\ang in {11/90,12/130,13/50,21/10,22/-30,23/-70,31/-110,32/-190,33/-150}{
+ \coordinate (v\id) at (\ang:2.55cm);
+}
+\foreach \r/\ang in {1/90,2/-30,3/-150}{
+ \node at (\ang:3.35cm) {$C_{\r}$};
 }
 % Rows: x, not y, z; not x, y, z; x, y, not z.
 \foreach \u/\v in {11/22,11/23,12/21,12/23,13/21,13/22,13/23,11/31,11/32,11/33,12/31,12/33,13/31,13/32,21/32,21/33,22/31,22/32,22/33,23/31,23/32}{
