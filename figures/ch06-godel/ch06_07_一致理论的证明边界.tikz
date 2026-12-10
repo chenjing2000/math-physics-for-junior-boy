@@ -3,7 +3,9 @@
  \draw[BookGray,rounded corners] (\x,0) rectangle ++(4,3.5);
  \node at ({\x+2},3.1) {理论 \lab};
  \fill[BookBlue!16,rounded corners] ({\x+.25},1.7) rectangle ({\x+3.75},2.65);
- \node at ({\x+2},2.2) {可证明};
+ \ifdim\x pt<1pt
+  \node at ({\x+2},2.2) {可证明};
+ \fi
  \fill[BookGray!15,rounded corners] ({\x+.25},.95) rectangle ({\x+3.75},1.55);
  \node at ({\x+2},1.25) {可反驳};
  \fill[BookGold!18,rounded corners] ({\x+.25},.2) rectangle ({\x+3.75},.8);
