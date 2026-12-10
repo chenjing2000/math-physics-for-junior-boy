@@ -78,7 +78,16 @@
 
 \includeonly 会跳过未选章节的正文，并读取这些章节已有的辅助文件；封面、目录、篇标题和其他前后置内容仍可能出现在 PDF 中。单章编译适合检查本章文字、公式、图片、提示框、参考文献和局部分页；如果改动影响章节顺序、全局编号、标签或跨章引用，最终仍须完整编译核对。
 
-所有章节完成阶段性验收后，注释或移除 \includeonly，再通过 VSCode 编译完整 main.tex。最终整书验收以完整 XeLaTeX/Biber 日志和 PDF 为准。
+若此前未编译整书或辅助文件被清理，跳过的章节可能没有计数器检查点，导致选中章节被编号为第 1 章。开发分支在选中章节的 include 之前明确设置正式章号。例如第 5 章：
+
+```latex
+\setcounter{chapter}{4}
+\include{chapters/mathematics/ch05-infinity}
+```
+
+切换审阅目标时，将这一条临时 setcounter 移到新的目标 include 前，并设为目标章号减 1（直接写整数）。其他章节调用不变。这样章号及从属于章的图表和小节编号不依赖旧 aux；整书页码和跨章引用仍以完整编译为准。
+
+所有章节完成阶段性验收后，注释或移除 \includeonly 及临时 \setcounter，再通过 VSCode 编译完整 main.tex。最终整书验收以完整 XeLaTeX/Biber 日志和 PDF 为准。
 
 ## 编译命令
 
