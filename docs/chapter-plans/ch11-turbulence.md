@@ -43,3 +43,15 @@
 ## 2026-12-09 状态核查提醒
 
 CMI 公告：https://www.claymath.org/news/navier-stokes-announcement/ 。第 11 章尚未撰写，待写作时进行完整研究。
+
+
+## 正式初稿研究档案（2026-12-11）
+
+- Reynolds 1883 Phil. Trans. 174, 935–982 DOI 10.1098/rstl.1883.0029；Reynolds 1895 回顾（PMC4360085）、Pipe flow: a gateway to turbulence、OpenStax 14.7：染料装置与两类阻力、牛顿流体及圆管层流。区分染料、速度场、层流与湍流。Avila 等 2011 Science DOI 10.1126/science.1208261：湍流团衰减/分裂临界 Re=2040±10；与工程参考 2300/4000 区分。
+- Fefferman CMI 原题 PDF 第 1–3 页：逐页查看；不可压三维常黏度模型、四项 A/B 无外力正则性与 C/D 允许合规光滑外力的爆破选择、弱解及局部光滑结果。独立教学推导物质导数、局部连续性、圆柱受力泊肃叶式、无量纲化、能量恒等式；说明高等数学的前提及边界项。From Jean Leray to the millennium problem (2020) 支撑历史背景。
+- Prandtl 1904 英译及 NASA Glenn Boundary Layer：黏性虽小但近壁梯度大；厚度为尺度估计，非普适公式。涡量拉伸的理想环量类比明确无黏与保守力条件。Burgers 教学模型与三维不可压方程区分；q0=-sin x 在 t=1 失去梯度界限。
+- Kolmogorov 1941（1991 英译 DOI 10.1098/rspa.1991.0075）与 Pope 2000 Turbulent Flows：惯性区假设、量纲推导 -5/3、耗散尺度、均匀网格估算、DNS/LES/RANS 与闭合问题。所有曲线为示意，非原始观测；不将级联当成逐涡机械分裂。
+- Lorenz 1963 Deterministic Nonperiodic Flow：截断热对流模型、初始误差的有限阶段放大；区分混沌、量子概率与有限时间奇点。
+- 2026-09-08 OpenAI 原公告：https://openai.com/index/navier-stokes-solution/ ，声称从静止状态与光滑外力构造有限时间爆破并覆盖 C/D，提供分析论证及 Lean 材料；未独立核查证明。CMI 2026-09-11 公告及 2026-12-04 更新，强调理解、正确性、广泛接受与不匆忙的评估。12-04 公告回述 9-10，原公告页面日期 9-11，采用原公告日期并保留两原始来源。
+- 2026-11-20 Alpöge/Buckmaster 论文仓库 https://github.com/tristanbuckmaster/navier-stokes ：无外力爆破主张；README 公开指出数值证书与区间计算未包含、修补包未重建。Tao 同日博客说明近似离散自相似构造与严格扰动的总体策略，仍需整理专业证明。本章不声称已独立验证或正式授奖。核查日期 12-11，后续出版前再次核对。
+- 10 幅原创矢量图，2 张教学表格；未使用外部图像素材。实际版面、正式编译与学生试读待完成。参考篇幅 20–26 页，允许按内容调整，不机械压缩推导。

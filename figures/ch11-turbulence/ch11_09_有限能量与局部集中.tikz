@@ -1,0 +1,10 @@
+\begin{tikzpicture}
+\begin{axis}[width=.94\linewidth,height=5.5cm,xlabel={$x$},ylabel={$g_\delta(x)$},xmin=0,xmax=1.04,ymin=0,ymax=4.3,grid=major,legend pos=north east,legend style={font=\small},tick label style={font=\small}]
+\addplot[BookGray,thick] coordinates {(0,1)(1,1)(1,0)};
+\addlegendentry{$\delta=1$}
+\addplot[BookTeal,thick] coordinates {(0,2)(.25,2)(.25,0)(1,0)};
+\addlegendentry{$\delta=1/4$}
+\addplot[BookGold,very thick] coordinates {(0,4)(.0625,4)(.0625,0)(1,0)};
+\addlegendentry{$\delta=1/16$}
+\end{axis}
+\end{tikzpicture}
