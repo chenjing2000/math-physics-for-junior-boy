@@ -6,7 +6,6 @@
  \node[right] at (3.7,\e) {$n=\n$};
 }
 \draw[BookGray,dashed] (0,0)--(3.7,0) node[right] {电离阈值};
-\draw[BookTeal,thick] (0,-.85)--(3.7,-.85);
 \draw[->,BookGold,very thick] (1.5,-1.511)--(1.5,-3.4);
 \node[anchor=west,align=left] at (2,-5.2) {$656$ nm\\巴耳末红线};
 \draw[BookGold] (1.6,-2.5)--(2,-4.7);
