@@ -5,7 +5,7 @@
 - 书名：《从一个问题开始：数学与物理的探索之旅》；副标题：15 个重要科学问题的前世今生。
 - 仓库：https://github.com/chenjing2000/math-physics-for-junior-boy
 - 开发分支：`docs/project-foundation`；PR #1 尚未合并：https://github.com/chenjing2000/math-physics-for-junior-boy/pull/1
-- 最新已编译 PDF 的正文基线仍为 `aaaaaca`（第 8 章系统扩写版）；第 3 章系统扩写源码定稿提交为 `21df100`，当前分支 HEAD 为 `c30d297`；尚未在用户 Windows 环境正式编译。开始下一阶段前重新核对远端 HEAD。
+- 最新已编译 PDF 的正文基线仍为 `aaaaaca`（第 8 章系统扩写版）；第 3 章系统扩写源码定稿提交为 `21df100`；尚未在用户 Windows 环境正式编译。当前分支最新状态以 `git log -1 --oneline` 为准。开始下一阶段前重新核对远端 HEAD。
 - 面向 10—14 岁读者，以科学问题的历史发展为主线。每章 12—30 页（含插图、提示框及参考资料）；平均参考 18—22 页，全书约 280—350 页、插图约 100—150 幅，均为规划参考，内容质量优先。
 
 ## 正文与验收进度
