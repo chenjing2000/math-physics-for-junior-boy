@@ -78,13 +78,13 @@ main(9).pdf 第 35–58 页（书内 194–217），24 页，19 节、10 图、2
 |---|---|
 | dm-lz | LZ 官方首页仍载9月1日TeVPA报告及结果，但属于可变首页。已找到美国能源部 Office of Science 2026-09-01 固定新闻稿 https://www.energy.gov/science/articles/lz-sees-surprising-result-search-dark-matter；建议 R4 用固定公告替代首页链接，原始数据和显著性仍以 dm-lz-paper 为主证据。 |
 | dm-lz-paper | https://arxiv.org/abs/2609.02823 及 https://arxiv.org/html/2609.02823v1 相关正文和补充材料.2、局部显著性表。9月2日提交v1，所列数据一致；全局值来自在背景假设下生成模拟数据并对测试模型校正多重搜索，不是简单事件计数或后验概率。未复现似然拟合及模拟。检索到后续模型解释论文，但未发现合作组确认新粒子或该预印本正式发表的可靠记录；不把未检索到等同于绝对不存在。 |
-| dm-webb-bullet | https://science.nasa.gov/missions/webb/nasa-webb-pierces-bullet-cluster-refines-its-mass/ NASA 2025-06-30公告相关正文：Webb近红外与Chandra X射线、质量反演覆盖核心至外围、蓝色代表反演质量；支持现有文字，未复核原始观测数据及论文全文。 |
+| dm-webb-bullet | https://science.nasa.gov/missions/webb/nasa-webb-pierces-bullet-cluster-refines-its-mass/ NASA 2025-06-30公告相关正文：Webb近红外与Chandra X射线、质量反演覆盖核心至外围、蓝色代表反演质量；支持新闻说明。已定位对应原始论文 A High-Caliber View of the Bullet Cluster through JWST Strong and Weak Lensing Analyses，ApJL 987, L15 (2025)，DOI 10.3847/2041-8213/add2f0，IPAC 页面列出8位作者并提供摘要及预印本链接；未复现原始数据反演。 |
 | dm-webb-map | https://www.nasa.gov/missions/webb/nasa-reveals-new-details-about-dark-matters-influence-on-universe/ NASA/JPL 2026-01-26公告支持新闻说明。对应 Nature Astronomy 原始论文现已取得：Scognamiglio 等，Nature Astronomy 10, 573–582 (2026)，DOI 10.1038/s41550-025-02763-9，在线发表2026-01-26；摘要及方法可访问，R4 应增加原始论文键并与公告并列引用。 |
 | dm-planck | https://arxiv.org/abs/1807.06209 v4 摘要及期刊信息：Omega_c h²=0.120±0.001、Omega_b h²=0.0224±0.0001、H0=67.4±0.5；基准ΛCDM及68%区间，A&A 641 A6 (2020)；支持书中数值及模型限定。未复现拟合。 |
 
 | 编号 | 等级 | 位置及问题 | 建议 | 状态 |
 |---|---|---|---|---|
-| CH13-005 | P2 | dm-lz以可变首页为公告来源，dm-webb-map只记年份 | R4 保留直接预印本作为数据主证据，公告如能定位固定日期页面则替换首页链接，否则保留核查日期和限制；补NASA/JPL公告准确日期2026-01-26。 | 待修订 |
+| CH13-005 | P2 | dm-lz 首页为可变页面，dm-webb-map 只引用 NASA/JPL 公告且原始论文未列入书目 | R4 将 LZ 公告来源改为固定 DOE 2026-09-01 页面，并保留 arXiv 预印本作为结果主证据；为 Webb 2026 质量图新增 Nature Astronomy 原始论文键（DOI 10.1038/s41550-025-02763-9），与 NASA/JPL 公告并列引用。 | 待修订 |
 
 现有LZ数据、统计概念和证据强度不需改写。其余经典文献及Webb原始论文方法仍待核查。
 
