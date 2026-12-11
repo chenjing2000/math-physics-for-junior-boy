@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+\begin{axis}[width=.93\linewidth,height=5.8cm,xmin=110,xmax=150,ymin=0,ymax=140,xlabel={双粒子不变质量（GeV）},ylabel={相对事件数},ytick=\empty,grid=major,legend pos=north east,legend style={font=\small}]
+\addplot[BookBlue,dashed,thick,domain=110:150,samples=100]{110*exp(-.025*(x-110))};
+\addlegendentry{背景模型}
+\addplot[BookGold,very thick,domain=110:150,samples=180]{110*exp(-.025*(x-110))+28*exp(-((x-125)/1.8)^2)};
+\addlegendentry{信号加背景}
+\end{axis}
+\end{tikzpicture}

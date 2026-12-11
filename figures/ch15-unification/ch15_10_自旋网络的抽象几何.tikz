@@ -1,0 +1,6 @@
+\begin{tikzpicture}[every node/.style={font=\small}]
+\draw[BookTeal,thick] (0,0)--node[above left] {$1/2$} (2,1.5)--node[above] {$1$} (4.4,1.1)--node[right] {$1/2$} (5,-.8)--node[below] {$1$} (2.8,-1.65)--node[below left] {$1/2$} (0,0);
+\draw[BookBlue,thick] (2,1.5)--node[left] {$1/2$} (2.8,-1.65);
+\draw[BookBlue,thick] (0,0)--node[above] {$1$} (4.4,1.1);
+\foreach \x/\y in {0/0,2/1.5,4.4/1.1,5/-.8,2.8/-1.65}{\fill[BookGold] (\x,\y) circle (3.5pt);}
+\end{tikzpicture}

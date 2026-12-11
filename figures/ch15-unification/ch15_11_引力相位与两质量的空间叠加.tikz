@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\foreach \x/\lab in {0/A,5/B}{
+\fill[BookGray] (\x,0) circle (3pt);
+\node[below] at (\x,0) {$\lab$};
+\draw[BookBlue,thick,->] (\x,.1)--(\x-.65,1.2)--(\x-.65,2.5)--(\x,3.5);
+\draw[BookTeal,thick,->] (\x,.1)--(\x+.65,1.2)--(\x+.65,2.5)--(\x,3.5);
+\fill[BookGray] (\x,3.5) circle (3pt);
+\node[above] at (\x,3.5) {重合与测量};
+\fill[BookBlue] (\x-.65,1.8) circle (3pt);
+\fill[BookTeal] (\x+.65,1.8) circle (3pt);
+\node[below] at (\x-.65,1.72) {$L$};
+\node[below] at (\x+.65,1.72) {$R$};
+}
+\draw[<->,BookGold,thick] (.65,2.15)--(4.35,2.15) node[midway,above] {$r_{RL}$};
+\draw[<->,BookGray,dashed] (-.65,1.15)--(5.65,1.15) node[midway,below] {$r_{LR}$};
+\end{tikzpicture}

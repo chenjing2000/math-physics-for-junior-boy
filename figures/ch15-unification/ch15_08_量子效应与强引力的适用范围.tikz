@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\fill[BookGray!6] (0,0) rectangle (3.7,2.35);
+\fill[BookBlue!10] (3.7,0) rectangle (7.4,2.35);
+\fill[BookTeal!10] (0,2.35) rectangle (3.7,4.7);
+\fill[BookGold!13] (3.7,2.35) rectangle (7.4,4.7);
+\draw[BookGray,dashed] (3.7,0)--(3.7,4.7) (0,2.35)--(7.4,2.35);
+\draw[->,BookGray] (0,0)--(7.7,0) node[below left] {量子效应};
+\draw[->,BookGray] (0,0)--(0,5) node[above right] {引力效应};
+\node[align=center] at (1.85,1.2) {经典近似\\日常运动};
+\node[align=center] at (5.55,1.2) {量子理论\\原子与粒子};
+\node[align=center] at (1.85,3.5) {广义相对论\\黑洞外部等};
+\node[align=center] at (5.55,3.5) {量子引力问题\\极早期宇宙等};
+\end{tikzpicture}

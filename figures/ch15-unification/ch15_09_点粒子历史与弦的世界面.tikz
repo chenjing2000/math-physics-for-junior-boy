@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[->,BookGray] (-1.4,0)--(-1.4,3.8) node[above] {时间};
+\draw[BookBlue,very thick] (0,0)..controls (1,.9) and (-.8,2.6)..(.55,3.55);
+\foreach \x/\y in {0/0,.55/3.55}{\fill[BookGold] (\x,\y) circle (3pt);}
+\node at (.2,-.6) {世界线};
+\begin{scope}[shift={(4.3,0)}]
+\fill[BookTeal!12] (-.8,.22)..controls (-.55,1.4) and (-1.05,2.65)..(-.52,3.55)
+--(1.08,3.55)..controls (.55,2.65) and (1.05,1.4)..(.8,.22)--cycle;
+\draw[BookTeal,thick] (-.8,.22)..controls (-.55,1.4) and (-1.05,2.65)..(-.52,3.55);
+\draw[BookTeal,thick] (.8,.22)..controls (1.05,1.4) and (.55,2.65)..(1.08,3.55);
+\foreach \x/\y in {0/.22,.15/1.25,-.15/2.5,.28/3.55}{\draw[BookTeal] (\x,\y) ellipse (.8 and .2);}
+\node at (.25,-.6) {世界面};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+\begin{axis}[width=.93\linewidth,height=5.6cm,xmin=-1.6,xmax=1.6,ymin=0,ymax=3,xlabel={场变量（无量纲）},ylabel={相对势能},grid=major,tick label style={font=\small}]
+\addplot[BookBlue,thick,domain=-1.55:1.55,samples=150]{(x^2-1)^2};
+\addplot[only marks,BookGold,mark=*] coordinates {(-1,0)(1,0)};
+\node[font=\small,anchor=south] at (axis cs:0,1.05) {对称点};
+\node[font=\small,anchor=south] at (axis cs:1.05,.22) {最低点};
+\end{axis}
+\end{tikzpicture}

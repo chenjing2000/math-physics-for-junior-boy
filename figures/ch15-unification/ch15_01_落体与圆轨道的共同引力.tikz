@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\fill[BookBlue!12] (0,0) circle (1.25);
+\draw[BookBlue,thick] (0,0) circle (1.25);
+\draw[BookGray,dashed] (0,0) circle (2.2);
+\fill[BookGray] (0,0) circle (2pt);
+\fill[BookGold] (0,1.85) circle (3pt);
+\draw[->,BookGold,very thick] (0,1.8)--(0,1.28);
+\node[anchor=west] at (.15,1.7) {落体};
+\fill[BookTeal] (2.2,0) circle (3pt);
+\draw[->,BookTeal,very thick] (2.15,0)--(1.45,0);
+\draw[->,BookBlue,thick] (2.2,.05)--(2.2,1.05) node[above] {切向速度};
+\node[anchor=west] at (2.4,-.45) {轨道卫星};
+\node at (0,-.45) {地球};
+\end{tikzpicture}
