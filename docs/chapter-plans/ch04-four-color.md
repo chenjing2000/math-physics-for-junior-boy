@@ -95,3 +95,27 @@
 | CH04-003 | P2 | 肯普链换色解释“同色候选顶点”不够清楚 | 明确属于所考察的两种颜色之一的相邻顶点 | 待修订 |
 
 R3 核查历史日期、633 个构形、32 条规则及形式化证明资料；图源与最终 PDF 待复验。
+
+
+## R3 逐条文献核查（2026-12-11，12条）
+
+| 文献键 | 核查层次及结果 |
+|---|---|
+| fc-history | MacTutor正文及署名：J. J. O'Connor、E. F. Robertson，1996-09更新；1852通信、1878 Cayley、1879 Kempe、1890 Heawood历史得到支持。 |
+| fc-thomas | 作者Robin Thomas研究主页正文 https://thomas.math.gatech.edu/FC/fourcolor.html ：633构形、32规则、内部6连通三角剖分、算法及1976历史，支持正文。 |
+| fc-guichard | LibreTexts 5.10正文，简单平面图、度估计与五色定理证明，支持正文的换色思路；CH04-001/002仍需修正条件。 |
+| fc-appel1 | Project Euclid原论文首页检索记录、Illinois Journal of Mathematics 21(3),429–490 (1977), DOI 10.1215/ijm/1256049011；两部分分工得到支持，未通读。 |
+| fc-appel2 | 同刊21(3),491–567 (1977), DOI 10.1215/ijm/1256049012；原论文首页检索记录及日本国会图书馆目录支持作者Koch及可约性部分，未通读。 |
+| fc-rsst | ScienceDirect期刊摘要及Thomas作者主页，1997 JCTB 70,2–44，与正文相符；未逐行检查全部构形。 |
+| fc-coq | Microsoft下载页正文明确完整Coq检查；历史发布日期说明2006-04-26与页面当前分发日期2024-07-15不可混同为证明完成日期。 |
+| fc-gonthier | Cornell存档 https://www.cs.cornell.edu/courses/JavaAndDS/files/Gonthier4ColorCoq.pdf 第1382页截图与正文，作者明确2005完成整个形式化证明，Notices 55(11),1382–1393 (2008)；未运行证明。 |
+| fc-garey | ScienceDirect元数据及UC Davis存档 https://www.math.ucdavis.edu/~deloera/MISC/LA-BIBLIO/trunk/JohnsonDavid2.pdf 印刷页247截图明确列平面图三色着色NP完全（甚至最大度4）；支持正文，未复现完整归约。 |
+| fc-heawood-map | MathWorld正文明确1890原反例是针对Kempe证明而非定理；正文图为独立教学例，正确区分。 |
+| fc-rsst-data | Thomas公开资料目录及正文明确633个构形文件含边界、内部点、邻接及可约性/放电材料。未执行程序。 |
+| fc-coq-source | Rocq社区公开仓库页面已定位，保留形式化证明材料入口；未编译或检查全部依赖。 |
+
+| 编号 | 等级 | 问题及必要修订 | 状态 |
+|---|---|---|---|
+| CH04-004 | P2 | fc-history使用机构代替已署名作者；fc-gonthier缺期号。补O'Connor、Robertson及1996-09更新信息，Notices 55(11)；核对fc-coq日期含义，不把下载页更新日当成证明完成日 | 待修订 |
+
+12条完成首轮记录，相关原文与元数据支持主要叙述；完整原始证明和程序复现未完成。
