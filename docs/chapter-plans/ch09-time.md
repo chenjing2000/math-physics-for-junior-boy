@@ -81,3 +81,33 @@ R3 核对迈克耳孙—莫雷原文、μ子寿命、哈费勒—基廷原始论
 | 编号 | 等级 | 问题 | 核查依据与修订要求 | 状态 |
 |---|---|---|---|---|
 | CH09-005 | P2 | `time-gps` 缺文章号 | Springer 正式页面 https://link.springer.com/article/10.12942/lrr-2003-1 确认为 Living Reviews in Relativity 6, article 1 (2003)，补 eid=1；本轮核对出版元数据，全文论述支持关系待逐条核查 | 待修订 |
+
+
+## R3 逐条文献核查（2026-12-11，16条）
+
+| 文献键 | 核查层次及结果 |
+|---|---|
+| time-stanford | Stanford Gravity Probe B网页正文支持相对论历史背景，但其对早期Michelson实验的概括较宽，实际实验范围依原论文；现正文没有将实验说成光源速度独立性的直接测量。 |
+| time-mm | AJS正式期刊 https://ajsonline.org/article/62505-on-the-relative-motion-of-the-earth-and-the-luminiferous-ether 确认第三系列34(203),333–345 (1887)，DOI 10.2475/ajs.s3-34.203.333。另1887 Philosophical Magazine转载原文检索段支持11m、0.4条及约0.01条限制；未通读整篇。 |
+| time-unsw | UNSW Einstein Light正文定量分析，11m及30km/s假定给0.4条，支持旧模型；网页0±0.01是教学概括，正文优先按原论文描述。 |
+| time-poincare | SEP正文与正式引用页 https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=poincare ，Gerhard Heinzmann、David Stump，Fall 2026版，2026-09-10实质修订；支持历史背景，非原始洛伦兹变换论文。 |
+| time-einstein | University of Pittsburgh英译摘录开头及§1–2实际读取，明确磁体导体问题、相对性、光速假设与时钟同步；原论文页891–921，摘录并非全文。 |
+| time-lightclock | Einstein Online原URL直开失败，但检索正文支持光钟只是一般时间膨胀的例子；完整教学推导以正文及相对论资料交叉核查。 |
+| time-minkowski | Gutenberg The Principle of Relativity英译书检索正文明确1908-09-21科隆演讲；1923为所引译本日期，宜保留原讲演日期。 |
+| time-twins | 原URL直开失败，Einstein Online同题检索正文支持旅行者年龄差；未通读网页。 |
+| time-muon | Nature原网页直接打开失败，出版社索引摘要 https://www.nature.com/articles/268301a0 确认γ=29.33、正μ64.419±0.058 μs、负μ64.368±0.029 μs；正μ实验相对误差约2×10^-3（95%置信）。书稿数值一致，不把两种粒子结果无条件合并。 |
+| time-equivalence | 原URL直开失败，Einstein Online检索记录确认Markus Pössel、2005、01-1009及主题；CH09-002需落实两组局部对照。 |
+| time-pound | APS期刊记录及OSTI摘要确认1960-04-01，14.4keV无反冲γ射线引力频移实验；未阅读全文。 |
+| time-nist | 2022 NIST官方资料入口及相关论文书目支持毫米量级研究；2010约33cm的直接官方来源另见 https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal 。 |
+| time-bothwell | Nature及PubMed摘要 https://pubmed.ncbi.nlm.nih.gov/35173346/ ，Nature 602,420–424 (2022)，单个超冷锶样品内频率梯度，与书稿区分独立钟和单样品空间分辨一致；未复现拟合。 |
+| time-hk-pred | PubMed原论文摘要及完整元数据 https://pubmed.ncbi.nlm.nih.gov/17779917/ ，Science 177(4044),166–168，1972-07-14，DOI 10.1126/science.177.4044.166；东−40±23、西+275±21 ns。 |
+| time-hk-obs | PubMed原论文摘要 https://pubmed.ncbi.nlm.nih.gov/17779918/ ，Science 177(4044),168–170，同日，DOI 10.1126/science.177.4044.168；东−59±10、西+273±7 ns，观测误差为相应标准差；书稿表全部正确。 |
+| time-gps | 复用CH09-005元数据核查，Springer及PubMed摘要支持GPS需考虑引力、运动、Sagnac及同步等效应；正文简化数量级不是单星观测。 |
+
+| 编号 | 等级 | 问题及必要修订 | 状态 |
+|---|---|---|---|
+| CH09-006 | P2 | time-mm缺正式DOI及期号，time-hk-pred/obs缺DOI与期号 | 依上述正式元数据补全；保留原文可访问入口，不引用仅某一页的扫描替代整篇 | 待修订 |
+| CH09-007 | P2 | 2010年33cm独立原子钟实例仅与2022资料并列引用 | 增补2010原始论文Chou, Hume, Rosenband, Wineland, Optical Clocks and Relativity, Science (2010), DOI 10.1126/science.1192720，及直接NIST公告；保留与2022单一样品实验的区别 | 待修订 |
+| CH09-008 | P2 | time-poincare缺明确署名和版本信息 | 补Gerhard Heinzmann、David Stump及SEP Fall 2026存档地址 https://plato.stanford.edu/archives/fall2026/entries/poincare/ | 待修订 |
+
+本轮16条首轮记录；部分历史网页及期刊全文未成功读取，未独立复现实验或数据处理。
