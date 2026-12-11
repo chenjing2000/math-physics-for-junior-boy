@@ -4,7 +4,7 @@
 \draw[BookBlue,thick] (-1.05,0)--(-1.05,2.4) (1.05,0)--(1.05,2.4);
 \draw[BookBlue,thick] (0,2.4) ellipse (1.05 and .3);
 \draw[BookBlue] (0,0) ellipse (1.05 and .3);
-\draw[->,BookTeal,thick] (1.0,2.4) arc[start angle=0,end angle=290,x radius=1 and y radius=.29];
+\draw[->,BookTeal,thick] (1.0,2.4) arc[start angle=0,end angle=290,x radius=1cm,y radius=.29cm];
 \node[below] at (0,-.5) {拉伸前};
 \end{scope}
 \begin{scope}[shift={(5,-.65)}]
@@ -12,7 +12,7 @@
 \draw[BookBlue,thick] (-.72,0)--(-.72,4) (.72,0)--(.72,4);
 \draw[BookBlue] (0,0) ellipse (.72 and .23);
 \draw[BookBlue,thick] (0,4) ellipse (.72 and .23);
-\draw[->,BookTeal,very thick] (.72,4) arc[start angle=0,end angle=310,x radius=.72 and y radius=.23];
+\draw[->,BookTeal,very thick] (.72,4) arc[start angle=0,end angle=310,x radius=.72cm,y radius=.23cm];
 \draw[->,BookGold,thick] (0,4.3)--(0,4.95);
 \draw[->,BookGold,thick] (0,-.3)--(0,-.95);
 \node[right] at (.95,2) {轴向拉伸};

@@ -45,7 +45,7 @@
 
 于是，速度不再是某一个小球的单独数值，而是随位置和时间变化的函数。若空间坐标为 $(x,y,z)$，则速度场可写成
 \[
- \boldsymbol u(x,y,z,t)=(u,v,w).
+ \symbfit{u}(x,y,z,t)=(u,v,w).
 \]
 三个分量分别表示沿三个坐标轴的速度。压强 $p(x,y,z,t)$ 表示局部单位面积上的法向压缩作用，密度 $\rho$ 表示单位体积的质量。
 
@@ -76,14 +76,14 @@
 \]
 在足够小的体积中，可以用速度对 $x$ 的偏导数近似括号中的差。对另外两个方向作同样处理，将总净流出量除以体积，再取极限，得到
 \[
- \nabla\cdot\boldsymbol u
+ \nabla\cdot\symbfit{u}
  =\frac{\partial u}{\partial x}
  +\frac{\partial v}{\partial y}
  +\frac{\partial w}{\partial z}.
 \]
 常密度流体的质量守恒要求净流出体积率为零，所以
 \[
- \boxed{\nabla\cdot\boldsymbol u=0}.
+ \boxed{\nabla\cdot\symbfit{u}=0}.
 \]
 这个量称为速度场的散度。散度为零不意味着速度处处相等，而意味着局部没有体积的净膨胀或压缩。
 \end{deepdivebox}
@@ -141,13 +141,13 @@ $\nu$ 称为运动黏度，单位为平方米每秒。室温附近水的运动�
 
 三维情形中，对速度的每个分量作同样计算，得到
 \[
- \frac{D\boldsymbol u}{Dt}
- =\frac{\partial\boldsymbol u}{\partial t}
- +(\boldsymbol u\cdot\nabla)\boldsymbol u,
+ \frac{D\symbfit{u}}{Dt}
+ =\frac{\partial\symbfit{u}}{\partial t}
+ +(\symbfit{u}\cdot\nabla)\symbfit{u},
 \]
 其中
 \[
- (\boldsymbol u\cdot\nabla)=
+ (\symbfit{u}\cdot\nabla)=
  u\frac{\partial}{\partial x}
  +v\frac{\partial}{\partial y}
  +w\frac{\partial}{\partial z}.
@@ -157,16 +157,16 @@ $\nu$ 称为运动黏度，单位为平方米每秒。室温附近水的运动�
 
 流体受到哪些力？考虑一个很小的体积，压强较高的一侧会把它推向压强较低的一侧。沿 $x$ 方向的单位体积压强力近似为 $-\partial p/\partial x$。三个方向合起来，就是 $-\nabla p$。
 
-黏性力来自应力在空间中的变化。对于前面限定的常黏度不可压牛顿流体，单位体积的黏性力可写成 $\mu\Delta\boldsymbol u$，其中 $\Delta$ 是拉普拉斯算符，表示各个坐标方向二阶偏导数之和，并对速度各分量分别作用。
+黏性力来自应力在空间中的变化。对于前面限定的常黏度不可压牛顿流体，单位体积的黏性力可写成 $\mu\Delta\symbfit{u}$，其中 $\Delta$ 是拉普拉斯算符，表示各个坐标方向二阶偏导数之和，并对速度各分量分别作用。
 
-再记单位质量所受的外力为 $\boldsymbol f$，例如重力加速度。用牛顿第二定律并除以密度，得到
+再记单位质量所受的外力为 $\symbfit{f}$，例如重力加速度。用牛顿第二定律并除以密度，得到
 \[
  \boxed{\begin{aligned}
- \frac{\partial\boldsymbol u}{\partial t}
- +(\boldsymbol u\cdot\nabla)\boldsymbol u
+ \frac{\partial\symbfit{u}}{\partial t}
+ +(\symbfit{u}\cdot\nabla)\symbfit{u}
  &=-\frac1\rho\nabla p\\
- &\quad+\nu\Delta\boldsymbol u+\boldsymbol f,\\
- \nabla\cdot\boldsymbol u&=0.
+ &\quad+\nu\Delta\symbfit{u}+\symbfit{f},\\
+ \nabla\cdot\symbfit{u}&=0.
  \end{aligned}}
 \]
 这就是本章讨论的不可压缩 Navier–Stokes 方程。完整的三维应力推导还需要张量与微积分，本文将不可压牛顿流体的应力关系作为物理模型前提。
@@ -241,19 +241,19 @@ $\nu$ 称为运动黏度，单位为平方米每秒。室温附近水的运动�
 \begin{deepdivebox}[title=再深入一步：为什么雷诺数会出现在方程中？]
 用典型长度和速度定义无量纲量：
 \[
- \boldsymbol x=L\boldsymbol x^*,\quad
+ \symbfit{x}=L\symbfit{x}^*,\quad
  t=\frac{L}{U}t^*,\quad
- \boldsymbol u=U\boldsymbol u^*,\quad
+ \symbfit{u}=U\symbfit{u}^*,\quad
  p=\rho U^2p^*.
 \]
 把它们代入无外力的流体方程，将所有项除以 $U^2/L$，得到
 \[
  \begin{aligned}
- \partial_{t^*}\boldsymbol u^*
- +(\boldsymbol u^*\cdot\nabla^*)\boldsymbol u^*
+ \partial_{t^*}\symbfit{u}^*
+ +(\symbfit{u}^*\cdot\nabla^*)\symbfit{u}^*
  &=-\nabla^*p^*
- +\frac1{\mathrm{Re}}\Delta^*\boldsymbol u^*,\\
- \nabla^*\cdot\boldsymbol u^*&=0.
+ +\frac1{\mathrm{Re}}\Delta^*\symbfit{u}^*,\\
+ \nabla^*\cdot\symbfit{u}^*&=0.
  \end{aligned}
 \]
 这里星号表示无量纲变量。雷诺数是方程自然出现的参数，而不只是从实验数据中拟合出的一个数字。
@@ -315,15 +315,15 @@ $\nu$ 称为运动黏度，单位为平方米每秒。室温附近水的运动�
 
 在普通热传导模型中，如果温度场的两个解都满足同一线性方程及相应齐次条件，那么它们的和也是解。这个性质常称为叠加原理。
 
-流体方程中的对流项却是速度和速度梯度的乘积。设两个速度场为 $\boldsymbol a$ 和 $\boldsymbol b$，则
+流体方程中的对流项却是速度和速度梯度的乘积。设两个速度场为 $\symbfit{a}$ 和 $\symbfit{b}$，则
 \[
  \begin{aligned}
- ((\boldsymbol a+\boldsymbol b)\cdot\nabla)
- (\boldsymbol a+\boldsymbol b)
- &= (\boldsymbol a\cdot\nabla)\boldsymbol a
- +(\boldsymbol b\cdot\nabla)\boldsymbol b\\
- &\quad+(\boldsymbol a\cdot\nabla)\boldsymbol b
- +(\boldsymbol b\cdot\nabla)\boldsymbol a.
+ ((\symbfit{a}+\symbfit{b})\cdot\nabla)
+ (\symbfit{a}+\symbfit{b})
+ &= (\symbfit{a}\cdot\nabla)\symbfit{a}
+ +(\symbfit{b}\cdot\nabla)\symbfit{b}\\
+ &\quad+(\symbfit{a}\cdot\nabla)\symbfit{b}
+ +(\symbfit{b}\cdot\nabla)\symbfit{a}.
  \end{aligned}
 \]
 后面两个交叉项说明，流动结构之间会发生相互作用。不能简单地分别求解两个流动，再把结果相加。
@@ -352,9 +352,9 @@ $\nu$ 称为运动黏度，单位为平方米每秒。室温附近水的运动�
 
 观察烟雾或河水时，我们经常看到旋转的结构。物理学家用涡量描述局部流体旋转的性质：
 \[
- \boldsymbol\omega=\nabla\times\boldsymbol u.
+ \symbfit{\omega}=\nabla\times\symbfit{u}.
 \]
-例如二维速度场 $\boldsymbol u=(-\Omega y,\Omega x,0)$ 表示绕原点作刚体式旋转。其垂直于平面的涡量为
+例如二维速度场 $\symbfit{u}=(-\Omega y,\Omega x,0)$ 表示绕原点作刚体式旋转。其垂直于平面的涡量为
 \[
  \omega_z=\partial_x v-\partial_y u=2\Omega.
 \]
@@ -362,10 +362,10 @@ $\nu$ 称为运动黏度，单位为平方米每秒。室温附近水的运动�
 
 对于常密度、常黏度的三维不可压流体，取运动方程的旋度，利用散度为零的条件，可得到
 \[
- \frac{D\boldsymbol\omega}{Dt}
- =(\boldsymbol\omega\cdot\nabla)\boldsymbol u
- +\nu\Delta\boldsymbol\omega
- +\nabla\times\boldsymbol f.
+ \frac{D\symbfit{\omega}}{Dt}
+ =(\symbfit{\omega}\cdot\nabla)\symbfit{u}
+ +\nu\Delta\symbfit{\omega}
+ +\nabla\times\symbfit{f}.
 \]
 这里省略旋度的向量恒等式推导。第一项称为涡量拉伸与倾斜项，第二项是涡量的黏性扩散。
 
@@ -382,7 +382,7 @@ $\nu$ 称为运动黏度，单位为平方米每秒。室温附近水的运动�
 
 二维不可压流动若不依赖第三个方向，且第三速度分量为零，涡量只沿垂直方向。这时
 \[
- (\boldsymbol\omega\cdot\nabla)\boldsymbol u=0.
+ (\symbfit{\omega}\cdot\nabla)\symbfit{u}=0.
 \]
 二维没有同样的涡量拉伸项。这是二维和三维方程在数学行为上存在重要差别的原因之一，而非二维流动不可能产生湍流。
 
@@ -426,10 +426,10 @@ $\nu$ 称为运动黏度，单位为平方米每秒。室温附近水的运动�
 
 湍流能谱 $E(k)$ 用来描述单位质量的动能如何分布在不同波数附近。采用一种常用的各向同性谱约定，
 \[
- \frac12\langle|\boldsymbol u'|^2\rangle
+ \frac12\langle|\symbfit{u}'|^2\rangle
  =\int_0^\infty E(k)\,dk.
 \]
-其中 $\boldsymbol u'$ 表示去除平均流动后的速度波动，角括号表示适当统计平均。因为积分结果具有速度平方的单位，所以 $E(k)$ 的单位为 $\mathrm{m^3/s^2}$。
+其中 $\symbfit{u}'$ 表示去除平均流动后的速度波动，角括号表示适当统计平均。因为积分结果具有速度平方的单位，所以 $E(k)$ 的单位为 $\mathrm{m^3/s^2}$。
 
 \begin{deepdivebox}[title=再深入一步：用量纲推导惯性区的能谱]
 假设在惯性区，能谱只由平均耗散率 $\varepsilon$ 和波数 $k$ 决定，并且具有幂律形式：
@@ -544,30 +544,30 @@ $\nu$ 称为运动黏度，单位为平方米每秒。室温附近水的运动�
 
 定义单位密度的总动能
 \[
- \mathcal E(t)=\frac12\int|\boldsymbol u|^2\,dV.
+ \mathcal E(t)=\frac12\int|\symbfit{u}|^2\,dV.
 \]
-将动量方程与 $\boldsymbol u$ 作内积，并对空间积分。利用不可压条件、边界项抵消或消失，以及分部积分，可以得到
+将动量方程与 $\symbfit{u}$ 作内积，并对空间积分。利用不可压条件、边界项抵消或消失，以及分部积分，可以得到
 \[
  \boxed{\frac{d\mathcal E}{dt}
- =-\nu\int|\nabla\boldsymbol u|^2\,dV
- +\int\boldsymbol f\cdot\boldsymbol u\,dV}.
+ =-\nu\int|\nabla\symbfit{u}|^2\,dV
+ +\int\symbfit{f}\cdot\symbfit{u}\,dV}.
 \]
-这里 $|\nabla\boldsymbol u|^2$ 表示所有速度梯度分量平方之和。
+这里 $|\nabla\symbfit{u}|^2$ 表示所有速度梯度分量平方之和。
 
 \begin{deepdivebox}[title=再深入一步：能量为何不会被对流项凭空创造？]
 对流项与速度的内积可改写为
 \[
- \boldsymbol u\cdot
- ((\boldsymbol u\cdot\nabla)\boldsymbol u)
- =\boldsymbol u\cdot\nabla
- \left(\frac{|\boldsymbol u|^2}{2}\right).
+ \symbfit{u}\cdot
+ ((\symbfit{u}\cdot\nabla)\symbfit{u})
+ =\symbfit{u}\cdot\nabla
+ \left(\frac{|\symbfit{u}|^2}{2}\right).
 \]
-再利用 $\nabla\cdot\boldsymbol u=0$，右边等于一个散度，积分以后只剩边界通量。周期边界或足够衰减的全空间条件使这个通量为零。
+再利用 $\nabla\cdot\symbfit{u}=0$，右边等于一个散度，积分以后只剩边界通量。周期边界或足够衰减的全空间条件使这个通量为零。
 
-压强项也可以写成散度加上一个与 $\nabla\cdot\boldsymbol u$ 成正比的项，因此对全域动能没有净贡献。黏性项分部积分后得到
+压强项也可以写成散度加上一个与 $\nabla\cdot\symbfit{u}$ 成正比的项，因此对全域动能没有净贡献。黏性项分部积分后得到
 \[
- \int\boldsymbol u\cdot\Delta\boldsymbol u\,dV
- =-\int|\nabla\boldsymbol u|^2\,dV.
+ \int\symbfit{u}\cdot\Delta\symbfit{u}\,dV
+ =-\int|\nabla\symbfit{u}|^2\,dV.
 \]
 所以在没有外力的情况下，$\mathcal E(t)$ 不增加。这里使用的积分恒等式只针对足够光滑并符合相应边界条件的解；弱解通常使用相应的能量不等式。
 \end{deepdivebox}
