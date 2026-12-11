@@ -147,7 +147,7 @@
 
 此前 CH02-005 仅有 DLMF 25.16（其相关公式为渐近式/素数定理等价关系），不能直接支撑正文中的完整 von Mangoldt 显式公式。本轮补证结果：
 
-- Davenport, *Multiplicative Number Theory*, 3rd ed. (2000)，第18章 “The Explicit Formula for ψ(x)”，pp.104–110。Springer正式书目/目录确认第三版、ISBN 978-0-387-95097-6 及该章标题、页码；这才是正文应引用的直接专著出处。
+- Davenport, *Multiplicative Number Theory*, 3rd ed. (2000)，第17章 “The Explicit Formula for ψ(x)”，pp.104–110。Springer正式书目/目录确认第三版、ISBN 978-0-387-95097-6 及该章标题、页码；这才是正文应引用的直接专著出处。
 - Andreas Strömbergsson, *Analytic Number Theory — Lecture Notes*, §13 “The Explicit Formula for ψ(x)”, pp.200–201。乌普萨拉大学讲义正文可读：Definition 13.2 将 ψ₀(x) 定义为 ψ 在 x 左右极限的平均；Theorem 13.1 给出
   \[
   \psi_0(x)=x-\sum_\rho\frac{x^\rho}{\rho}
