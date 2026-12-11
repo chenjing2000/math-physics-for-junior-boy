@@ -71,3 +71,26 @@ main(10).pdf 第 36–64 页（书内 246–274），29 页、21 节、11 图、
 | CH15-005 | P2 | 简谐振子量子能级直接列式，未明确本节用作已知结果 | 明确其为标准量子简谐振子结果，不把后续场模式类比当作能级推导 | 待修订 |
 
 R3 核查 Noether/Yang–Mills 等史实、PDG/CERN粒子物理资料、ATLAS 2026-12-08 双μ子衰变数据、CMS散射、质子衰变及引力诱导纠缠解释边界；不把前沿主张当成已确认事实，未复现高阶场论计算或实验统计。全章图源与整书视觉复验待完成。
+
+
+## R3 专项核查：近期粒子物理与量子引力（2026-12-11）
+
+| 文献键 | 核查范围与结果 |
+|---|---|
+| unif-atlas26 | https://atlas.cern/Updates/Briefing/Higgs-dimuon-Run3 12-08官方简报全文相关段落：完整Run2/3、23类别、分支比约0.02%、4.3σ观测/3.0σ预期、信号强度1.45±0.36均支持正文。https://arxiv.org/abs/2612.11444 v1 12-07提交，https://arxiv.org/html/2612.11444v1 正文摘要及引言确认13/13.6 TeV、140/307 fb⁻¹、总误差1.45 +0.37/-0.35、分支比(2.17±0.04)×10^-4。arXiv摘要页显示的GeV与HTML正文TeV不符，不照抄摘要页单位。正文现用简报对称舍入值，不是错误；宜明确来源与信号强度定义，直接链接原预印本。未复现拟合或通读47页。 |
+| unif-cms26 | https://link.springer.com/article/10.1007/JHEP10(2026)194 正式出版信息（10-19）；https://arxiv.org/abs/2605.15396 v2 11-02更新为发表版，摘要明确13.6 TeV、171 fb⁻¹、同号WW及WZ伴随两喷注的电弱产生均超过5σ，支持正文。正式题名使用W±W±，JHEP 2026(10),194；现条目volume=10宜规范为volume=2026,number=10。未复现统计。 |
+| unif-proton20 | https://journals.aps.org/prd/abstract/10.1103/PhysRevD.102.112011 摘要：p→e⁺π⁰部分寿命下限2.4×10^34年、90%CL，与正文一致。正式题名以明确反应式列出e/μ两渠道，现书目为改述题名。 |
+| unif-proton26 | https://journals.aps.org/prd/abstract/10.1103/rsr5-d3x2 摘要及出版日期：2026-10-13，114,072005；401千吨年纯水阶段曝光，未见超出大气中微子背景的显著证据；p→e⁺X和p→μ⁺X部分寿命90%CL下限分别1.72×10^33及0.61×10^33年，X为不可见、无质量、中性粒子。现正文不列新数值无需扩写，宜补中性条件。 |
+| unif-bmv、unif-mv | https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.119.240401 与 https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.119.240402 期刊检索记录、作者和出版元数据，支持2017年两项独立研究提案的归属；完整原证明条件仍待核查。 |
+| unif-qg-lab | https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.97.015006 摘要及元数据：Chiara Marletto、Vlatko Vedral，2025-03-14，97,015006；支持量子信息实验方案和解释研究。全文需授权，未通读。 |
+| unif-qg-2026 | https://journals.aps.org/prd/abstract/10.1103/r8ry-sp35 摘要及元数据：Andrea Di Biagio，2026-10-19，114,084050；作者讨论无定理中信息论局域性与时空局域性的差异，认为GIE不能无条件排除经典引力场。属理论论证而非实验结论或共识，现正文保持争议边界正确。 |
+| unif-qg-today | https://physicstoday.aip.org/features/the-elusive-signatures-of-quantum-gravity 相关正文及署名：Markus Aspelmeyer、Daniel Carney，2026-06-12，DOI 10.1063/pt.ccfccae96a，8-20有参考文献更正说明。支持区分量子探针与引力场本身非经典性，未发现已经确立完整量子引力理论的实验。 |
+
+| 编号 | 等级 | 位置及问题 | 建议 | 状态 |
+|---|---|---|---|---|
+| CH15-006 | P2 | ATLAS段信号强度未直接定义，参考文献只以注记给arXiv号 | R4 就地说明为所测产生并衰变截面与SM预测之比；保留官方简报1.45±0.36并明确是简报值，补直接预印本链接（原文总误差+0.37/-0.35）。不增加统计专题 | 待修订 |
+| CH15-007 | P2 | unif-cms26 题名为改述形式，卷期字段不规范 | 按出版社正式题名及JHEP 2026(10),194整理，保留原键；正文无需新增过程 | 待修订 |
+| CH15-008 | P2 | unif-proton20 题名未按原文；2026衰变渠道缺X中性条件 | 依原论文修正题名和局部条件，不增加寿命数值列表 | 待修订 |
+| CH15-009 | P2 | unif-qg-lab 与 unif-qg-today 缺作者等元数据 | 补上述作者、日期及Physics Today DOI；不改变现有科学论述 | 待修订 |
+
+未发现上述主要实验数值错误，保持原有理论与实验边界。原始数据分析、完整理论证明及部分受限全文尚未核验。其他经典文献仍待系统审查。
