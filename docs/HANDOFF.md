@@ -11,7 +11,7 @@
 - 最新用户 PDF：`main(20261211-054954).pdf`，66页；用户报告 Windows 编译无错误、无警告（未提供完整日志），第14章标题及图14.11已完成局部视觉复验。当前 `main.tex` 仍仅启用第14、15章，第14章前设 chapter=13；现阶段不需用户编译，不提前恢复整书模式。
 - 前言、结语、术语表仍待完善；全部图源复核、跨章一致性、完整科学终审、试读及整书 PDF 验收仍待完成。
 
-### 接续任务（R3 第八批）
+### 接续任务（R3 第九批）
 
 1. 首先阅读本文件、WORKFLOW.md、RESEARCH_AND_REFERENCES.md、EDITORIAL_GUIDELINES.md、PROJECT_PLAN.md、DECISIONS.md，核对实时分支 HEAD 与 PR 状态。以本摘要为准，以下历次记录只作证据与历史。
 2. 第14—15章逐条文献首轮核查：43个章内独立引用；其中 dm-planck、light-history、light-maxwell-original 三个键已在前章核查，实际新增40个不同键。复用既有证据，不重复计算共享文献。
