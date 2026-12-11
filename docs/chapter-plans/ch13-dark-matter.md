@@ -128,6 +128,6 @@ main(9).pdf 第 35–58 页（书内 194–217），24 页，19 节、10 图、2
 
 | 编号 | 等级 | 位置及问题 | 建议 | 状态 |
 |---|---|---|---|---|
-| CH13-007 | P2 | dm-webb-bullet 目前只引用 NASA 新闻稿，未列出对应 JWST Bullet Cluster 原始论文 | R4 增加 Cha、Cho、Joo、Lee、HyeongHan、Scofield、Finner、Jee 的原始论文 “A High-Caliber View of the Bullet Cluster through JWST Strong and Weak Lensing Analyses”，ApJL 987, L15 (2025)，DOI 10.3847/2041-8213/add2f0；保留 NASA 公告作为 Chandra/公众说明的辅助来源 | 待修订 |
+| CH13-007 | P2 | dm-webb-bullet 目前只引用 NASA 新闻稿，未列出对应 JWST Bullet Cluster 原始论文 | R4 增加原始论文 “A High-Caliber View of the Bullet Cluster through JWST Strong and Weak Lensing Analyses”：Sangjun Cha、Boseong Young Cho、Hyungjin Joo、Wonki Lee、HyeongHan Kim、Zachary P. Scofield、Kyle Finner、M. James Jee，ApJL 987, L15 (2025)，DOI 10.3847/2041-8213/add2f0；保留 NASA 公告作为 Chandra/公众说明的辅助来源 | 待修订 |
 
 本批新增 P2 一项，无新增 P0/P1。CH13-005、CH13-006 仍待 R4 修订，不重复计数。第13章15条引用首轮定位完成，但不代表所有论文全文均已逐页阅读，也未独立复现 LZ 统计或 Webb 质量图反演。
