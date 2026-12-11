@@ -139,3 +139,54 @@
 | CH02-007 | P2 | Polymath已正式发表，Zhang缺DOI，RSA缺期号、Adleman中间名 | 按上述元数据更新，保留引用键及arXiv标识 | 待修订 |
 
 21条来源定位/核查完成第一轮（5条复用前批）；Davenport正文页、Chen原文及RSA全文未核验，前沿证明独立复现不在本轮完成范围。
+
+
+## R3 遗留关键证据补证：显式公式、陈景润原文与 RSA（2026-12-12）
+
+### 精确显式公式：直接出处已定位，公式与端点约定核实
+
+此前 CH02-005 仅有 DLMF 25.16（其相关公式为渐近式/素数定理等价关系），不能直接支撑正文中的完整 von Mangoldt 显式公式。本轮补证结果：
+
+- Davenport, *Multiplicative Number Theory*, 3rd ed. (2000)，第18章 “The Explicit Formula for ψ(x)”，pp.104–110。Springer正式书目/目录确认第三版、ISBN 978-0-387-95097-6 及该章标题、页码；这才是正文应引用的直接专著出处。
+- Andreas Strömbergsson, *Analytic Number Theory — Lecture Notes*, §13 “The Explicit Formula for ψ(x)”, pp.200–201。乌普萨拉大学讲义正文可读：Definition 13.2 将 ψ₀(x) 定义为 ψ 在 x 左右极限的平均；Theorem 13.1 给出
+  \[
+  \psi_0(x)=x-\sum_\rho\frac{x^\rho}{\rho}
+  -\frac{\zeta'(0)}{\zeta(0)}
+  -\frac12\log(1-x^{-2}),
+  \]
+  并明确要求按 |Im ρ| 对称截断求和；讲义还注明 \(\zeta'(0)/\zeta(0)=\log(2\pi)\)。正文采用的常数项、非平凡零点求和及素数幂处左右极限平均与该式一致。
+- Strömbergsson讲义明确说明：该公式在 Riemann 1860 年回忆录中已提出，von Mangoldt 于1895年给出证明。因此正文的历史归因应明确区分“Riemann提出研究思路/公式”与“von Mangoldt完成严格证明”，不可笼统把完整证明归于 Riemann。
+
+直接来源：
+- Davenport第三版出版社页：https://link.springer.com/book/9780387950976
+- Strömbergsson讲义：https://www2.math.uu.se/~ast10761/analtalt08/www_notes.pdf （§13，PDF印刷页200–201）
+
+结论：CH02-005 的核心数学证据缺口已补齐，现有公式无需因本次核查而改写。R4仍需在正文公式旁补充 Davenport 第三版 pp.104–110 的直接引用（必要时辅以讲义说明端点平均和对称求和），并明确 von Mangoldt 1895 的证明归属；因此问题状态仍为待修订，而非已关闭。
+
+### 陈景润1973年论文：中英文版本及页码差异已厘清
+
+- 中国科学院数学与系统科学研究院陈景润论文目录确认中文论文《大偶数表为一个素数及一个不超过二个素数的乘积之和》发表于《中国科学》16(2) (1973), 111–128。
+- DOI元数据页面确认英文版题名为 “On the representation of a larger even integer as the sum of a prime and the product of at most two primes”，Scientia Sinica 16(2) (1973), 157–176，DOI 10.1360/YA1973-16-2-157；MacTutor出版目录独立支持英文版16,157–176。现有 Bib 条目采用英文版，题名中的 “Larger” 和页码157–176均正确，应补 DOI。
+- GitHub第三方仓库 lixiang90/chen_theorem 提供中文原刊扫描页及中英文转写；但其 README 将中文原刊111–128页与英文版 Scientia Sinica 的书目信息混写为111–128页，不能作为英文版页码的权威依据。扫描/转写可作为阅读辅助，引用仍以中国科学院目录、DOI元数据和独立出版目录为准。
+- 本轮确认了原文扫描及转写的可获取位置，但尚未逐页将转写与原刊扫描校对，也未将该论文的全部证明作为本书论证重新复现。正文对“充分大的偶数”及“一个素数加一个至多含两个素因子的数”的表述仍需按原论文定理精确限定。
+
+直接来源：
+- 中国科学院作者论文目录：https://amss.cas.cn/ryszl/cjr/lwzz/
+- 英文版 DOI：https://doi.org/10.1360/YA1973-16-2-157
+- 英文版出版元数据：https://scispace.com/papers/on-the-representation-of-a-larger-even-integer-as-the-sum-of-2dycja1j7n
+- 扫描/转写辅助仓库：https://github.com/lixiang90/chen_theorem
+
+### RSA原始论文：全文及书目信息已核实
+
+Rivest、Shamir、Adleman 1978年论文 “A Method for Obtaining Digital Signatures and Public-Key Cryptosystems” 的 MIT 作者存档 PDF 可读；MIT机构库同时提供1977年技术报告 MIT-LCS-TM-082。ACM期刊版本正式元数据为 Communications of the ACM 21(2), 120–126 (1978)，DOI 10.1145/359340.359342。当前 Bib 引用的是1978年期刊版本，作者、题名、卷期页和 DOI 正确；1977技术报告是不同版本，不应混作期刊出版年份。
+
+直接来源：
+- MIT作者存档全文：https://people.csail.mit.edu/rivest/pubs/RSA78.pdf
+- MIT机构库技术报告：https://dspace.mit.edu/entities/publication/a2e09fea-6f05-48a5-9ce9-5073dfcde567
+- ACM期刊 DOI：https://doi.org/10.1145/359340.359342
+
+### R3收尾状态
+
+- CH02-005：公式、端点平均和对称求和均已取得直接可读证据；待R4补入正文引用并准确归因。
+- primes-chen：中英文版本的页码与 DOI 已厘清；原刊扫描/转写可获取，但尚未逐页校对。
+- primes-rsa：1978年期刊全文可读，书目信息确认；不再属于关键待补证事项。
