@@ -70,3 +70,29 @@
 | CH05-002 | P3 | 嵌套闭区间共同点唯一性未提及 | 可选说明区间长度趋零保证唯一；原不可数性证明只需存在性，不强制增补 | 可选 |
 
 R3 核查历史归因、原论文年份及集合论文献支持；图源与最终 PDF 待复验。
+
+
+## R3 逐条文献核查（2026-12-11，13条）
+
+| 文献键 | 核查层次及结果 |
+|---|---|
+| inf-sep-infinity | SEP正文及署名：Kenny Easwaran、Alan Hájek、Paolo Mancosu、Graham Oppy；2021-04-29首发，2025-05-02实质修订。支持潜/实无穷历史背景。 |
+| inf-zeno | SEP正文目录及相关背景，Nick Huggett；2002-04-30首发，2024-03-06修订。支持古代运动悖论，原著未存，现代重述应保留历史限制。 |
+| inf-galileo | Liberty Fund 1914译本入口及署名/书目；现有译者、原著1638的著录合理。第一天对话的具体原文段本轮未直接取得；可由inf-sep-infinity相关历史段交叉核查。 |
+| inf-cantor-bio | MacTutor传记正文支持三角级数与集合论起源。 |
+| inf-set-history | MacTutor正文，网页现题名A history of set theory，支持1874论文及代数数枚举，未将现代证明说成逐字翻译。 |
+| inf-hotel | IAS正文 https://www.ias.edu/ideas/2016/pires-hilbert-hotel ，署名Ana Pires（文末全名Ana Rita Pires），Spring 2016；1924–25讲座及Gamow 1947科普传播均支持正文，Gamow如何得知属可能推测，不写成确定事实。 |
+| inf-cantor1874 | Göttingen数字档案及德文数学学会历史文章 https://www.mathematik.de/dmv-blog/5054-vor-150-jahren-abz%7Fahlbarkeit-der-algebraischen-zahlen-und-%7Fuberabz%7Fahlbarkeit-der-reellen-zahlen 检索正文，77,258–262，确认实代数数可数、任意区间不能被给定序列穷尽。未逐页通读德文原文。 |
+| inf-cantor1891 | One Page Papers 原文转录及版本说明，1891-09会议报告、1890–91卷、1892印行、75–78，正文日期区分正确；转录非原档案，保留其档案来源链接。 |
+| inf-set-theory | SEP正文及署名，Joan Bagaria；2014-10-08首发，2023-01-31修订。支持集合论历史、公理化、CH及可构造宇宙/forcing。与第6章共享。 |
+| inf-ch | SEP正文及署名，Peter Koellner；2013-05-22首发。支持CH及相对ZFC的独立性、研究方向。 |
+| inf-hilbert-problems | 1902英译目录及MAA/Encyclopedia of Mathematics交叉记录，8(10),437–479，Mary Winston Newson译。1900现场讨论10题，出版版扩为23题，第一和第二题均在报告中；本章表述未把23题全说成现场报告。第6章共享。 |
+| inf-godel | Princeton出版社书目 https://press.princeton.edu/books/paperback/9780691079271/consistency-of-the-continuum-hypothesis 确认1940-09-21出版；相对一致性结果由SEP Set Theory/CH交叉支持，未通读专著。 |
+| inf-cohen | PMC 1963第一部分 https://pmc.ncbi.nlm.nih.gov/articles/PMC221287/ ，50,1143–1148；第二部分 https://pmc.ncbi.nlm.nih.gov/articles/PMC300611/ ，1964,51(1),105–110，DOI 10.1073/pnas.51.1.105 已定位元数据。正文说两部分发表却只列第一篇，需补第二篇。未复现forcing证明。 |
+
+| 编号 | 等级 | 问题及必要修订 | 状态 |
+|---|---|---|---|
+| CH05-003 | P2 | 四条SEP文献及IAS文章缺明确个人作者；inf-set-history网页题名已为A history of set theory | 按上述署名与版本日期规范著录，更新网页题名及存档链接（如可得）；跨章共享键不重复创建 | 待修订 |
+| CH05-004 | P2 | Cohen独立性结果提及1963/1964两篇，但当前仅引用Part I | 增加正式Part II文献及对应引用；正文相对一致性逻辑不变 | 待修订 |
+
+13条首轮记录完成；Galileo原文段、Cantor原始扫描及Gödel/Cohen完整证明尚未全文核查。
