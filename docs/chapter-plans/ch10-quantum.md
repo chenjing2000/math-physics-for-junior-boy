@@ -109,3 +109,21 @@ R3 核查实验数据、历史归因、文献及贝尔实验统计表述；未�
 | CH10-008 | P2 | Hensen实验只列S及误差，再笼统描述统计检验 | 补原论文报告的p≤0.039及所针对的局域模型原假设、允许装置记忆这一条件；不把p值解释为原假设为真的概率，保持有限样本边界 | 待修订 |
 
 21条首轮记录完成；部分全文及精确实验数值仍待补证。未独立复现实验和统计分析，不标记为全文终审。
+
+
+## R3 遗留关键证据补证：Davisson–Germer原始实验（2026-12-12）
+
+CH10-007此前只有教材及APS历史文章，尚未直接读取原始实验论文。本轮已读取 Davisson 与 Germer 1927年原始论文：
+
+- C. Davisson and L. H. Germer, “Diffraction of Electrons by a Crystal of Nickel,” *Physical Review* 30, 705–740 (1927), DOI 10.1103/PhysRev.30.705。
+- 原文 Fig.13明确标注“54 volt”电子束；Table I 对应 {111} 方位记录54 V、colatitude 50°，并列出 equivalent wavelength 1.67 Å。原文第722页明确说明表中波长列采用 \(\lambda=(150/V)^{1/2}\)，即由加速电压得到的等效/理论波长，不应误称为独立从衍射峰反演出的波长。
+- 原文给出晶面/表面原子阵列的衍射几何关系。现代 OpenStax University Physics Volume 3 §6.5进一步以镍表面间距 \(a=2.15\) Å、散射角约50°、加速电压约54 V演示：Bragg几何得到实验波长约1.64 Å，而 de Broglie 关系给出约1.67 Å。其他现代教材采用四舍五入后的实验值约1.65 Å。
+- 因此正文中的实验推算值0.165 nm与理论 de Broglie 值0.167 nm并不矛盾；二者分别对应衍射几何推算与由54 V计算的理论波长。现有数值不需要因为0.002 nm差异而改写，但必须清楚标注两种波长的来源。
+
+直接来源：
+- Davisson–Germer原始论文全文：https://doi.org/10.1103/PhysRev.30.705
+- APS原始PDF：https://journals.aps.org/pr/pdf/10.1103/PhysRev.30.705
+- OpenStax §6.5：https://openstax.org/books/university-physics-volume-3/pages/6-5-de-broglies-matter-waves
+- APS历史回顾（辅助）：https://physics.aps.org/articles/v18/23
+
+R4建议：新增原始论文 BibLaTeX 条目并在实验段落直接引用；保留 OpenStax 作为教学推导来源。CH10-007的原始数据证据缺口已补齐，但在正文/文献库完成直接引用前，问题仍标记为待修订。
