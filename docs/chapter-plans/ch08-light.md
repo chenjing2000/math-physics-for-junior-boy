@@ -152,3 +152,22 @@ R3 核查科学史、原始光电及单光子实验文献和具体结论；插�
 | CH08-005 | P2 | light-maxwell-original按馆藏网页著录且本轮直接访问失败 | 采用1865正式期刊论文及DOI（Philosophical Transactions of the Royal Society of London 155,459–512），保留档案/扫描入口作为补充；第15章共享键同步 | 待修订 |
 
 本轮逐条首轮记录24条，部分仅检索正文/元数据，Mandel–Wolf具体页、早期原论文及NIST项目详细指标仍待核验；未独立复现实验。
+
+
+## R3 遗留关键证据补证：Mandel–Wolf专著章节定位（2026-12-12）
+
+此前记录称 Mandel–Wolf 专著具体页码尚未核实。本轮已取得 Cambridge University Press 官方章节页、官方目录 PDF 及 Google Books 目录交叉核对：
+
+- Leonard Mandel、Emil Wolf, *Optical Coherence and Quantum Optics*, Cambridge University Press, 1995。
+- 第9章 “Semiclassical Theory of Photoelectric Detection of Light”，pp.438–464，DOI 10.1017/CBO9781139644105.010。
+- 目录进一步确认：§9.3 “The differential photodetection probability” p.441；§9.6 “Photoelectric detection in a fluctuating field” p.446；§9.7 “Photoelectric counting statistics of a fluctuating field” p.449；§9.8 “Photoelectric current fluctuations” p.452；§9.9 “The Hanbury Brown–Twiss effect (semi-classical treatment)” p.458。
+- Cambridge官方章节摘要明确介绍光电探测器、光电发射及阈频；目录还显示第14章另有 “Quantum theory of photoelectric detection of light”，pp.683–740。这一章节安排支持正文区分“半经典光电探测模型”和“量子化电磁场的光电探测理论”的做法。
+
+直接来源：
+- Cambridge第9章：https://doi.org/10.1017/CBO9781139644105.010
+- Cambridge官方目录：https://beckassets.blob.core.windows.net/product/toc/657988/9780521417112_toc_001.pdf
+- Google Books书目与目录：https://books.google.com/books?id=FeBix14iM70C
+
+访问限制：Cambridge页面提供章节摘要和元数据，官方目录提供章节/节标题及页码；Google Books当前只显示书目、目录和有限预览，未开放第9章正文。故本轮已确认正确章节及精确页码范围，但没有逐页读取第9章原文，不能声称具体推导段落已全文核验。
+
+R4建议：将 Bib 条目补充章节页码438–464及 DOI；正文引用可精确到第9章相关小节页码（441、446–457），但在取得原文前，不应把某个具体结论武断定位到单页。若用户持有该书或可通过机构访问，可提供第9章扫描件以完成最后核对。
