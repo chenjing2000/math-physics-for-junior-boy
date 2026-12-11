@@ -5,9 +5,11 @@
 \fill[BookGold] (0,0) circle (.2);
 \fill[BookBlue] (-2,0) circle (4pt);
 \fill[red!65!BookGray] (2,0) circle (4pt);
-\node[above left] at (-2,0) {靠近：蓝移};
-\node[below right] at (2,0) {远离：红移};
+\draw[BookGray] (-2,.12)--(-2.6,1.25);
+\node[above] at (-2.6,1.25) {靠近：蓝移};
+\draw[BookGray] (2,-.12)--(2.6,-1.25);
+\node[below] at (2.6,-1.25) {远离：红移};
 \draw[->,BookTeal,thick] (-2,0)--(-2,-.75);
 \draw[->,BookTeal,thick] (2,0)--(2,.75);
-\node[below] at (0,-1.75) {盘的投影长轴为水平虚线};
+\node[below] at (0,-2.05) {盘的投影长轴为水平虚线};
 \end{tikzpicture}

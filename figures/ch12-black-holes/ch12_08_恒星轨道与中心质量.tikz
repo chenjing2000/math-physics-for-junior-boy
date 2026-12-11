@@ -1,9 +1,10 @@
 \begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
 \draw[BookBlue,very thick] (0,0) ellipse (3.0 and 1.65);
 \fill[BookGray] (2.505,0) circle (4pt);
-\node[above right] at (2.505,0) {中心天体};
+\draw[BookGray] (2.40,-.08)--(1.65,-.55)--(1.35,-.55);
+\node[anchor=east] at (1.35,-.55) {中心天体};
 \foreach \a in {0,15,35,65,110,160,210,260,310,345}{\fill[BookTeal] ({3*cos(\a)},{1.65*sin(\a)}) circle (2pt);}
 \draw[->,BookGold,thick] (3,0)--(3,.65);
-\node[above] at (3,.8) {恒星运动};
+\node[anchor=west] at (3.15,.75) {恒星运动};
 \draw[<->,BookGray] (-3,-2)--(3,-2) node[midway,below] {$2a$};
 \end{tikzpicture}
