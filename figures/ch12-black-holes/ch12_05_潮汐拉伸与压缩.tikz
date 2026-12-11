@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\fill[BookGray!25] (0,0) circle (.75);
+\draw[BookGray,thick] (0,0) circle (.75);
+\node at (0,0) {$M$};
+\draw[BookGray,dashed] (.8,0)--(7.4,0);
+\foreach \x/\y in {3.4/0,4.4/0,5.4/0,4.4/1,4.4/-1}{\fill[BookBlue] (\x,\y) circle (3pt);}
+\draw[->,BookGold,thick] (3.35,0)--(2.5,0);
+\draw[->,BookGold,thick] (5.45,0)--(6.3,0);
+\draw[->,BookTeal,thick] (4.4,.95)--(4.4,.35);
+\draw[->,BookTeal,thick] (4.4,-.95)--(4.4,-.35);
+\node[above] at (6.1,.18) {径向拉伸};
+\node[right] at (4.5,1) {横向压缩};
+\end{tikzpicture}

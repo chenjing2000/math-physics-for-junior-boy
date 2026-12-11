@@ -6,8 +6,8 @@
 \input{config/layout}
 \input{config/boxes}
 
-% 本轮复验第 7、9 章并初验第 10、11 章；整书验收前移除 includeonly 和全部临时章号设置。
-\includeonly{chapters/mathematics/ch07-p-np,chapters/physics/ch09-time,chapters/physics/ch10-quantum,chapters/physics/ch11-turbulence}
+% 本轮单章审阅第 12 章；整书验收前移除 includeonly 和临时章号设置。
+\includeonly{chapters/cosmos/ch12-black-holes}
 
 \begin{document}
 \frontmatter
@@ -23,19 +23,17 @@
 \include{chapters/mathematics/ch04-four-color}
 \include{chapters/mathematics/ch05-infinity}
 \include{chapters/mathematics/ch06-godel}
-% 本轮复验第 7 章，确保正确正式章号。
-\setcounter{chapter}{6}
 \include{chapters/mathematics/ch07-p-np}
 
 \part{物理——自然界隐藏的规律}
 \include{chapters/physics/ch08-light}
-% 本轮跳过第 8 章，明确下一目标章的正式章号。
-\setcounter{chapter}{8}
 \include{chapters/physics/ch09-time}
 \include{chapters/physics/ch10-quantum}
 \include{chapters/physics/ch11-turbulence}
 
 \part{宇宙——人类尚未解开的谜题}
+% 本轮单章审阅：确保正式章号为 12。
+\setcounter{chapter}{11}
 \include{chapters/cosmos/ch12-black-holes}
 \include{chapters/cosmos/ch13-dark-matter}
 \include{chapters/cosmos/ch14-universe}
