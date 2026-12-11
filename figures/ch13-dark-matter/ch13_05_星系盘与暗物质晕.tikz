@@ -1,0 +1,12 @@
+\begin{tikzpicture}[every node/.style={font=\small}]
+\fill[BookBlue!8] (0,0) circle (2.45);
+\draw[BookBlue!35,dashed] (0,0) circle (2.45);
+\fill[BookBlue!15] (0,0) circle (1.75);
+\fill[BookBlue!22] (0,0) circle (1.1);
+\fill[BookGold!45] (0,0) ellipse (2.05 and .22);
+\fill[BookGold!75] (0,0) ellipse (.48 and .32);
+\draw[BookGray] (1.75,.12)--(2.75,.85);
+\node[anchor=west] at (2.75,.85) {恒星和气体盘};
+\draw[BookBlue] (1.2,1.55)--(2.75,2.1);
+\node[anchor=west] at (2.75,2.1) {暗物质晕};
+\end{tikzpicture}

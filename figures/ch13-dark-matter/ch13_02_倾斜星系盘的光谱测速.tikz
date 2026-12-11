@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[BookGray,thick] (0,0) ellipse (3 and 1.35);
+\draw[BookGray,dashed] (-3,0)--(3,0);
+\draw[BookGray,dashed] (0,-1.35)--(0,1.35);
+\fill[BookGold] (0,0) circle (.2);
+\fill[BookBlue] (-2,0) circle (4pt);
+\fill[red!65!BookGray] (2,0) circle (4pt);
+\node[above left] at (-2,0) {靠近：蓝移};
+\node[below right] at (2,0) {远离：红移};
+\draw[->,BookTeal,thick] (-2,0)--(-2,-.75);
+\draw[->,BookTeal,thick] (2,0)--(2,.75);
+\node[below] at (0,-1.75) {盘的投影长轴为水平虚线};
+\end{tikzpicture}

@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[BookGray,dashed] (0,0) circle (1.5);
+\foreach \x/\y/\a in {-1/.65/25,.4/1.05/210,.95/-.55/150,-.6/-.85/310,0/.1/80,.95/.6/320,-1.1/-.15/180}{
+ \fill[BookBlue] (\x,\y) circle (3pt);
+ \draw[->,BookTeal,thick] (\x,\y)--++(\a:.55);
+}
+\node at (0,-1.85) {星系团};
+\begin{axis}[at={(2.2cm,-1.55cm)},anchor=south west,width=5.8cm,height=4.3cm,xmin=-3,xmax=3,ymin=0,ymax=1.1,xtick={-2,0,2},xticklabels={$-2\sigma$,0,$2\sigma$},ytick=\empty,xlabel={视线速度偏差},ylabel={相对频数},tick label style={font=\small},label style={font=\small}]
+\addplot[BookBlue,thick,domain=-3:3,samples=80]{exp(-x^2/2)};
+\end{axis}
+\end{tikzpicture}

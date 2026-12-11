@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[BookGray] (0,0) rectangle (3.4,3.4);
+\foreach \i in {0,...,6}{\foreach \j in {0,...,6}{
+ \fill[BookBlue!65] ({.25+.48*\i+.08*sin(67*\i+83*\j)},{.25+.48*\j+.08*cos(91*\i+51*\j)}) circle (1.2pt);
+}}
+\draw[->,BookGray,thick] (3.6,1.7)--(4.6,1.7);
+\begin{scope}[shift={(4.8,0)}]
+\draw[BookGray] (0,0) rectangle (3.4,3.4);
+\draw[BookBlue!55,line width=3pt] (.25,.35)--(1.1,1.55)--(.45,3.15) (1.1,1.55)--(2.65,2.65)--(3.25,3.15) (1.1,1.55)--(2.8,.5)--(2.65,2.65) (2.8,.5)--(3.35,.1);
+\foreach \x/\y in {.25/.35,1.1/1.55,.45/3.15,2.65/2.65,2.8/.5}{\fill[BookBlue] (\x,\y) circle (4pt);}
+\node at (2.1,1.75) {空洞};
+\end{scope}
+\node at (1.7,-.4) {初始小起伏};
+\node at (6.5,-.4) {后来形成结构};
+\end{tikzpicture}
