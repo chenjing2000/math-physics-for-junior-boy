@@ -1,0 +1,12 @@
+\begin{tikzpicture}[every node/.style={font=\small}]
+\draw[BookBlue,thick] (0,0) circle (2.65);
+\draw[BookTeal,thick,dashed] (0,0) circle (.92);
+\draw[BookGold,thick,dotted] (0,0) circle (.835);
+\fill[BookGray] (0,0) circle (2.5pt);
+\draw[BookGold] (-35:.835)--(2.9,-1.6);
+\node[anchor=west] at (2.9,-1.6) {哈勃半径};
+\draw[BookTeal] (20:.92)--(2.9,.55);
+\node[anchor=west] at (2.9,.55) {事件视界};
+\draw[BookBlue] (45:2.65)--(2.9,2.15);
+\node[anchor=west] at (2.9,2.15) {粒子视界};
+\end{tikzpicture}

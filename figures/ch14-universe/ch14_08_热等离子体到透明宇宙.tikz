@@ -1,0 +1,10 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\fill[BookBlue!8] (0,0) rectangle (3.6,3);
+\foreach \x/\y in {.3/.5,.8/2.2,1.5/.8,2.1/2.5,2.8/1.3,3.3/.4}{\fill[BookBlue] (\x,\y) circle (2.8pt);}
+\draw[BookGold,thick,->] (.1,1.3)--(.8,2.2)--(1.5,.8)--(2.1,2.5)--(2.8,1.3)--(3.6,1.8);
+\draw[BookGray,dashed,thick] (3.6,-.2)--(3.6,3.2);
+\draw[BookGold,thick,->] (3.6,1.8)--(8.2,1.8);
+\foreach \x/\y in {4.5/.65,5.8/2.45,7.2/.8}{\draw[BookTeal,thick] (\x,\y) circle (.13);\fill[BookBlue] (\x,\y) circle (1.7pt);}
+\node[below,align=center] at (1.8,-.15) {电离等离子体\\频繁散射};
+\node[below,align=center] at (6,-.15) {多数电子进入中性原子\\光子较自由传播};
+\end{tikzpicture}

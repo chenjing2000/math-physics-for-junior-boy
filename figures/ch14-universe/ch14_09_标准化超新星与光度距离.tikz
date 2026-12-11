@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\fill[BookGold] (0,0) circle (5pt);
+\draw[BookGold!70] (0,0) circle (.55);
+\draw[BookGray!60,dashed] (0,0) circle (1.15);
+\draw[BookGray!60,dashed] (0,0) circle (2.3);
+\draw[<->,BookBlue] (0,0)--(1.15,0) node[midway,above] {$d$};
+\draw[<->,BookTeal] (0,-.28)--(2.3,-.28) node[midway,below] {$2d$};
+\fill[BookBlue] (1.15,0) circle (2.5pt);
+\fill[BookTeal] (2.3,0) circle (2.5pt);
+\draw[BookBlue] (1.15,.08)--(2.8,1.5);
+\node[anchor=west] at (2.8,1.5) {$F$};
+\draw[BookTeal] (2.3,-.1)--(2.8,-1.1);
+\node[anchor=west] at (2.8,-1.1) {$F/4$};
+\end{tikzpicture}

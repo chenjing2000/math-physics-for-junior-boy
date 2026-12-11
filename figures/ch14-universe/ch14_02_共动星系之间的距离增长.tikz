@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\foreach \x in {0,1,2}{\foreach \y in {0,1,2}{\fill[BookBlue] (\x,\y) circle (2.7pt);}}
+\draw[BookGray!60] (0,0) grid (2,2);
+\fill[BookGold] (1,1) circle (3.5pt);
+\draw[<->,BookTeal,thick] (1,.83)--(2,.83) node[midway,below] {$d$};
+\begin{scope}[shift={(4,0)},x=1.5cm,y=1.5cm]
+\draw[BookGray!60] (0,0) grid (2,2);
+\foreach \x in {0,1,2}{\foreach \y in {0,1,2}{\fill[BookBlue] (\x,\y) circle (2.7pt);}}
+\fill[BookGold] (1,1) circle (3.5pt);
+\draw[<->,BookTeal,thick] (1,.83)--(2,.83) node[midway,below] {$1.5d$};
+\end{scope}
+\draw[->,BookGray,thick] (2.55,1.1)--(3.5,1.1);
+\node[below] at (1,-.3) {较早时刻};
+\node[below] at (5.5,-.3) {较晚时刻};
+\end{tikzpicture}

@@ -1,0 +1,8 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[->,BookGray,thick] (0,0)--(0,-6.1);
+\foreach \y/\lab/\txt in {0/{极早期}/{暴胀假说及再加热},-1.15/{最初几分钟}/{轻元素核合成},-2.3/{约38万年}/{光子逐渐退耦},-3.45/{数亿年量级}/{早期恒星与星系},-4.6/{晚期}/{加速膨胀},-5.75/{约138亿年}/{今天（基准模型）}}{
+ \fill[BookBlue] (0,\y) circle (3pt);
+ \node[anchor=east] at (-.2,\y) {\lab};
+ \node[anchor=west] at (.3,\y) {\txt};
+}
+\end{tikzpicture}
