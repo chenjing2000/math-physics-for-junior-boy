@@ -87,3 +87,10 @@ main(9).pdf 第 35–58 页（书内 194–217），24 页，19 节、10 图、2
 | CH13-005 | P2 | dm-lz以可变首页为公告来源，dm-webb-map只记年份 | R4 保留直接预印本作为数据主证据，公告如能定位固定日期页面则替换首页链接，否则保留核查日期和限制；补NASA/JPL公告准确日期2026-01-26。 | 待修订 |
 
 现有LZ数据、统计概念和证据强度不需改写。其余经典文献及Webb原始论文方法仍待核查。
+
+
+## R3 静态检查后书目复核（2026-12-11）
+
+| 编号 | 等级 | 问题 | 核查依据与修订要求 | 状态 |
+|---|---|---|---|---|
+| CH13-006 | P2 | `dm-review` 缺作者、完整页码、期号及 DOI；`dm-lowmass` 缺卷页 | 出版商索引 https://doi.org/10.1119/5.0187346 确认 James B. R. Battat，American Journal of Physics 92(4),247–257 (2024)；https://www.annualreviews.org/content/journals/10.1146/annurev-nucl-101918-023542 确认 Kathryn M. Zurek，Annual Review of Nuclear and Particle Science 74,287–319 (2024)。补齐字段，核查范围为元数据和摘要，Battat 正文入口未能打开，完整论述支持待核查 | 待修订 |
