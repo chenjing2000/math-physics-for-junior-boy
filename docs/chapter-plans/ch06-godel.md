@@ -78,3 +78,31 @@ main(7).pdf 第 6–33 页（书内 25–52），共 28 页；用户报告编译
 | CH06-004 | P2 | 古德斯坦序数证明“减去1并重新展开”易误解为直接对序数做减法 | 明确先在整数层执行减一并重新作遗传表示，再比较对应序数；保留证明骨架 | 待修订 |
 
 未复现表示定理或第二不完备定理的完整技术证明；R3 核查原论文、希尔伯特纲领、根岑及古德斯坦独立性资料；图源与最终 PDF 待复验。
+
+
+## R3 逐条文献核查（2026-12-11，16条，含第5章2条共享）
+
+| 文献键 | 核查层次及结果 |
+|---|---|
+| inf-set-theory、inf-hilbert-problems | 复用第5章记录；支持公理化背景及Hilbert第二问题，不重复建立文献。 |
+| gd-noneuclid | MacTutor非欧几何历史正文，支持Lobachevsky/Bolyai及1868 Beltrami模型的历史线索；具体模型一致性应保持相对性。 |
+| gd-russell | SEP正文及署名，Harry Deutsch、Oliver Marshall、Andrew David Irvine；2026-03-13修订，支持约1901悖论和基础研究背景。 |
+| gd-hilbert | SEP正文，Richard Zach，2023-09-29修订；明确有限主义元数学一致性证明，支持CH06-001必要修订；第71段支持1936 Gentzen以ε0超限归纳证明PA一致性。 |
+| gd-firstorder | SEP正文，William Ewald，2018-11-17首发；支持一阶逻辑完备性发展，未直接取得Gödel 1930原论文。 |
+| gd-incomplete | SEP正文，Panu Raatikainen，2025-10-08修订；Rosser段明确普通一致性与含Q的形式系统条件，第二定理段明确Rosser可证谓词不能直接替代标准谓词。支持正文主要区分及CH06-002。 |
+| gd-1931 | Springer正式页确认1931-12-01、38,173–198及DOI；全文受限，本轮主要用gd-incomplete的专业综述核对定理条件。 |
+| gd-rosser | Cambridge正式期刊页确认1936-09,1(3),87–91，DOI 10.2307/2269028。未通读全文，定理内容由SEP交叉支持。 |
+| gd-prooftheory | SEP正文及署名Michael Rathjen、Wilfried Sieg，2024-02-21修订；配合gd-hilbert支持根岑及证明强度。 |
+| gd-presburger | MathWorld正文确认1929自然数加法理论可判定；完备性由标准理论及gd-incomplete交叉支持。 |
+| gd-kirby-paris | OUP元数据及Tel Aviv University存档 https://www.cs.tau.ac.il/~nachumd/term/Kirbyparis.pdf 第285页截图、定理1(i)(ii)确认每个Goodstein序列终止、统一终止命题PA不可证明。未复现其组合证明。 |
+| gd-goodstein | MathWorld正文支持遗传进位、对应序数严格下降及终止；CH06-004明确整数层运算。 |
+| gd-turing | DOI直开失败；OUP正式期刊目录42(1),230–265标1937，而Turing研究者Andrew Hodges的出版说明 https://www.turing.org.uk/sources/biblio4.html 明确两部分实际在1936年印发；SEP采用1936–37。正文历史年份1936有依据，参考文献应注明卷年和实际发行差异，不武断改成1937。未读完整原论文。 |
+| gd-computability | SEP正文，Neil Immerman，2021-10-18修订；支持Church/Turing与计算边界。 |
+| gd-turing-machine | SEP正文，Liesbeth De Mol，2025-05-21修订；确认Turing 1936–37原论文、现代机器概念和历史差别。 |
+
+| 编号 | 等级 | 问题及必要修订 | 状态 |
+|---|---|---|---|
+| CH06-005 | P2 | 七条SEP文献缺个人作者与版本日期 | 按上述正式署名和版本信息补齐gd-russell/hilbert/firstorder/incomplete/prooftheory/computability/turing-machine，保留共享键 | 待修订 |
+| CH06-006 | P2 | Rosser缺DOI及期号；Turing书目年份存在实际发行与卷年差异 | 补Rosser DOI与期号，Turing注明1936实际发表及1936–37卷期/出版社1937著录，不改变1936历史叙事 | 待修订 |
+
+16条首轮记录完成；两条共享。Gödel、Rosser、Turing等完整原证明未核验，Goodstein原文已核对定理但未复现证明。
