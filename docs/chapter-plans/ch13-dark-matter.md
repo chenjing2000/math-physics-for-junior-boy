@@ -76,10 +76,10 @@ main(9).pdf 第 35–58 页（书内 194–217），24 页，19 节、10 图、2
 
 | 文献键 | 核查范围与结果 |
 |---|---|
-| dm-lz | https://lz.lbl.gov/ 官方首页目前仍载9月1日TeVPA报告、2.84吨年曝光、约270 keV上限、单个248±23(stat)±23(sys) keV候选、全局2.6σ及最高局部3.4σ，支持正文。首页可能变动。 |
+| dm-lz | LZ 官方首页仍载9月1日TeVPA报告及结果，但属于可变首页。已找到美国能源部 Office of Science 2026-09-01 固定新闻稿 https://www.energy.gov/science/articles/lz-sees-surprising-result-search-dark-matter；建议 R4 用固定公告替代首页链接，原始数据和显著性仍以 dm-lz-paper 为主证据。 |
 | dm-lz-paper | https://arxiv.org/abs/2609.02823 及 https://arxiv.org/html/2609.02823v1 相关正文和补充材料.2、局部显著性表。9月2日提交v1，所列数据一致；全局值来自在背景假设下生成模拟数据并对测试模型校正多重搜索，不是简单事件计数或后验概率。未复现似然拟合及模拟。检索到后续模型解释论文，但未发现合作组确认新粒子或该预印本正式发表的可靠记录；不把未检索到等同于绝对不存在。 |
 | dm-webb-bullet | https://science.nasa.gov/missions/webb/nasa-webb-pierces-bullet-cluster-refines-its-mass/ NASA 2025-06-30公告相关正文：Webb近红外与Chandra X射线、质量反演覆盖核心至外围、蓝色代表反演质量；支持现有文字，未复核原始观测数据及论文全文。 |
-| dm-webb-map | https://www.nasa.gov/missions/webb/nasa-reveals-new-details-about-dark-matters-influence-on-universe/ NASA/JPL 2026-01-26公告，支持Webb数据绘制暗物质质量分布、宇宙网结构。链接Nature Astronomy原文 s41550-025-02763-9 未能访问；论文方法详细核查仍待完成。 |
+| dm-webb-map | https://www.nasa.gov/missions/webb/nasa-reveals-new-details-about-dark-matters-influence-on-universe/ NASA/JPL 2026-01-26公告支持新闻说明。对应 Nature Astronomy 原始论文现已取得：Scognamiglio 等，Nature Astronomy 10, 573–582 (2026)，DOI 10.1038/s41550-025-02763-9，在线发表2026-01-26；摘要及方法可访问，R4 应增加原始论文键并与公告并列引用。 |
 | dm-planck | https://arxiv.org/abs/1807.06209 v4 摘要及期刊信息：Omega_c h²=0.120±0.001、Omega_b h²=0.0224±0.0001、H0=67.4±0.5；基准ΛCDM及68%区间，A&A 641 A6 (2020)；支持书中数值及模型限定。未复现拟合。 |
 
 | 编号 | 等级 | 位置及问题 | 建议 | 状态 |
@@ -93,4 +93,41 @@ main(9).pdf 第 35–58 页（书内 194–217），24 页，19 节、10 图、2
 
 | 编号 | 等级 | 问题 | 核查依据与修订要求 | 状态 |
 |---|---|---|---|---|
-| CH13-006 | P2 | `dm-review` 缺作者、完整页码、期号及 DOI；`dm-lowmass` 缺卷页 | 出版商索引 https://doi.org/10.1119/5.0187346 确认 James B. R. Battat，American Journal of Physics 92(4),247–257 (2024)；https://www.annualreviews.org/content/journals/10.1146/annurev-nucl-101918-023542 确认 Kathryn M. Zurek，Annual Review of Nuclear and Particle Science 74,287–319 (2024)。补齐字段，核查范围为元数据和摘要，Battat 正文入口未能打开，完整论述支持待核查 | 待修订 |
+| CH13-006 | P2 | `dm-review` 缺作者、完整页码、期号及 DOI；`dm-lowmass` 缺卷页 | 出版商索引 https://doi.org/10.1119/5.0187346 确认 James B. R. Battat，American Journal of Physics 92(4),247–257 (2024)；https://doi.org/10.1146/annurev-nucl-101918-023542 确认 Kathryn M. Zurek，Annual Review of Nuclear and Particle Science 74,287–319 (2024)。补齐字段，核查范围为元数据和摘要，Battat 正文入口未能打开，完整论述支持待核查 | 待修订 |
+
+
+## R3 第八批：第13章首轮文献逐条核查（2026-12-11）
+
+本章15条章内独立引用均已完成第一轮来源定位、书目核对和引用支持关系检查。Webb 与 LZ 近期结果进一步追到原始论文/预印本；新闻稿仅作为机构说明或公众传播来源，不替代论文证据。
+
+| 文献键 | 核查依据与结论 |
+|---|---|
+| dm-zwicky | Zwicky 1933 原始论文，Helvetica Physica Acta 6, 110–127，DOI 10.5169/seals-110267。CaltechAUTHORS 存档提供 Heinz Andernach 英译；原始题名、年份和出版信息相符。可支持 Coma 星系团速度弥散与不可见质量问题；精确引述应注意英译本的翻译性质。 |
+| dm-history | de Swart、Bertone、van Dongen 2017 历史综述，Nature Astronomy 1, 0059，DOI 10.1038/s41550-017-0059。支持暗物质概念形成的历史线索。 |
+| dm-rubin | Rubin 与 Ford 1970，ApJ 159, 379–403，DOI 10.1086/150317。原始观测论文元数据相符，支持仙女座星云发射区光谱旋转测量；不应将其简化为单人“发现暗物质”。 |
+| dm-sparc | Lelli、McGaugh、Schombert 2016，AJ 152, 157，DOI 10.3847/0004-6256/152/6/157。支持 SPARC 175 个盘星系样本及旋转曲线/质量模型研究。 |
+| dm-bullet | Clowe 等 2006，ApJL 648, L109–L113，DOI 10.1086/508162。原始论文支持弱透镜质量峰与热气体分布分离；论文标题中的“直接经验性证明”不能扩展成已经确定暗物质粒子种类或排除所有替代理论。 |
+| dm-lensing | Wambsganss 1998，Living Reviews in Relativity 1, 12，DOI 10.12942/lrr-1998-12。综述支持引力透镜基础及强/弱透镜背景。 |
+| dm-planck | Planck Collaboration 2018 VI，A&A 641, A6 (2020)，DOI 10.1051/0004-6361/201833910。论文摘要、出版信息及参数表核对，Ω_b h²、Ω_c h² 和 H0 与正文引用数值相符，需保留基准平坦 ΛCDM 模型及置信区间限定。此键也被第14章引用，本轮只计一次。 |
+| dm-mond-review | Famaey 与 McGaugh 2012，Living Reviews in Relativity 15, 10，DOI 10.12942/lrr-2012-10。综述支持 MOND 现象学、深 MOND 极限及相对论扩展的边界。 |
+| dm-rar | McGaugh、Lelli、Schombert 2016，Physical Review Letters 117, 201101，DOI 10.1103/PhysRevLett.117.201101。原始论文支持星系径向加速度关系；不应把经验关系直接写成暗物质粒子或某一理论的唯一证明。 |
+| dm-review | James B. R. Battat, “Resource Letter DM1: Dark matter: an overview of theory and experiment”，American Journal of Physics 92(4), 247–257 (2024)，DOI 10.1119/5.0187346。AIP 正式元数据和摘要核实；现有条目缺作者、完整页码、期号和 DOI，见 CH13-006。 |
+| dm-lowmass | Kathryn M. Zurek, “Dark Matter Candidates of a Very Low Mass”，Annual Review of Nuclear and Particle Science 74, 287–319 (2024)，DOI 10.1146/annurev-nucl-101918-023542。Annual Reviews 正式元数据核实；现有条目缺卷页，见 CH13-006。 |
+| dm-lz | LZ 合作组首页为可变页面，已找到美国能源部 Office of Science 2026-09-01 固定新闻稿 “LZ Sees Surprising Result in Search for Dark Matter”。该新闻稿明确说明单个高能候选事件尚不足以构成发现；建议以固定 DOE 页面替代可变首页作为公告引用。 |
+| dm-lz-paper | LZ 合作组 arXiv:2609.02823 v1（2026-09-02）预印本摘要及补充材料核对：2.84 tonne-year、约270 keV扩展窗口、248±23(stat)±23(sys) keV候选事件、全局2.6σ及最高局部3.4σ。合作组页面说明论文仍处投稿阶段；没有把单个事件写成暗物质发现。未复现似然拟合和模拟。 |
+| dm-webb-bullet | NASA 2025-06-30 官方公告支持 Webb 近红外成像与 Chandra X 射线信息的公众说明。已找到其对应原始研究论文，见 CH13-007；新闻稿不应是唯一研究证据。 |
+| dm-webb-map | NASA/JPL 2026-01-26 公告支持 Webb 弱透镜质量图的新闻说明。已进一步取得对应 Nature Astronomy 原始论文全文页面和正式元数据：Scognamiglio 等，“An ultra-high-resolution map of (dark) matter”，Nature Astronomy 10, 573–582 (2026)，DOI 10.1038/s41550-025-02763-9，在线发表日期2026-01-26。论文摘要及方法支持 COSMOS-Web 区域的 JWST 弱透镜质量图；应在 R4 将原始论文与 NASA 公告并列引用。 |
+
+### 对既有专项记录的补充
+
+- CH13-005：LZ 可变首页的替代来源已找到，DOE 2026-09-01 固定新闻稿可用于公告语境，arXiv:2609.02823 仍是数据和统计结果的主要论文来源。NASA/JPL Webb 2026-01-26 公告日期已核实；Nature Astronomy 原始论文现已取得，全文摘要、作者、卷页、DOI及在线发表日期均已核实。R4 应新增原始论文引用键，不再把“原文未能访问”保留为当前限制。
+- CH13-006：dm-review 作者为 James B. R. Battat，AJP 92(4), 247–257 (2024)，DOI 10.1119/5.0187346；dm-lowmass 为 Kathryn M. Zurek，Annual Review of Nuclear and Particle Science 74, 287–319 (2024)，DOI 10.1146/annurev-nucl-101918-023542。元数据已确认，条目修订仍待 R4。
+- dm-planck 同时被第14章引用，已在第13章核查，不在第14章重复核查或重复计数。
+
+### 本批新增问题
+
+| 编号 | 等级 | 位置及问题 | 建议 | 状态 |
+|---|---|---|---|---|
+| CH13-007 | P2 | dm-webb-bullet 目前只引用 NASA 新闻稿，未列出对应 JWST Bullet Cluster 原始论文 | R4 增加 Cha、Cho、Joo、Lee、HyeongHan、Scofield、Finner、Jee 的原始论文 “A High-Caliber View of the Bullet Cluster through JWST Strong and Weak Lensing Analyses”，ApJL 987, L15 (2025)，DOI 10.3847/2041-8213/add2f0；保留 NASA 公告作为 Chandra/公众说明的辅助来源 | 待修订 |
+
+本批新增 P2 一项，无新增 P0/P1。CH13-005、CH13-006 仍待 R4 修订，不重复计数。第13章15条引用首轮定位完成，但不代表所有论文全文均已逐页阅读，也未独立复现 LZ 统计或 Webb 质量图反演。
