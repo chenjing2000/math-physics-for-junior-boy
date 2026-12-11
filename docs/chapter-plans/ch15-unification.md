@@ -94,3 +94,52 @@ R3 核查 Noether/Yang–Mills 等史实、PDG/CERN粒子物理资料、ATLAS 20
 | CH15-009 | P2 | unif-qg-lab 与 unif-qg-today 缺作者等元数据 | 补上述作者、日期及Physics Today DOI；不改变现有科学论述 | 待修订 |
 
 未发现上述主要实验数值错误，保持原有理论与实验边界。原始数据分析、完整理论证明及部分受限全文尚未核验。其他经典文献仍待系统审查。
+
+
+## R3 第九批：第15章首轮文献逐条核查（2026-12-12）
+
+本章24条章内独立引用中，light-history 与 light-maxwell-original 已在第8章完成核查，本批新增22个不同文献键。逐条核对官方来源、原始论文/综述摘要、出版信息及正文引用支持关系。首轮不等于全文终审，未复现实验统计或理论证明。
+
+| 文献键 | 核查依据与结论 |
+|---|---|
+| unif-sm | CERN Standard Model 官方页面，支持标准模型的粒子分类及强、电磁、弱相互作用框架；作为入门来源适当，不替代粒子物理综述。 |
+| unif-yang | Yang 与 Mills 1954原始论文，Physical Review 96, 191–195，DOI 10.1103/PhysRev.96.191。APS正式页面及摘要支持局域同位旋规范不变性和非阿贝尔规范场的历史来源。 |
+| unif-ew-nobel | Nobel Prize 1979官方奖项页，支持 Glashow、Weinberg、Salam 对电弱统一理论的贡献及获奖理由。属于权威历史来源，不替代原始理论论文。 |
+| unif-gargamelle | CERN Gargamelle 官方专题全文可读，支持1973年中性流证据、气泡室如何间接显示中微子反应，以及1983年 UA1/UA2 发现 W、Z 的历史。1973年原始论文也已定位：F. J. Hasert 等，“Observation of neutrino-like interactions without muon or electron in the gargamelle neutrino experiment”，Physics Letters B 46(1), 138–140 (1973)，DOI 10.1016/0370-2693(73)90499-1。当前书目只有 CERN 网页，R4 应增加原始论文，并在1983年 W/Z 叙述后明确引用相应来源，见 CH15-011。 |
+| unif-higgs | CERN Higgs Boson 官方专题，支持希格斯机制及粒子性质的入门叙述；具体2012发现日期另由 CERN discovery 页面支持。 |
+| unif-higgs-discovery | CERN “How Did We Discover the Higgs Boson?” 官方专题，支持2012-07-04 ATLAS/CMS 宣布发现与希格斯玻色子相容的新粒子的历史叙述。 |
+| unif-atlas26 | ATLAS 2026-12-08 官方简报全文及 arXiv:2612.11444 v1 摘要核查。官方简报支持 Run 2+3 合并、H→μμ 分支比约0.02%和4.3σ强证据；预印本给出预期显著性3.0σ、信号强度定义及1.45±0.33(stat)^{+0.15}_{-0.12}(syst)。正文将信号强度写为简报口径的1.45±0.36，并未声称5σ发现，属于合理舍入。arXiv摘要中的碰撞能量单位显示为GeV，而该分析物理条件为13/13.6 TeV；不要从该摘要复制错误单位。现有 Bib 条目只有官方简报 URL，未给预印本直接链接，既有 CH15-006 待修订。 |
+| unif-cms26 | CMS原始论文，JHEP 2026(10), 194，DOI 10.1007/JHEP10(2026)194，2026-10-19发表。出版社正式题名为 “First measurements of vector boson scattering in W±W± and WZ production in all-leptonic final states at √s=13.6 TeV”；摘要支持171 fb⁻¹数据以及同号WW、WZ电弱产生各自超过5σ。当前 Bib 的卷号、期号及题名格式需规范，既有 CH15-007 待修订。 |
+| unif-qcd | APS “50 Years of QCD”专题集合，支持量子色动力学发展史的背景。不是1973年渐近自由结果的原始论文。 |
+| unif-qcd-nobel | Nobel Prize 2004官方奖项页，支持 Gross、Wilczek、Politzer 因渐近自由发现获得诺贝尔奖。 |
+| unif-gut | Georgi 与 Glashow 1974原始论文 “Unity of All Elementary-Particle Forces”，Physical Review Letters 32, 438–441，DOI 10.1103/PhysRevLett.32.438。支持早期 SU(5) 大统一模型的历史来源。 |
+| unif-proton20 | Super-Kamiokande 原始论文，Physical Review D 102, 112011 (2020)，DOI 10.1103/PhysRevD.102.112011。APS正式题名明确列出 p→e⁺π⁰ 和 p→μ⁺π⁰ 两个渠道；摘要支持前者部分寿命下限2.4×10³⁴年（90% CL）。当前 Bib 题名为改写形式，既有 CH15-008 待修订。 |
+| unif-proton26 | Super-Kamiokande 原始论文，Physical Review D 114, 072005 (2026)，DOI 10.1103/rsr5-d3x2，2026-10-13发表。摘要明确 X 为无质量、中性、不可见粒子；401 kton·year曝光未见超出大气中微子背景的显著信号，p→e⁺X、p→μ⁺X部分寿命下限分别为1.72×10³³年、0.61×10³³年（90% CL）。正文未将不同渠道合并，限定正确。 |
+| unif-eft | Donoghue 1994原始论文，Physical Review D 50, 3874–3888，DOI 10.1103/PhysRevD.50.3874。支持低能广义相对论有效场论及可控量子修正的背景；不能据此声称已得到完整高能量子引力理论，正文边界正确。 |
+| unif-qg | Stanford Encyclopedia of Philosophy “Quantum Gravity” Summer 2026 固定档案全文及 Author/Citation Info 页面。档案明确作者为 Steven Weinstein、Dean Rickles，Summer 2026版，编辑 Edward N. Zalta、Uri Nodelman，出版机构为 Stanford University Metaphysics Research Lab；正文支持量子引力候选路线及其理论/实验边界。现有 Bib 条目缺两位作者、版次和编者/出版信息，见 CH15-014。 |
+| unif-loop | Carlo Rovelli 2008综述 “Loop Quantum Gravity”，Living Reviews in Relativity 11, 5，DOI 10.12942/lrr-2008-5。支持圈量子引力基本思想及自旋网络/面积谱背景；属综述，且年代较早，不作为当前研究状态的唯一依据。 |
+| unif-bmv | Bose 等2017原始论文，Physical Review Letters 119, 240401，DOI 10.1103/PhysRevLett.119.240401。PubMed正式元数据确认作者团队、卷期页码和日期，支持引力诱导自旋纠缠实验提案。 |
+| unif-mv | Marletto 与 Vedral 2017原始论文，Physical Review Letters 119, 240402，DOI 10.1103/PhysRevLett.119.240402。正式元数据确认作者、页码和出版信息，支持另一项独立的引力诱导纠缠提案。 |
+| unif-qg-lab | Marletto 与 Vedral 2025综述，Reviews of Modern Physics 97, 015006，DOI 10.1103/RevModPhys.97.015006，2025-03-14发表。APS正式页面确认作者及摘要，支持实验室量子引力检验方案综述；现有 Bib 缺作者，见既有 CH15-009。 |
+| unif-qg-2026 | Andrea Di Biagio 2026原始理论论文，Physical Review D 114, 084050，DOI 10.1103/r8ry-sp35，2026-10-19发表。APS摘要支持其对“引力诱导纠缠是否构成理论无关的引力量子性证据”提出的假设条件分析；属于理论论证，不代表已形成无争议共识。正文谨慎表述正确。 |
+| unif-qg-today | Markus Aspelmeyer、Daniel Carney，“The Elusive Signatures of Quantum Gravity”，Physics Today，2026-06-12，DOI 10.1063/pt.ccfccae96a。全文可访问，支持目前没有任何实验结果必须用量子引力理论才能解释的边界判断。现有 Bib 缺作者、完整日期和 DOI，见既有 CH15-009。 |
+| unif-noether | Noether 1918原文的 M. A. Tavel 英译， “Invariant Variation Problems”，Transport Theory and Statistical Physics 1(3), 186–207 (1971)，DOI 10.1080/00411457108231446。Taylor & Francis正式页面和译本说明确认页码为186–207；当前 Bib 错记为183–207，且应在条目中保留1918原始发表与1971英译两个时间层次，见 CH15-013。 |
+
+### 对既有问题的证据更新
+
+- CH15-006：ATLAS官方页面及 arXiv:2612.11444 已取得。正文4.3σ、预期3.0σ、信号强度定义和0.02%分支比均有支持；R4 为 Bib 条目补充预印本直达链接，并保留官方简报为新闻来源。注意 arXiv 摘要能量单位错误，不将其复制到正文。
+- CH15-007：出版社确认 JHEP 2026(10), 194，正式卷号为2026，期号为10；更新题名和字段。
+- CH15-008：APS确认2020年论文原题名及两个衰变渠道；2026年论文摘要明确 X 为无质量、中性、不可见粒子，正文边界正确。
+- CH15-009：确认 unif-qg-lab 作者为 Chiara Marletto、Vlatko Vedral，unif-qg-today 作者为 Markus Aspelmeyer、Daniel Carney，后者日期2026-06-12、DOI 10.1063/pt.ccfccae96a。
+
+### 本批新增问题
+
+| 编号 | 等级 | 位置及问题 | 建议 | 状态 |
+|---|---|---|---|---|
+| CH15-010 | P2 | 第15章第一节“牛顿1687年统一天上与地面运动”的核心历史叙述没有正文引用；后续月球加速度计算注明为现代教学重算，但牛顿原始理论出处未列入书目 | R4 增加 Newton 1687 *Philosophiæ Naturalis Principia Mathematica* 的可靠馆藏/版本来源；对开普勒、伽利略背景按实际正文需要补权威历史来源，不把现代重算说成牛顿原始数据 | 待修订 |
+| CH15-011 | P2 | Gargamelle 1973段只有 CERN 专题网页，未列 Hasert 等人的原始论文；紧接其后的1983年 UA1/UA2发现 W、Z 段没有就近引用 | R4 增加 Hasert 等1973年 Physics Letters B 原始论文及 DOI 10.1016/0370-2693(73)90499-1；在 W/Z 发现段落补引 CERN UA1/UA2官方历史来源或相应原始发现论文 | 待修订 |
+| CH15-012 | P2 | 渐近自由发现段仅引用 APS历史专题与 Nobel奖项页，没有列出 Gross–Wilczek、Politzer 1973年原始论文 | R4 增加 Gross 与 Wilczek, PRL 30, 1343 (1973), DOI 10.1103/PhysRevLett.30.1343；Politzer, PRL 30, 1346 (1973), DOI 10.1103/PhysRevLett.30.1346，并与历史/奖项来源配合引用 | 待修订 |
+| CH15-013 | P2 | unif-noether 英译论文页码写成183–207，正式出版页码为186–207 | R4 更正页码；明确1971年期刊英译和1918年德文原始论文的不同出版信息 | 待修订 |
+| CH15-014 | P2 | unif-qg SEP 固定档案条目缺作者 Steven Weinstein、Dean Rickles 和 Summer 2026版次信息 | R4 补作者、档案版次及必要的编者/出版机构信息，继续使用固定归档URL | 待修订 |
+
+本批新增 P2 五项，无新增 P0/P1。既有 CH15-006—009 均已取得更直接的正式元数据或原始论文证据，问题仍待 R4 修订。未独立复现实验拟合、统计显著性或量子引力理论证明。
