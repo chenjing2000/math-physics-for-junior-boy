@@ -67,3 +67,25 @@ main(10).pdf 第 8–35 页（书内 218–245），28 页、22 节、12 图、1
 | CH14-004 | P2 | 哈勃张力段的两条测量路线容易被读作穷尽分类 | 改为两条代表性路线，保留后文其他方法 | 待修订 |
 
 已核对PDG 2024 Big Bang Nucleosynthesis 第1–2页（https://pdg.lbl.gov/2024/reviews/rpp2024-rev-bbang-nucleosynthesis.pdf），确认冻结约1/6、核反应开始约1/7及氦计数公式；宇宙视界参考 van Oirschot 等 MNRAS 404 (2010) 1633（https://academic.oup.com/mnras/article/404/4/1633/1080447），以未来共形时间端点定义。R3 核查DESI DR2、Dovekie、2026 Lyα、五年巡天公告、哈勃常数原始研究及其数据组合、历史和其他引用；未复现观测拟合。全部图源及整书视觉复验仍待完成。
+
+
+## R3 专项核查：动态暗能量与哈勃张力（2026-12-11）
+
+| 文献键 | 核查范围与结果 |
+|---|---|
+| uni-desi2 | https://arxiv.org/abs/2503.14738 v3（2025-10-09，更新至Phys Rev D发表版）摘要：BAO可由平坦ΛCDM描述，BAO+CMB偏好动态模型3.1σ，加不同SN样本2.8–4.2σ；现有正文准确。 |
+| uni-dovekie | DOI 10.1093/mnras/stag632 直接访问失败，Oxford机构库 https://ora.ox.ac.uk/objects/uuid%3A160994f2-9adf-4d23-b018-c3b925f5bfd3 与 Lowell 机构论文目录摘要支持2026 MNRAS 548 stag632及4.2→3.2σ，采用DESI DR2和Planck/ACT/SPT CMB、平坦w0waCDM。未核查全部正文及校准流程。 |
+| uni-desi-lya、uni-desi-lya-paper | https://www.desi.lbl.gov/2026/07/30/new-desi-dr2-lyman-alpha-results-shed-light-on-dark-energy/ 与 https://arxiv.org/abs/2607.27410 v3摘要。首次提交7-29，官网7-30，v3 8-04；Lyα+BBN先验在ΛCDM下H0=66.5±1.3；加入Lyα全形状数据后的DESI+CMB偏好2.7σ，再加SN为3.2σ。没有把不同联合分析当成独立测量或统一趋势。 |
+| uni-desi-five | https://www.desi.lbl.gov/2026/04/15/desi-reaches-mapping-milestone-surpassing-expectations/ 及现官网、Fermilab同期公告 https://news.fnal.gov/2026/04/desi-completes-planned-3d-map-of-the-universe-and-continues-exploring/ 支持五年原定观测完成、首批暗能量结果预计2027；未检索到已公布的五年暗能量结果。 |
+| dm-planck | arXiv:1807.06209 v4 摘要及期刊信息，基准ΛCDM H0=67.4±0.5、Omega_m=0.315±0.007。 |
+| uni-freedman | 期刊检索结果 https://iopscience.iop.org/article/10.3847/1538-4357/adce78 及 https://scixplorer.org/abs/2025ApJ...985..203F/abstract 摘要、元数据：ApJ 985 203 (2025)，TRGB单独方法、24个SN Ia校准源，70.39±1.22(stat)±1.33(sys)±0.70(SN)。直接DOI跳转失败，未通读全文。 |
+| uni-riess25 | https://arxiv.org/abs/2509.01667 摘要及期刊卷期 https://iopscience.iop.org/issue/2041-8205/992/2 、大学机构库 https://scholarworks.utrgv.edu/pa_fac/841/ ：联合造父变星与TRGB校准后55颗SN Ia，73.18±0.88；已正式发表于ApJL 992(2) L34 (2025), DOI 10.3847/2041-8213/ae0ad6，文献库仍用预印本型条目。 |
+| uni-h0-review | https://www.raa-journal.org/issues/all/2026/v26n8/SpecialIssueArticles/202607/t20260716_849844.html 期刊摘要及元数据：Rong-Gen Cai、Shao-Jiang Wang，RAA 26(8) 084011 (2026)，DOI 10.1088/1674-4527/ae842f；支持多种测量与理论解释仍有争议。未通读全文。 |
+
+| 编号 | 等级 | 位置及问题 | 建议 | 状态 |
+|---|---|---|---|---|
+| CH14-005 | P2 | Lyα新分析段只称更新约束，未指出与主题直接相关的模型偏好变化 | 用一句替换笼统表达，明确v3报告2.7σ/3.2σ的数据组合；不新增专题，不将不同组合当成独立或直接可比的显著性 | 待修订 |
+| CH14-006 | P2 | uni-riess25仍为online预印本条目 | R4保留键、更新为正式期刊元数据和DOI，保留arXiv标识；正文数值不变 | 待修订 |
+| CH14-007 | P2 | uni-h0-review缺作者、卷期、文章号 | 补Cai, Rong-Gen and Wang, Shao-Jiang、26(8)、084011 | 待修订 |
+
+主要观测数值一致；图14.11只画三项估计，图注已明确为选定结果，保持原图，不要求加入全部研究。未独立复现数据拟合，完整经典文献、科学史与其他图源仍待核查。
