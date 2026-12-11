@@ -115,3 +115,40 @@
 | CH08-003 | P2 | 单光子干涉段称实验中每次只有一个光子，前文已说明实际预告源不完美 | 限定为理想单光子制备，保留实验多光子概率等限制 | 待修订 |
 
 R3 核查科学史、原始光电及单光子实验文献和具体结论；插图源与整书视觉复验尚未完成。
+
+
+## R3 逐条文献核查（2026-12-11，24条）
+
+| 文献键 | 核查层次及结果 |
+|---|---|
+| light-history | Georgetown展览正文入口可读，作为光学史综述；未逐件查阅展品原始著作。 |
+| light-mactutor | MacTutor https://mathshistory.st-andrews.ac.uk/HistTopics/Light_1/ 正文，支持Newton/Huygens及1850 Foucault水中光速比较、电磁理论历史；不把现代Maxwell四方程形式原样归给1865论文。 |
+| light-young | APS 2008-05正文，明确早期薄卡片而非机械双缝、1801-11皇家学会报告；支持历史表述。 |
+| light-double-slit | OpenStax 3.1检索正文，支持相干双缝与路径差、近轴条纹公式；适用条件按CH08-002修订。 |
+| light-maxwell | OpenStax V2 16.1检索正文，支持电磁波理论及Hertz实验；不单独作为Foucault历史证据。 |
+| light-photoelectric | OpenStax 6.2检索正文，支持遏止电压、阈频、最大动能与频率关系。保留正文对半经典模型的限制。 |
+| light-quantum | OpenStax第6章引言检索记录，作为光子与物质波概述；非原始论文。 |
+| light-compton | OpenStax 6.3检索正文，支持光子能量动量与散射公式。 |
+| light-nist | NIST频率转换项目官网正文入口可读，项目主题支持状态框；尚未逐项核对所有效率、噪声与保真度指标对应的项目资料。 |
+| light-duality | OpenStax 6.6检索正文，支持波粒二象性概述；单光子制备证据依原始实验。 |
+| light-single-photon2014 | Nature/PMC直开失败，取得Politecnico di Milano机构库完整4页PDF https://re.public.polimi.it/bitstream/11311/965027/1/2014%20-%20Kolenderski%20-%20Time-resolved%20double-slit%20interference%20pattern%20measurement%20with%20entangled%20photons.pdf ，正文p1–2与p3图2截图核查：32探测器、双折射分束、45°偏振筛选、预告光子、20/200/2000次探测事件与书稿一致；比较特定竞争模型，不排除所有替代理论。未复现统计。 |
+| light-huygens | OpenStax 1.6检索正文支持波前构造；CH08-001保留适用条件修订。 |
+| light-fresnel-aps | APS 2016-07历史文章检索正文确认1816初步结果；与MacTutor传记交叉核查，不把早期结果日期当成后来的奖项或亮斑检验日期。 |
+| light-fresnel-bio | MacTutor传记检索正文支持Fresnel研究和评审背景；未通读原论文。 |
+| light-polarization | OpenStax 1.7检索正文明确Malus定律。 |
+| light-faraday-ring | Royal Institution藏品正文，1831-08-29铁环线圈装置实物和实验有直接记录。 |
+| light-maxwell-original | Smithsonian链接直接打开失败，馆藏索引确认1865；Royal Society档案 https://makingscience.royalsociety.org/items/PT_72_7 确认1864手稿及出版DOI 10.1098/rstl.1865.0008。原论文全文未核查。与第15章共享。 |
+| light-constants | NIST Meet the Constants官网入口，SI定义常数资料；本轮未逐项检查所有常数子页面。 |
+| light-millikan1916 | APS正式论文出版记录及Caltech机构库元数据、摘要，Phys Rev 7,355–388 (1916)，支持光电实验历史；未逐页核验原始测量。 |
+| light-millikan-aps | Physics 18,12 (2025)检索正文，支持Millikan接受实验公式但当时未接受光量子解释，区分后来回顾。 |
+| light-compton-original | APS原文摘要及正式卷期，Phys Rev 21(5),483–502 (1923)，支持光量子散射机制；未通读全文。 |
+| light-decoherence | NIST https://www.nist.gov/publications/measurement-induced-decoherence-and-information-double-slit-interference 正文与作者、期刊元数据；Joshua Kincaid、Kyle McLelland、Michael P. Zwolak，AJP 84(7),522–530 (2016)，DOI 10.1119/1.4943585。论文为理论模型而非新单光子实验。 |
+| light-mandel-wolf | Cambridge出版社书目及第9章Semiclassical theory of photoelectric detection of light、第14章Quantum theory of photoelectric detection of light目录确认相应理论主题；未取得具体论述全文页，需进一步核查。 |
+| light-grangier1986 | IOP原论文摘要/检索正文，EPL 1(4),173–179 (1986)，支持反关联及同一预告源的独立干涉实验（报告可见度>98%）；未复现计数或完整实验分析。 |
+
+| 编号 | 等级 | 问题及必要修订 | 状态 |
+|---|---|---|---|
+| CH08-004 | P2 | light-decoherence按NIST机构网络资料著录，实际为期刊论文 | 改为正式论文作者、卷期页码、DOI，保留NIST入口；正文保持理论模型与独立实验的区别 | 待修订 |
+| CH08-005 | P2 | light-maxwell-original按馆藏网页著录且本轮直接访问失败 | 采用1865正式期刊论文及DOI（Philosophical Transactions of the Royal Society of London 155,459–512），保留档案/扫描入口作为补充；第15章共享键同步 | 待修订 |
+
+本轮逐条首轮记录24条，部分仅检索正文/元数据，Mandel–Wolf具体页、早期原论文及NIST项目详细指标仍待核验；未独立复现实验。
