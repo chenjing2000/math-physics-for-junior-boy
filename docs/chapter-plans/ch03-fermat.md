@@ -113,3 +113,41 @@
 | CH03-008 | P2 | 欧拉逆向论证中“每一个满足条件的 P,Q”未列出具体互质等条件 | 不宣称任意 P,Q 的逆向命题成立，说明需要满足证明中的额外条件，R3 核查史料 | 待修订 |
 
 尚待历史事实、原始文献支持程度、全部图源及最终 PDF 复验。
+
+
+## R3 逐条文献核查（2026-12-11，21条）
+
+| 文献键 | 核查层次及结果 |
+|---|---|
+| fermat-babylon | MacTutor历史专题已定位，支持巴比伦泥板勾股数组史；不把泥板用途的现代解释当成已证事实。 |
+| fermat-zhoubi | MacTutor Chinese overview正文支持《周髀》勾股规则，具体勾三股四弦五宜用原文或可靠译注补证；MAA专题提供图版与Cullen译本线索。 |
+| fermat-history | MacTutor正文支持1670出版批注、无穷递降、Euler 1753声明及1770论证缺口、Germain与Legendre范围及1825指数5。批注估年约1630与正文约1637有差异。 |
+| fermat-mathworld | MathWorld专题页面已定位，未找到1637的直接证据；不依靠该条确定批注年份。 |
+| fermat-germain | MacTutor传记页面已定位，热尔曼数论研究背景；具体定理条件以下原文与形式化资料为准。 |
+| fermat-wiles-bio | MacTutor传记页面，支持1995证明及2016 Abel奖；详细时间线交叉核对1994综述及Abel材料。 |
+| fermat-abel | Abel奖官网2016得主页，支持奖项及模性工作。 |
+| fermat-abel-intro | Abel奖Harkness介绍页已定位；具体模性发展归因须与专业论文/综述结合。 |
+| fermat-bsd | CMI问题页已定位；前沿状态出版前重核。 |
+| fermat-wiles | Annals 141(3),1995 DOI 10.2307/2118559，期刊页无摘要，未取得全文；配合Abel资料支持半稳定模性成果。 |
+| fermat-taylor | Annals 141(3),553–572,1995 DOI 10.2307/2118560，期刊页无摘要；未通读原文。 |
+| fermat-full-modularity | DOI直接访问失败；AMS PDF检索、Harvard与KCL机构库确认2001 JAMS 14(4),843–939，后续数学综述支持有理数域全部椭圆曲线模性；未通读原证明。 |
+| fermat-lmfdb | LMFDB 32.a3 数据页实际读取，方程y²=x³−x，模形式32.2.a.a，q展开q−2q^5−3q^9+6q^13+2q^17+O(q^20)与正文一致；该教学曲线本身并非半稳定。 |
+| fermat-ribet | DOI访问失败，作者Berkeley出版表及数学文献目录确认1990 Inventiones 100(2),431–476；原文PDF检索可见降层内容，但未读取完整技术证明。 |
+| fermat-germain-manuscripts | arXiv:0801.1809 v3原文相关3.2.3、3.3.1、5.1、7.2节；正式Historia Mathematica 37 (2010),641–692, DOI 10.1016/j.hm.2009.12.002。明确第一情形与整套计划不同；p=3仅7、13满足无相邻非零立方剩余条件，作者证明q>13失败；Legendre范围原研究写p≤197，MacTutor写小于197。 |
+| fermat-germain-afp | Archive of Formal Proofs 2025-04-09 摘要与会话目录支持第一情形定理及辅助质数推广，未运行Isabelle核验。 |
+| fermat-kummer-bio | MacTutor传记页面，支持理想数贡献。 |
+| fermat-kummer-derbyshire | National Academies在线书第12章Lady of the Rings已定位，书名Unknown Quantity: A Real and Imaginary History of Algebra；未通读全章。 |
+| fermat-elliptic-group | Ben Lynn讲义正文明确无穷远零元和P+(-P)=O，支持已登记CH03-002；其开头有限群说法针对有限域，不推广到Q。 |
+| fermat-wiles-survey | 1994 Bull AMS 31(1),15–38及arXiv:math/9407220原文开头；是1993报告的说明，明确尚有缺口，不能独立支持1994最终修补过程。 |
+| fermat-edwards | Springer书目1977 GTM50、作者及纸本入口，未取得递降/Euler相关章节全文。 |
+
+补充CH03-007/008依据：AFP摘要与Laubenbacher/Pengelley原文明确第一情形前提，不能无条件排除辅助质数整除某一项；MacTutor明确Euler逆命题缺口，不以简单举例替代所需额外条件。
+
+| 编号 | 等级 | 问题及必要修订 | 状态 |
+|---|---|---|---|
+| CH03-009 | P2 | 费马批注约1637与现引MacTutor约1630不一致；《周髀》具体3-4-5实例需直接史料 | 批注改为17世纪30年代或注明估年，补可靠原文/译注支持勾股实例 | 待修订 |
+| CH03-010 | P1 | 热尔曼整体计划失败段仅说未证明无限供应，遗漏已有明确反例：p=3的无相邻剩余条件仅q=7,13满足；与第一情形只需一个合格辅助质数不同 | 充分重写现有相关段落，明确两种目标、p=3限制；Legendre边界依原研究改为至197（含），不必增加新专题 | 待修订 |
+| CH03-011 | P2 | Germain手稿论文仍按预印本著录；Derbyshire章节缺母书信息 | 更新正式期刊元数据和书籍章节字段，保留现有引用键 | 待修订 |
+| CH03-012 | P2 | 1994 Cambridge lectures综述在R=T段和1994最终修补资料并列，证据时间范围容易混淆 | 区分1993报告的证明思路与1995正式论文的最终修补，核对正式原文适用段落，必要时替换/补充权威说明 | 待修订 |
+
+21条均已定位或交叉核对，未通读多部书籍和专业原论文；上述具体未核验范围仍需在R3或修订前补足，不声称全章文献终审通过。
