@@ -108,3 +108,34 @@
 | CH02-004 | P2 | 现状段主要依赖 Rubinstein 和 CMI，缺少 Lean/Mathlib 联合声明这一直接核验依据；核查日期仍为12-10 | R4 最小补充联合声明及必要文献，更新日期和12-11指南状态；不展开证明路线，不弱化机器核验证据，也不称已获CMI正式认可 | 待修订 |
 
 本专项未发现需要撤回现有核心叙述的依据。其余第2章文献尚待逐条审查。
+
+
+## R3 逐条文献核查（2026-12-11，21条，含前沿专项复用）
+
+| 文献键 | 核查层次及结果 |
+|---|---|
+| euclid-ix20 | 原文英译及说明：任何有限质数集合外仍有质数，正文现代反证重述正确。 |
+| mactutor-primes | 数学史正文，支持欧几里得、筛法、欧拉及素数分布历史背景；非原始著作。 |
+| nist-zeta | DLMF 25.2正文：定义、Re s>1、延拓及Euler乘积。 |
+| primes-zeta-values | DLMF 25.6.1明确ζ(2)=π²/6。 |
+| primes-log-integral | DLMF 6.16.5直接支持RH条件下li(x)-π(x)=O(sqrt(x) ln x)，正文用从2开始的积分相差常数。 |
+| cmi-manuscript | CMI 1859手稿馆藏页面已定位；未逐页阅读德文手稿。 |
+| primes-explicit | DLMF 25.16.1/.3支持ψ定义与PNT等价；.2为带渐近余项的表达，并非书中完整精确式。 |
+| primes-explicit-book | Springer纸本目录与元数据，Davenport第三版2000 ISBN 9780387950976，未取得精确公式所在正文页。补充数学家John Baez资料 https://math.ucr.edu/home/baez/mathematical/riemann_explicit_formula/explicit_formulas.html 的检索正文支持von Mangoldt精确式；精确出处及截断约定仍需落实。 |
+| nist-zeros | DLMF 25.10正文支持1896零点排除、临界带和平凡零点；Hardy 1914历史另可核对期刊综述Hardy's legacy to number theory及Princeton教材检索段。 |
+| cmi-rh、platt2021、waterloo-rh2026、cmi-update2026、cmi-rules | 共5键复用R3第一批核查，具体证据及限制见前节，本轮未再次重跑或重复全文核查。 |
+| primes-chen | MacTutor作者出版表及传记 https://mathshistory.st-andrews.ac.uk/Extras/Chen_Jingrun_publications/ 、MathWorld Chen's Theorem支持1966及1973、16:157–176及充分大偶数结论；未取得1973全文，题名不同索引有large/larger差异，保留原有可靠来源用法待正式记录核实。 |
+| mactutor-goldbach | 词条支持1742通信及现代二元表述，正文用现代形式已区别历史。 |
+| helfgott2013 | arXiv:1312.7748 v1 2013-12-30、v2 2014-01-17摘要确认每个大于5的奇数为三个质数和；未复现证明。 |
+| primes-zhang | Annals正式页摘要：liminf间隔<7×10^7，179(3):1121–1174, DOI 10.4007/annals.2014.179.3.7。 |
+| primes-polymath | arXiv:1407.4897 v4摘要与Springer正式页确认无条件H1≤246；Research in the Mathematical Sciences 1,12 (2014), DOI 10.1186/s40687-014-0012-7。 |
+| primes-gimps | 2024-10-21项目公告，10-12发现，指数136279841及41024320位一致。 |
+| primes-rsa | DOI直接访问失败；作者MIT出版表与DBLP确认1978 CACM 21(2),120–126，作者Leonard M. Adleman；MIT有原始论文PDF检索记录，未通读全文。 |
+
+| 编号 | 等级 | 问题及必要修订 | 状态 |
+|---|---|---|---|
+| CH02-005 | P2 | 精确ψ公式引用DLMF只支持渐近式；补精确式、端点平均与对称求和的直接出处，注明von Mangoldt对黎曼思想的严格发展；保留正确公式 | 待修订 |
+| CH02-006 | P2 | Hardy 1914历史贡献段缺直接引文；1742通信的引文置于三元猜想段末 | 补足可靠史料及移动或增加对应引用，避免含混支持关系 | 待修订 |
+| CH02-007 | P2 | Polymath已正式发表，Zhang缺DOI，RSA缺期号、Adleman中间名 | 按上述元数据更新，保留引用键及arXiv标识 | 待修订 |
+
+21条来源定位/核查完成第一轮（5条复用前批）；Davenport正文页、Chen原文及RSA全文未核验，前沿证明独立复现不在本轮完成范围。
