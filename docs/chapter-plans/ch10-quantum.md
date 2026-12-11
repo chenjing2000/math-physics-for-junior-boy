@@ -74,3 +74,38 @@ main(8).pdf 第 59–89 页（书内 106–136），31 页；用户报告无错�
 | CH10-005 | P2 | 退相干部分“部分可区分的情况则介于二者之间”未明确复内积的模与相位 | 明确0<重叠模<1时交叉项幅度受抑制，复相位也可能改变条纹位置；不声称每点强度介于两种极端 | 待修订 |
 
 R3 核查实验数据、历史归因、文献及贝尔实验统计表述；未复现傅里叶变换、一般不确定性证明或实验统计分析。图源和最终 PDF 待复验。
+
+
+## R3 逐条文献核查（2026-12-11，21条）
+
+| 文献键 | 核查层次及结果 |
+|---|---|
+| qm-bach | IOP正式记录和Nebraska机构库 https://digitalcommons.unl.edu/physicsfacpub/105/ ，NJP 15,033018 (2013)，摘要/图注检索支持可控制双缝及单电子图样积累；未复现实验。 |
+| qm-blackbody | OpenStax 6.1检索正文支持经典谱发散与实验谱；不将现代教学推导当作1900历史过程。 |
+| qm-history | APS Physics 18,24 (2025-02-04)正文及文末参考文献，Philip Ball（正文署名有Phillip/Philip拼写差异，正式著录前核实），支持矩阵力学、波动力学、Born概率解释等。 |
+| qm-bohr | OpenStax 6.4检索正文支持1913氢原子模型及谱线。 |
+| qm-matterwave | OpenStax 6.5检索正文支持物质波；54V/0.165nm具体衍射实例的原始实验依据仍宜核查。 |
+| qm-davisson | APS Physics 18,23 (2025-02-03)正文，Chelsea Wald，原文2006-05-12；支持镍晶体衍射、1927及独立Thomson–Reid研究。文末列Davisson–Germer Phys Rev 30,705及Nature 119,558，未读取原实验全文。 |
+| qm-wave | OpenStax 7.1检索正文支持波函数位置概率解释；CH10-003经典概率范围限制仍需修订。 |
+| qm-uncertainty | OpenStax 7.2检索正文支持ΔxΔp≥ℏ/2；CH10-002应明确同样制备的状态集合。 |
+| qm-schrodinger | OpenStax 7.3检索正文支持非相对论薛定谔方程。 |
+| qm-well | OpenStax 7.4检索正文支持无限深势阱边界条件及能级。 |
+| qm-tunneling | OpenStax 7.6检索正文支持势垒内指数型解及透射估计；CH10-004保留传播态条件。 |
+| qm-spin | OpenStax 8.3检索正文支持电子自旋语境；CH10-001小节标题须限定自旋1/2投影。 |
+| qm-epr | APS正式元数据及SEP EPR/贝尔条目，1935-05-15 Phys Rev 47,777–780；原文位置/动量与Bohm自旋版本应区别，正文已有。未逐页核查原文。 |
+| qm-bell-theory | SEP正文与正式引用页 https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bell-theorem ，Wayne Myrvold、Marco Genovese、Abner Shimony，Spring 2024；支持局域因子分解及辅助假设、实验漏洞、随机局域模型和无信号边界。 |
+| qm-chsh | APS期刊摘要 Phys Rev Lett 23,880–884 (1969)，支持光子实验方案；SEP进一步区分1969原推导与1971 Bell无需结果预定的推广，正文现代模型推导不等同于历史原文。 |
+| qm-hensen | PubMed原论文摘要 https://pubmed.ncbi.nlm.nih.gov/26503041/ ，245试验、1.3km、S=2.42±0.20及允许装置记忆的原假设检验p≤0.039，正文数值一致；Nature全文入口直开失败，未复现统计分析。 |
+| qm-nobel-history | APS Physics 15,153 (2022-10-04，10-07更新全文)，Michael Schirber，支持1972 Freedman–Clauser及1982时变分析器实验、2022获奖者与研究贡献；Nobel官网直开失败，授奖原文由IoP公告及SEP交叉支持。 |
+| qm-decoherence | SEP正文及引用页 https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm-decoherence ，Guido Bacciagaluppi，Fall 2026，2025-01-23实质修订、2026-09-07小更新；支持退相干与测量问题的区别及不同诠释。 |
+| qm-planck-original | Wiley正式元数据1901 Annalen der Physik 309,553–563，DOI一致；未通读德文全文，正文1900研究与1901发表不同。 |
+| qm-bohr-original | Gutenberg原著转录及Morgan Library出版档案确认1913 Part I、25页；未逐页核验完整原推导。 |
+| qm-bell-original | APS正式元数据1964-11-01 Physics Physique Fizika 1,195–200；SEP正文支持原定理的完全反关联设置及后续推广，未复现原证明。 |
+
+| 编号 | 等级 | 问题及必要修订 | 状态 |
+|---|---|---|---|
+| CH10-006 | P2 | qm-bell-theory、qm-decoherence缺署名及版本；APS科学史文章以机构代作者 | 补上述SEP正式作者、固定存档与版本，补APS明确署名（Ball正式拼写核实后著录）、文章日期及DOI | 待修订 |
+| CH10-007 | P2 | Davisson–Germer具体54V衍射数值目前依教材，原始实验来源未直接列出 | 核查Phys Rev 30,705 (1927)原文与该数值推断的关系，补直接文献或明确教材的现代计算重述；不将未查原文当作已验证数据 | 待修订 |
+| CH10-008 | P2 | Hensen实验只列S及误差，再笼统描述统计检验 | 补原论文报告的p≤0.039及所针对的局域模型原假设、允许装置记忆这一条件；不把p值解释为原假设为真的概率，保持有限样本边界 | 待修订 |
+
+21条首轮记录完成；部分全文及精确实验数值仍待补证。未独立复现实验和统计分析，不标记为全文终审。
