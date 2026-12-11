@@ -89,3 +89,10 @@ main(10).pdf 第 8–35 页（书内 218–245），28 页、22 节、12 图、1
 | CH14-007 | P2 | uni-h0-review缺作者、卷期、文章号 | 补Cai, Rong-Gen and Wang, Shao-Jiang、26(8)、084011 | 待修订 |
 
 主要观测数值一致；图14.11只画三项估计，图注已明确为选定结果，保持原图，不要求加入全部研究。未独立复现数据拟合，完整经典文献、科学史与其他图源仍待核查。
+
+
+## R3 静态检查后书目复核（2026-12-11）
+
+| 编号 | 等级 | 问题 | 核查依据与修订要求 | 状态 |
+|---|---|---|---|---|
+| CH14-008 | P2 | `uni-desi2` 缺正式卷期与文章号 | APS 期刊 https://journals.aps.org/prd/abstract/10.1103/tr6y-kpc6 与 Edinburgh 机构库 https://www.research.ed.ac.uk/en/publications/desi-dr2-results-ii-measurements-of-baryon-acoustic-oscillations-/ 确认 Physical Review D 112(8),083515 (2025)，补 volume=112,number=8,eid=083515。正文科学结果仍按此前专项核查记录 | 待修订 |
