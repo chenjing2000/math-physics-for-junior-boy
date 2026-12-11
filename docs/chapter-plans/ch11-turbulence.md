@@ -79,3 +79,23 @@ main(8).pdf 第 90–118 页（书内 137–165），29 页；用户报告无错
 | CH11-004 | P2 | 开头水龙头、烟柱的复杂外观可能被直接理解为湍流 | 与后文已有染料及有序涡旋的限定一致，不凭外观单独认定 | 待修订 |
 
 对照 Fefferman 正式题目 PDF 第2页（https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf），A/B 无外力、C/D 允许合规外力及两种空间区域的简化表述与原题一致；正式条件仍以原文为准。CMI 2026-12-04 更新（https://www.claymath.org/news/millennium-prize-problems-update/）仍强调正确性、理解及广泛接受，2026-09-11 公告网页日期与12月更新回述的9月10日存在一天差异，R3 核对并优先明确所引网页日期。尚未重新核查或独立运行9月、11月证明材料与数值证书；R3 需核查这些主张的实际核验状态、雷诺实验史、Avila 数值和其他引用。全部图源及整书视觉验收待完成。
+
+
+## R3 专项核查：Navier–Stokes（2026-12-11）
+
+| 现有文献键或补充来源 | 本轮核查范围与结论 |
+|---|---|
+| turb-fefferman | https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf 第2页截图及正文：A/B无外力，C/D允许符合规定衰减/光滑条件的外力；证明四者任一即可满足题目要求。现有概括正确。 |
+| turb-openai2026 | https://openai.com/index/navier-stokes-solution/ 9-08公告全文相关段；其链接的166页论文首页及定理1.1截图（https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf），明确任意正黏度、零初速度、时空紧支撑光滑外力、有限时间速度无界与动能一致有界，主张C/D。未审阅其全部技术证明。 |
+| OpenAI Lean 仓库（补充） | https://github.com/openai/NavierStokesAndEuler README 公开C/D的形式化结论与检查说明。 |
+| Lean Kernel Arena（补充） | https://arena.lean-lang.org/test/navier-stokes-euler/ ，报告生成12-10 10:39:56 UTC；official、nanoda、con-leche、con-ron等接受，另有拒绝、不支持或超时；https://arena.lean-lang.org/run/lean4lean/navier-stokes-euler/ 的拒绝日志显示未知常量 Bool.Reflects，不能由此认定发现数学反例，也不能声称所有检查通过。Arena对导出的主结果及依赖检查，不代替原文逐行审校或正式题意对应性复核。 |
+| turb-clay-sep、turb-clay-dec | 两份正式公告相关全文；9-11页面与署名明确日期，12-04回述9-10，保留网页日期并在记录注明差异。CMI当前问题页 https://www.claymath.org/millennium/navier-stokes-equation/ 标记Active；未发现授奖公告。 |
+| turb-alpoge | https://github.com/tristanbuckmaster/navier-stokes README 公开79页论文、Lean包；数值证书及相应128位区间运算核验材料未包含，修补包未重建。尝试访问论文PDF未成功，本轮仅核验仓库说明，不声称全文核验。 |
+| turb-tao2026 | https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/ 11-20文章相关段落支持无外力构造的近似离散自相似解与严格扰动策略，以及需要进一步专业整理。不是独立完整证明。 |
+
+| 编号 | 等级 | 位置及问题 | 建议 | 状态 |
+|---|---|---|---|---|
+| CH11-005 | P2 | 现状段未充分区分9月带外力构造已公开的外部内核接受记录和11月无外力构造缺证书、补丁包未重建 | R4 就地补充带日期的独立核验记录与局限；保留两项研究证据差异，避免将两者一概视为同程度未核验，不声称本人重跑或所有检查均通过 | 待修订 |
+| CH11-006 | P2 | 共享文献库 cmi-update2026 与 turb-clay-dec 引用同一12-04公告，只有访问日期不同 | R4 合并为已有 cmi-update2026 键并更新第11章引用和访问日期，保留一个条目；静态核验无失效引用。不新增重复记录 | 待修订 |
+
+未独立验证任一完整证明或区间证书；其他第11章经典文献仍待逐条核查。
