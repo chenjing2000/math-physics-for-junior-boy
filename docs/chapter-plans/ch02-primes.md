@@ -88,3 +88,23 @@
 | CH02-003 | P2 | 孪生质数段“是否总能找到一对”未明确无穷性 | 改为“是否存在无穷多对相差 2 的质数” | 待修订 |
 
 提前核对 CMI 2026-12-04 声明全文（https://www.claymath.org/news/millennium-prize-problems-update/）及 Rubinstein 的 Waterloo 页面（https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/）。支持 11-20 宣布、11-21 核验、11-25 缩短版、11-26 核验、12-09 原始研究指南更新及其尚依赖形式化证明的叙述。12-11 缩短版研究指南再次修订，A/B/C 三个关键定理仍依赖形式化证明。现有正文区分机器核验、理解和授奖，暂不改写；出版前统一复核。仅核查公开声明及核验记录，未亲自运行 Lean 或重建证明。R3 仍须逐条核验文献及原始核验材料，R7 图文复验待完成。
+
+
+## R3 专项核查：黎曼猜想（2026-12-11）
+
+核查对象为现有“今天，我们走到了哪里？”及有限零点核验段，未修改正文。原始与交叉来源：
+
+| 现有文献键或补充来源 | 本轮核查范围与结论 |
+|---|---|
+| platt2021 | Wiley 期刊页元数据及摘要，DOI 10.1112/blms.12460，2021、53(3):792–797 一致；支持虚部 0<γ≤3×10^12 的严格有限范围核验，不是零点个数或一般证明。未复现计算。 |
+| waterloo-rh2026 | https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/ 原始研究网页及 https://mrubinst.github.io/grh-lean-verification/ 核验记录。支持 11-20 宣布、11-21 原版四项机器核验完成、11-25 缩短版、11-26 缩短版全部核验通过。12-09 原版指南265页、12-11 缩短版指南57页；后者 A/B/C 三个定理仍依赖形式化证明。未通读指南全文或重跑 Lean。 |
+| Alpöge 原始声明（补充） | https://alpo.ge/remark.pdf 第1页截图及文本，作者宣布与 Claude 合作取得形式化证明；此为作者声明，不作为独立验证。 |
+| Lean FRO / Mathlib Initiative（补充） | https://leanprover-community.github.io/blog/posts/riemann-hypothesis/ ，2026-11-21 联合声明全文，确认标准 Mathlib 命题与证明吻合、多方编译和独立内核接受，明确对证明正确性有充分信心。 |
+| Sutherland 原版及缩短版核验（补充） | https://math.mit.edu/~drew/grh/ 与 https://math.mit.edu/~drew/shortgrh/ ：核验报告；原版页面11-27更新，标准三公理、独立内核及沙箱重建；GRH 范围仅 Dirichlet L 函数，不能外推为所有 L 函数。未复现。 |
+| cmi-rh、cmi-update2026、cmi-rules | CMI 问题页、12-04公告、规则网页全文/相关段落；问题标记 Active，公告确认形式核验公告的历史意义、强调严格人类理解；规则网页列合规发表、至少两年及广泛接受三个条件。Active/未授奖并不否定机器证明。 |
+
+| 编号 | 等级 | 位置及问题 | 建议 | 状态 |
+|---|---|---|---|---|
+| CH02-004 | P2 | 现状段主要依赖 Rubinstein 和 CMI，缺少 Lean/Mathlib 联合声明这一直接核验依据；核查日期仍为12-10 | R4 最小补充联合声明及必要文献，更新日期和12-11指南状态；不展开证明路线，不弱化机器核验证据，也不称已获CMI正式认可 | 待修订 |
+
+本专项未发现需要撤回现有核心叙述的依据。其余第2章文献尚待逐条审查。
