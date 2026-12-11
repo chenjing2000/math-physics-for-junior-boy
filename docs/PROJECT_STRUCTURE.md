@@ -47,13 +47,14 @@
 每个目录内的 README 维护该章插图计划和来源记录。需要时可在章目录下增加 tikz、artwork、photos 等子目录。
 
 ## 编辑资料
+- docs/HANDOFF.md：当前进度、编译目标、下一阶段任务及历次验收记录（新会话优先阅读）。
 - docs/PROJECT_PLAN.md：总体策划。
 - docs/CONTENT_OUTLINE.md：正式目录。
 - docs/EDITORIAL_GUIDELINES.md：写作规范。
 - docs/RESEARCH_AND_REFERENCES.md：资料研究和引用规范。
 - docs/ILLUSTRATION_GUIDELINES.md：插图规范。
 - docs/LATEX_AND_BUILD.md：排版与编译说明。
-- docs/WORKFLOW.md：章节制作流程。
+- docs/WORKFLOW.md：章节制作、全书统稿与最终验收流程。
 - docs/DECISIONS.md：已确认决策。
 - docs/chapter-plans/：逐章研究提纲。
 

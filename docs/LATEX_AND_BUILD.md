@@ -89,7 +89,7 @@
 
 所有章节完成阶段性验收后，注释或移除 \includeonly 及所有临时 \setcounter，再通过 VSCode 编译完整 main.tex。最终整书验收以完整 XeLaTeX/Biber 日志和 PDF 为准。
 
-## 编译命令
+## 编译命令（环境参考；日常由用户在 VSCode 编译）
 
 安装 TeX Live 或 MiKTeX，并确保 XeLaTeX、Biber 可从终端调用。
 
@@ -109,6 +109,14 @@ xelatex main.tex
 ~~~
 
 第一次编译可能出现交叉引用尚未解析的提示；完成上述编译序列后再检查最终日志。
+
+## 当前编译目标与整书复验门槛（2026-12-11）
+
+当前开发分支仍启用 \includeonly{chapters/cosmos/ch14-universe,chapters/cosmos/ch15-unification}，在第 14 章前临时设置 \setcounter{chapter}{13}。用户同步后直接在 VSCode 编译 main.tex；日常交付仅说明目标章节，不重复提供终端编译命令。第 14 章图宽与章标题已局部整改，待 Windows 复验。进入整书验收之前不要擅自切换完整模式。
+
+正式整书验收时移除 includeonly 和所有临时 chapter 计数器；清理旧辅助文件并通过完整编译链重建目录、书签、页码、图表号和文献。检查全部页面及最终日志。局部 PDF 中的累计页码与旧目录不可作为完整结果。
+
+PGFPlots 的轴宽并不总等于最终外框宽度，长刻度标签、图例和轴标题需计入实际边界。溢出优先局部调整图宽或文字；长章标题必要时使用正文换行及不含换行的同文可选标题，保持目录和页眉一致。不通过抑制日志或替换正式字体掩盖问题。
 
 ## 章节参考文献
 
