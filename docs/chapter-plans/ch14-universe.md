@@ -96,3 +96,45 @@ main(10).pdf 第 8–35 页（书内 218–245），28 页、22 节、12 图、1
 | 编号 | 等级 | 问题 | 核查依据与修订要求 | 状态 |
 |---|---|---|---|---|
 | CH14-008 | P2 | `uni-desi2` 缺正式卷期与文章号 | APS 期刊 https://journals.aps.org/prd/abstract/10.1103/tr6y-kpc6 与 Edinburgh 机构库 https://www.research.ed.ac.uk/en/publications/desi-dr2-results-ii-measurements-of-baryon-acoustic-oscillations-/ 确认 Physical Review D 112(8),083515 (2025)，补 volume=112,number=8,eid=083515。正文科学结果仍按此前专项核查记录 | 待修订 |
+
+
+## R3 第九批：第14章首轮文献逐条核查（2026-12-12）
+
+本章19条章内独立引用中，dm-planck 已在第13章完成核查，本批新增18个不同文献键。逐条核对来源页面/论文摘要、书目元数据及正文引用支持关系。首轮核查不等于所有来源全文终审；具体范围如下。
+
+| 文献键 | 核查依据与结论 |
+|---|---|
+| uni-openstax | OpenStax Astronomy 2e §26.5 “The Expanding Universe” 全文页面可访问，支持 Slipher、Lemaître、Friedmann、Hubble/Humason 的膨胀宇宙历史、红移和哈勃关系。页面不含 “Olbers” 或奥尔伯斯佯谬，不能支撑本章第一节对佯谬的历史和推导说明；见 CH14-009。 |
+| uni-history | American Institute of Physics “The Expanding Universe” 历史专题全文可访问。相关段落明确讨论 Einstein 1917 静态宇宙与宇宙学常数、Slipher 光谱测量、Friedmann 1922 非静态解、Lemaître 1927 研究、Hubble 1929 速度—距离关系及 Humason 的观测贡献。适合作为科学史二手来源；不替代原始论文。 |
+| uni-iau | IAU 2018-10-29 官方公告：建议将 Hubble law 改称 Hubble–Lemaître law；电子投票结果为78%赞成、20%反对、2%弃权。正文只称“建议采用”，表述准确。 |
+| uni-nasa | NASA “Universe Overview” 官方教育页面，支持热大爆炸、核合成、约38万年复合/宇宙变透明、晚期加速等总体时间线。该页面为公众教育材料，不作为精确参数或暴胀模型的唯一证据。 |
+| uni-cobe | NASA COBE Science 页面明确记载 FIRAS 对 CMB 黑体谱的高精度测量及约2.725 K温度，支持正文 COBE/FIRAS 叙述；各向异性发现的历史概述亦可作为机构来源。 |
+| uni-glossary | NASA Universe Glossary 页面定位成功，可用于一般术语的入门定义；不作为关键观测数值的独立依据。 |
+| uni-bbn | PDG 2024 Review of Particle Physics 第24章 “Big Bang Nucleosynthesis” PDF 可读取。正文作者标注为 B. D. Fields、P. Molaro、S. Sarkar；原文给出弱反应冻结时 n/p≈1/6、核反应开始时中子衰变后 n/p≈1/7，并说明原初核合成的轻元素证据。正文简化氦质量比例计数有直接支持，但当前 BibLaTeX 将作者写为 Particle Data Group，未准确反映该章作者，见 CH14-010。 |
+| uni-riess98 | Riess 等1998原始论文，AJ 116, 1009–1038，DOI 10.1086/300499。正式出版元数据及摘要支持以 Ia 型超新星观测到宇宙加速膨胀的证据。 |
+| uni-nobel | Nobel Prize 2011官方奖项页，支持 Perlmutter、Schmidt、Riess 因发现宇宙加速膨胀获得诺贝尔物理学奖。 |
+| uni-desi2 | DESI DR2 Results II 原始论文，Phys. Rev. D 112(8), 083515 (2025)，DOI 10.1103/tr6y-kpc6；APS页面确认2025-10-06发表，数据来自三年巡天、超过1400万星系和类星体。正文所述 BAO 与不同超新星样本组合后的动态暗能量偏好范围与此前专项核查一致。现有条目缺 volume=112、number=8、eid=083515，既有 CH14-008 待修订。 |
+| uni-dovekie | DES-Dovekie 原始论文，MNRAS 548(4), stag632 (2026)，DOI 10.1093/mnras/stag632，2026-04-14发表。OUP摘要确认重校准约1600个DES超新星及约200个低红移样本，与 DESI DR2/CMB 联合后对动态暗能量的偏好为3.2σ，相比旧 DES 样本4.2σ；正文准确强调这是校准和分析更新，而非宇宙在两次研究间发生改变。OUP页面以DES Collaboration呈现作者，Oxford机构库按 Popovic et al. 引用，当前 Bib 的 Popovic et al. 形式有机构库依据。 |
+| uni-desi-lya | DESI Collaboration 2026-07-30 官方公告，支持 DR2 Lyman-α 森林分析发布及其科学背景；公告是新闻/机构说明，不替代论文。 |
+| uni-desi-lya-paper | DESI DR2 Results IV，arXiv:2607.27410。摘要和更新记录显示2026-07-29首次提交，v3于2026-08-04更新。支持 Lyman-α AP/BAO 数据在基准ΛCDM+BBN先验下给出 H0=66.5±1.3 km/s/Mpc，以及 DESI+CMB 对 w0-wa 模型2.7σ、加入超新星后3.2σ的偏好。正文准确限定了基准模型和数据组合；未复现拟合。 |
+| uni-desi-five | DESI 官方2026-04-15页面 “DESI Reaches Mapping Milestone, Surpassing Expectations” 全文可读：原定五年巡天观测已完成，首批完整五年暗能量结果预计2027年发布，后续观测计划延续至2028年。正文区分“完成原定五年观测”“未来发布科学结果”和“继续扩展观测”，准确。 |
+| uni-freedman | Freedman 等，ApJ 985, 203 (2025)，DOI 10.3847/1538-4357/adce78。期刊摘要及正式元数据核实，支持 CCHP/TRGB 结果 H0=70.39±1.22(stat)±1.33(sys)±0.70(SN) km/s/Mpc；正文将误差合并仅用于图示的限定应保留，不把它当作论文正式联合误差。 |
+| uni-riess25 | Riess 等 “The Perfect Host: JWST Cepheid Observations in a Background-free Type Ia Supernova Host Confirm No Bias in Hubble-constant Measurements”，已正式发表于 ApJL 992(2), L34 (2025)，DOI 10.3847/2041-8213/ae0ad6。UTRGV机构库列出完整作者及2025-10-17出版日期，摘要支持55颗SN Ia联合距离阶梯 H0=73.18±0.88。当前 Bib 仍为预印本型条目且题名被缩短，既有 CH14-006 待修订。 |
+| uni-h0-review | Cai、Wang，“The Hubble Tension: A Decade Review”，Research in Astronomy and Astrophysics 26, 084011 (2026)，DOI 10.1088/1674-4527/ae842f，2026-07-15发表。IOP正式页面核实两位作者、卷及文章号；现有条目缺作者、卷和文章号，既有 CH14-007 待修订。 |
+| uni-horizons | Davis 与 Lineweaver 2004综述，PASA 21(1), 97–109，DOI 10.1071/AS03040。ANU机构库摘要支持粒子视界、事件视界、可观测宇宙、哈勃球及超光速退行的概念区分；正文用于说明视界类型的范围适当。现有条目可补 DOI 和期号以完善元数据。 |
+
+### 对既有问题的证据更新
+
+- CH14-006：Riess 2025论文已取得正式期刊页面及机构库元数据，确认 ApJL 992(2), L34、DOI 10.3847/2041-8213/ae0ad6、2025-10-17出版日期及55颗SN Ia对应的 H0=73.18±0.88；R4不再将其视为仅有预印本。
+- CH14-007：确认作者 Rong-Gen Cai、Shao-Jiang Wang，Research in Astronomy and Astrophysics 26, 084011 (2026)，DOI 10.1088/1674-4527/ae842f。
+- CH14-008：确认 DESI DR2 Results II 正式出版为 Physical Review D 112(8), 083515 (2025)。
+- dm-planck 已在第13章核查；其参数数值、模型限定和正式期刊信息直接复用，不重复计数。
+
+### 本批新增问题
+
+| 编号 | 等级 | 位置及问题 | 建议 | 状态 |
+|---|---|---|---|---|
+| CH14-009 | P2 | 第一节奥尔伯斯佯谬的推导后引用 uni-openstax，但该键对应的 OpenStax §26.5 不讨论奥尔伯斯佯谬 | R4 将该处替换为直接讨论奥尔伯斯佯谬、夜空亮度和有限宇宙年龄的可靠来源；可核查 Edward Harrison, *Darkness at Night: A Riddle of the Universe* (1987) 等专门文献。uni-openstax 保留在其支持宇宙膨胀/红移的引用位置 | 待修订 |
+| CH14-010 | P2 | uni-bbn 将 PDG 综述章节作者著录为 Particle Data Group，未反映 PDF 明确列出的 B. D. Fields、P. Molaro、S. Sarkar | R4 将作者改为该章节实际作者，并保留2024版 PDG 章节信息；不改变正文核合成数值 | 待修订 |
+
+本批新增 P2 两项，无新增 P0/P1。除上述引用支持及元数据问题外，本批核查的主要观测数值和研究状态与可取得的官方页面、原始论文摘要及正式出版元数据相符；未独立复现 DESI、超新星或 CMB 数据分析。
