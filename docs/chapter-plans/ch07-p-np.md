@@ -75,3 +75,26 @@ main(8).pdf 第 6–30 页（书内 53–77），25 页；用户报告无错误�
 | CH07-004 | P2 | 动态规划子集和目标 S 未明确为非负整数 | 补充条件及状态范围 0 到 S | 待修订 |
 
 R3 核查 P 与 NP 最新状态及复杂性历史文献；图 7.2 已列为遗留视觉复验对象，其他图源与最终 PDF 也待检查。
+
+
+## R3 逐条文献核查（2026-12-11，10条）
+
+| 文献键 | 核查层次及结果 |
+|---|---|
+| pn-clay | CMI正式问题页 https://www.claymath.org/millennium/p-vs-np/ 本次仍标Unsolved；支持现有状态框。 |
+| pn-complexity | SEP正文及署名Walter Dean，2016-07-20修订；定义、归约、复杂性历史、FACTORIZATION判定形式与搜索关系见§1.1及§3.4.1。 |
+| pn-edmonds | DOI直开失败；Cambridge期刊记录 https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/paths-trees-and-flowers/08B492B72322C4130AE800C0610E0E21 与NIST https://www.nist.gov/mathematics-statistics/first-mathematical-theory-efficient-combinatorial-algorithms-jack-edmonds 支持1965最大匹配及good algorithm贡献。未通读原论文。 |
+| pn-cook | DOI及原PDF直开失败；Bologna机构论文目录 https://apice.unibo.it/bin/view/Publication/TheoremprovingStoc1971?language=en 的原摘要、Stanford课程时间线 https://web.stanford.edu/class/archive/cs/cs103/cs103.1222/timeline_of_results 支持1971历史。原论文采用查询机/多项式时间Turing归约讨论重言式；现正文已明确采用现代多对一归约，不视为实质错误，建议把区别说具体。 |
+| pn-levin | MathNet原刊目录 https://www.mathnet.ru/eng/ppi914 确认1973俄文9(3),115–116；英文9(3),265–266。现英文条目补期号即可；未通读原文。 |
+| pn-karp | Springer正式章节 https://link.springer.com/chapter/10.1007/978-1-4684-2001-2_9 85–103；配合SEP支持1972年组合问题间完全性联系。未核查全部21项归约。 |
+| pn-bgs | SIAM正式期刊页 https://epubs.siam.org/doi/10.1137/0204037 已定位出版记录，两个预言机的结论由SEP复杂性综述交叉支持。未复现证明。 |
+| pn-sudoku | IEICE官方摘要明确Yato、Seta证明Number Place等谜题的ASP完全性，摘要解释其NP完全性关系；完整归约受限，保留推广数独而非固定9×9的条件。 |
+| pn-princeton | 原Intractability网页直接打开失败，不能确认当前页具体支持段；现有pn-complexity §1.1及§3.4.1直接支持因子判定和搜索关系，建议替换或补充该处引用，不将访问失败视为永久失效。 |
+| pn-quantum | IBM Quantum Learning正文明确P/NP/BQP的已知关系及NP是否包含于BQP未知，支持书稿未宣称通用量子算法解决NP完全问题的结论。 |
+
+| 编号 | 等级 | 问题及必要修订 | 状态 |
+|---|---|---|---|
+| CH07-005 | P2 | pn-complexity缺作者及版本日期，pn-levin缺期号 | 补Walter Dean、2016-07-20实质修订及Levin英文版9(3)元数据 | 待修订 |
+| CH07-006 | P2 | Cook原论文与现代多对一归约区别虽已注明，但未具体指出原文讨论重言式及查询归约；因子段所引pn-princeton本轮未能读取 | 明确原文讨论的归约方式和命题，与现代SAT表述区分；因子段采用pn-complexity直接支持的段落，视后续访问结果保留或替换原链接 | 待修订 |
+
+10条首轮记录完成；Cook原PDF、Princeton原网页未成功读取，其余若仅摘要/元数据均已标明，不声称原始定理全证复核。
