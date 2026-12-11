@@ -118,7 +118,7 @@ CH12-005 所涉 bh-eht-2026 已取得 Nature 正式页面及 PubMed 完整出版
 |---|---|---|---|---|
 | CH12-006 | P2 | bh-eht-sgr 目前仅登记 EHT 在线页面，未登记对应 ApJL 原始论文的卷期、文章号及 DOI | R4 改为正式期刊论文条目，保留 EHT 页面作为可读入口；补 ApJL 930(2), L12 (2022) 和 DOI 10.3847/2041-8213/ac6674 | 待修订 |
 | CH12-007 | P2 | bh-orbits 缺作者、期刊、卷期和文章号 | R4 补 Ping Li、Jun Cheng、Jiang-he Yang，Chinese Physics C 50(7), 075103 (2026) 及 DOI | 待修订 |
-| CH12-008 | P2 | 1916 年 Schwarzschild 精确解段落引用 bh-history 与 bh-nasa，二者不能直接支撑该历史事实；Michell 段落额外引用 bh-history 也不相关 | R4 为 Schwarzschild 精确解补可靠历史/专业来源（可用 Choquet-Bruhat 关于 Schwarzschild 时空的专著章节或原始论文），将 Michell 段落引用收敛到 bh-michell；补 APS 历史页面的日期字段 | 待修订 |
+| CH12-008 | P2 | 1916 年 Schwarzschild 精确解段落引用 bh-history 与 bh-nasa，二者不能直接支撑该历史事实；Michell 段落额外引用 bh-history 也不相关 | R4 增加 Yvonne Choquet-Bruhat, “The Schwarzschild spacetime”，载 Introduction to General Relativity, Black Holes, and Cosmology，Oxford University Press (2014)，pp.105–135，DOI 10.1093/oso/9780199666454.003.0005；该章明确说明1916年 Schwarzschild 构造的是球对称孤立天体外部引力场的精确解。将 Michell 段落引用收敛到 bh-michell；给 bh-history 补 date=2015-11-04，给 bh-michell 补 date=2009-11-01，给 bh-nasa 补 page title “Anatomy of a Black Hole” 和 last-updated date=2026-08-12。 | 待修订 |
 | CH12-009 | P2 | 正文区分 Hawking 1974 年提出预测与1975年系统论文，但共享文献库仅有1975年论文 | R4 增加 Hawking 1974 年 Nature 短文 “Black hole explosions?”，Nature 248, 30–31，DOI 10.1038/248030a0，并让对应叙述引用两篇原始文献 | 待修订 |
 
 本批新增 P2 四项，无新增 P0/P1。CH12-005 保留为既有 P2，不重复计数；黑洞观测和前沿专项的核查深度仍以各条记录为准。
