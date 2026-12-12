@@ -464,13 +464,13 @@
 \begin{deepdivebox}[title=再深入一步：第二定理为什么与第一定理相连？]
 在第一定理中，我们从理论外部推理：如果 $T$ 一致，$G$ 就没有 $T$ 中的证明。
 
-第二定理的技术要点，是把足够多的上述推理转移到 $T$ 内部。为简化记号，以下用 $\Box A$ 表示算术句子 $\operatorname{Prov}_T(\overline{\ulcorner A\urcorner})$，即“存在一份 $T$ 中的 $A$ 的证明”。标准可证性谓词具有下列推导性质：
+第二定理的技术要点，是把足够多的上述推理转移到 $T$ 内部。为简化记号，以下用 $\mdlgwhtsquare A$ 表示算术句子 $\operatorname{Prov}_T(\overline{\ulcorner A\urcorner})$，即“存在一份 $T$ 中的 $A$ 的证明”。标准可证性谓词具有下列推导性质：
 \[
 \begin{aligned}
- &\text{若 }T\vdash A,\text{ 则 }T\vdash\Box A;\\
- &T\vdash\Box(A\rightarrow B)\rightarrow
-       (\Box A\rightarrow\Box B);\\
- &T\vdash\Box A\rightarrow\Box\Box A.
+ &\text{若 }T\vdash A,\text{ 则 }T\vdash\mdlgwhtsquare A;\\
+ &T\vdash\mdlgwhtsquare(A\rightarrow B)\rightarrow
+       (\mdlgwhtsquare A\rightarrow\mdlgwhtsquare B);\\
+ &T\vdash\mdlgwhtsquare A\rightarrow\mdlgwhtsquare\mdlgwhtsquare A.
 \end{aligned}
 \]
 第一条是我们在理论外部作出的推理；后两条则是理论内部可以证明的蕴含式。第二条表达证明的合成，第三条表达可证性的迭代：若有 $A$ 的证明，那么也有一份证明，证明 $A$ 是可证的。这里不能把外部知道某份证明存在与内部证明一个可证性陈述混为一谈。\parencite{gd-incomplete}
