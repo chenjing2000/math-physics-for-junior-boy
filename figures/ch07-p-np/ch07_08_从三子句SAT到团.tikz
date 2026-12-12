@@ -1,0 +1,20 @@
+\begin{tikzpicture}[every node/.style={font=\small}]
+% Nine distinct vertices on a convex circle; the highlighted clique is noncollinear.
+\foreach \id/\ang in {11/90,12/130,13/50,21/10,22/-30,23/-70,31/-110,32/-190,33/-150}{
+ \coordinate (v\id) at (\ang:2.55cm);
+}
+\foreach \r/\ang in {1/90,2/-30,3/-150}{
+ \node at (\ang:3.35cm) {$C_{\r}$};
+}
+% Rows: x, not y, z; not x, y, z; x, y, not z.
+\foreach \u/\v in {11/22,11/23,12/21,12/23,13/21,13/22,13/23,11/31,11/32,11/33,12/31,12/33,13/31,13/32,21/32,21/33,22/31,22/32,22/33,23/31,23/32}{
+ \draw[BookGray!38] (v\u)--(v\v);
+}
+\draw[BookBlue,very thick] (v11)--(v22)--(v33)--cycle;
+\foreach \id/\lab in {11/x,12/{\neg y},13/z,21/{\neg x},22/y,23/z,31/x,32/y,33/{\neg z}}{
+ \node[draw=BookGray,fill=white,rounded corners,minimum width=9mm,minimum height=7mm,inner sep=0pt] at (v\id) {$\lab$};
+}
+\foreach \id/\lab in {11/x,22/y,33/{\neg z}}{
+ \node[draw=BookBlue,thick,fill=BookBlue!12,rounded corners,minimum width=9mm,minimum height=7mm,inner sep=0pt] at (v\id) {$\lab$};
+}
+\end{tikzpicture}

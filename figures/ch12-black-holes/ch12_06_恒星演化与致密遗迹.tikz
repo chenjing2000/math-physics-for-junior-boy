@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small},b/.style={draw=BookGray,rounded corners,align=center,inner sep=5pt}]
+\node[b,fill=BookGold!10] (s) at (0,0) {恒星核燃料演化};
+\node[b] (a) at (-2.9,-1.55) {低、中质量恒星\\抛去外层};
+\node[b] (b) at (2.25,-1.55) {大质量恒星\\核心坍缩};
+\node[b,fill=BookBlue!8] (w) at (-2.9,-3.35) {白矮星};
+\node[b,fill=BookTeal!8] (n) at (.25,-3.35) {中子星};
+\node[b,fill=BookGray!16] (h) at (3.55,-3.35) {黑洞};
+\draw[->,BookGray] (s)--(a);
+\draw[->,BookGray] (s)--(b);
+\draw[->,BookGray] (a)--(w);
+\draw[->,BookGray] (b)--(n);
+\draw[->,BookGray] (b)--(h);
+\draw[->,BookGray,dashed] (n)--node[above,font=\scriptsize] {进一步坍缩} (h);
+\end{tikzpicture}

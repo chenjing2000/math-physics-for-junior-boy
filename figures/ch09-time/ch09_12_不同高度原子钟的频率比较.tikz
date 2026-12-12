@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[BookGray,thick] (-3,0)--(3.5,0);
+\draw[BookGray,thick] (-2.4,0)--(-2.4,2.5)--(.3,2.5);
+\foreach \x/\y/\lab in {-1.35/2.85/高处钟,1.65/.35/低处钟}{
+ \draw[BookBlue,thick,fill=BookBlue!8] (\x,\y) circle (.35);
+ \draw[BookBlue,thick] (\x,\y)--++(0,.24);
+ \draw[BookBlue,thick] (\x,\y)--++(.17,0);
+ \node[above=5mm] at (\x,\y) {\lab};
+}
+\draw[<->,BookGray] (-3,0)--(-3,2.5) node[midway,left] {$h$};
+\draw[<->,BookTeal,dashed,thick] (-1,2.85)--(1.3,.35);
+\node[BookTeal,fill=white,font=\scriptsize] at (.05,1.7) {频率比较};
+\node[anchor=west] at (3,1.7) {$\Delta f/f\simeq gh/c^2$};
+\end{tikzpicture}

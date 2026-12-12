@@ -1,0 +1,19 @@
+\begin{tikzpicture}
+\begin{axis}[width=.88\linewidth,height=6.5cm,axis lines=middle,
+ xmin=-1.65,xmax=2.55,ymin=-3.35,ymax=3.35,
+ xlabel={$x$},ylabel={$y$},
+ grid=major,grid style={gray!15},tick label style={font=\small}]
+\addplot[BookTeal,thick,domain=-1.4142:0,samples=141]{sqrt(max(0,x^3-2*x))};
+\addplot[BookTeal,thick,domain=-1.4142:0,samples=141]{-sqrt(max(0,x^3-2*x))};
+\addplot[BookTeal,thick,domain=1.4142:2.55,samples=141]{sqrt(max(0,x^3-2*x))};
+\addplot[BookTeal,thick,domain=1.4142:2.55,samples=141]{-sqrt(max(0,x^3-2*x))};
+\addplot[BookGold,dashed,thick,domain=-1.4:2.4,samples=2]{x/3+4/3};
+\addplot[gray,dotted] coordinates {(-0.8888889,1.037037) (-0.8888889,-1.037037)};
+\addplot[BookBlue,only marks,mark=*,mark size=2.3pt] coordinates
+ {(2,2) (-1,1) (-0.8888889,1.037037) (-0.8888889,-1.037037)};
+\node[BookBlue,anchor=south west,font=\small] at (axis cs:2,2) {$P$};
+\node[BookBlue,anchor=north east,font=\small] at (axis cs:-1,1) {$Q$};
+\node[BookGold!70!black,anchor=south west,font=\small] at (axis cs:-0.8888889,1.037037) {$R$};
+\node[BookBlue,anchor=north west,font=\small] at (axis cs:-0.8888889,-1.037037) {$P+Q$};
+\end{axis}
+\end{tikzpicture}

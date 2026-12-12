@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Stealth,font=\small,
+ bx/.style={draw=BookBlue,fill=BookBlue!5,rounded corners=2pt,align=center,inner sep=5pt,minimum height=10mm}]
+\node[bx,text width=8.6cm] (a) at (0,0) {假设存在不能四色着色的最小反例};
+\node[bx,text width=8.6cm] (b) at (0,-1.45) {通过数学归约研究有限构形集};
+\node[bx,text width=4cm] (c) at (-2.6,-3.3) {不可避免性\\反例至少包含一个构形};
+\node[bx,text width=4cm] (d) at (2.6,-3.3) {可约性\\反例不能包含任何构形};
+\node[draw=BookGold,fill=BookGold!12,rounded corners,align=center,text width=7cm,minimum height=10mm] (e) at (0,-5.05) {矛盾：最小反例不存在};
+\draw[->,thick,BookGray] (a)--(b);
+\draw[->,thick,BookGray] (b.south)--++(0,-.28)-|(c.north);
+\draw[->,thick,BookGray] (b.south)--++(0,-.28)-|(d.north);
+\draw[->,thick,BookGray] (c.south)--++(0,-.26)-|(e.north west);
+\draw[->,thick,BookGray] (d.south)--++(0,-.26)-|(e.north east);
+\end{tikzpicture}

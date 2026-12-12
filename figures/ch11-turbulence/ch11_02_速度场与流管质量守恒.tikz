@@ -1,0 +1,18 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\begin{scope}
+\foreach \x in {0,...,3}{\foreach \y in {0,...,3}{
+ \draw[->,BookBlue] ({.72*\x},{.7*\y})--++({.25+.09*\y},{.16*sin(70*\x+45*\y)});
+}}
+\node at (1.35,-.55) {局部速度矢量};
+\end{scope}
+\begin{scope}[shift={(4.4,.1)}]
+\draw[BookGray,thick] (0,0)--(1,0) to[out=0,in=180] (3,.55)--(4.3,.55);
+\draw[BookGray,thick] (0,2.2)--(1,2.2) to[out=0,in=180] (3,1.65)--(4.3,1.65);
+\draw[BookGray,dashed] (.55,0)--(.55,2.2) (3.7,.55)--(3.7,1.65);
+\foreach \y in {.45,1.1,1.75}{\draw[->,BookBlue,thick] (.05,\y)--(.85,\y);}
+\foreach \y in {.8,1.4}{\draw[->,BookTeal,thick] (3.1,\y)--(4.2,\y);}
+\node[above] at (.55,2.2) {$A_1$};
+\node[above] at (3.7,1.65) {$A_2$};
+\node at (2.1,-.55) {$A_1U_1=A_2U_2$};
+\end{scope}
+\end{tikzpicture}

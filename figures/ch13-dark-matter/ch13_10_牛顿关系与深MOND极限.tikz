@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+\begin{loglogaxis}[width=.94\linewidth,height=6cm,xmin=.001,xmax=10,ymin=.001,ymax=10,xlabel={$g_N/a_0$},ylabel={$g/a_0$},grid=major,legend pos=south east,legend style={font=\small},tick label style={font=\small}]
+\addplot[BookGray,dashed,thick,domain=.001:10,samples=100]{x};
+\addlegendentry{牛顿关系}
+\addplot[BookTeal,very thick,domain=.001:.1,samples=100]{sqrt(x)};
+\addlegendentry{深 MOND 极限}
+\end{loglogaxis}
+\end{tikzpicture}

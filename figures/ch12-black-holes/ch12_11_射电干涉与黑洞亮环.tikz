@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[BookGray,thick] (0,0) circle (1.65);
+\foreach \a in {35,135,260}{
+ \fill[BookTeal] (\a:1.65) circle (3pt);
+ \draw[BookGray,thick] (\a:1.65)--++(0,.25);
+}
+\draw[BookTeal,dashed] (35:1.65)--(135:1.65)--(260:1.65)--cycle;
+\foreach \x in {-1.1,-.4,.3,1}{\draw[->,BookBlue] (\x,3.1)--++(0,-.9);}
+\node[above] at (0,3.1) {射电波};
+\node[below] at (0,-1.8) {地球上的台站};
+\draw[->,BookGray,thick] (1.9,0)--(3.3,0) node[midway,above,font=\scriptsize] {重建};
+\begin{scope}[shift={(5.55,0)}]
+\fill[BookGray!75] (0,0) circle (1.6);
+\draw[BookGold!35,line width=10pt] (0,0) circle (1.03);
+\draw[BookGold,line width=7pt] (-155:1.03) arc[start angle=-155,end angle=10,radius=1.03cm];
+\fill[BookGray!95] (0,0) circle (.7);
+\node[below] at (0,-1.8) {亮环与中心凹陷};
+\end{scope}
+\end{tikzpicture}

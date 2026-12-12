@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[BookGray,thick] (-4,0)--(4,0);
+\foreach \x/\lab in {-3/A,3/B}{
+ \draw[BookGold,thick] (\x,0)--++(-.15,.25)--++(.22,.15)--++(-.15,.25);
+ \node[above] at (\x,.68) {$\lab$};
+}
+\fill[BookGray] (0,0) circle (2pt);
+\node[below] at (0,0) {站台中点};
+\draw[->,BookBlue,thick] (-3,.05)--(-.25,.05);
+\draw[->,BookBlue,thick] (3,.05)--(.25,.05);
+\draw[BookTeal,thick,rounded corners] (-3,1.45) rectangle (3,2.35);
+\fill[BookTeal] (0,1.9) circle (2.5pt);
+\node[above] at (0,2.35) {闪光发生时列车中点};
+\draw[->,BookGold,thick] (.2,1.9)--(1.5,1.9) node[midway,above] {$v$};
+\draw[BookTeal,dashed] (0,1.45)--(0,.35);
+\node[below] at (1.8,1.45) {向 B 运动};
+\end{tikzpicture}

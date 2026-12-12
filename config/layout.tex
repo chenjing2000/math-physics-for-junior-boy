@@ -1,0 +1,62 @@
+% 页面尺寸与正文版式。
+\usepackage[
+  paperwidth=170mm,
+  paperheight=240mm,
+  inner=22mm,
+  outer=18mm,
+  top=20mm,
+  bottom=22mm,
+  headheight=15pt,
+  headsep=7mm,
+  footskip=10mm
+]{geometry}
+
+\usepackage{setspace}
+\setstretch{1.42}
+% 双面排版允许正文底部高度不同，保持自然段落和行间距。
+\raggedbottom
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0.25em}
+\setlength{\emergencystretch}{2em}
+
+\setlist{itemsep=0.25em,topsep=0.4em,parsep=0.15em}
+\captionsetup{font=small,labelfont=bf,skip=5pt}
+
+\ctexset{
+  chapter = {
+    name = {第,章},
+    format = \centering\sffamily\zihao{2}\bfseries,
+    beforeskip = 1.5ex,
+    afterskip = 3.0ex
+  },
+  section = {
+    format = \sffamily\zihao{3}\bfseries,
+    beforeskip = 2.0ex,
+    afterskip = 1.0ex
+  },
+  subsection = {
+    format = \sffamily\zihao{4}\bfseries,
+    beforeskip = 1.5ex,
+    afterskip = 0.7ex
+  }
+}
+\setcounter{secnumdepth}{2}
+% 目录显示篇和章，正文仍保留小节编号。
+\setcounter{tocdepth}{0}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\leftmark}
+\fancyhead[RO]{\small\rightmark}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\footrulewidth}{0pt}
+\renewcommand{\chaptermark}[1]{\markboth{第\thechapter 章\quad #1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyfoot[C]{\small\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}

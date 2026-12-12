@@ -1,0 +1,24 @@
+\begin{tikzpicture}[font=\small,>=Stealth]
+\foreach \shift/\stage in {0/1,6/2}{
+\begin{scope}[xshift=\shift cm]
+\coordinate (v) at (0,0);
+\foreach \i/\angle in {1/90,2/18,3/-54,4/-126,5/162}{
+ \coordinate (p\i) at (\angle:1.65);
+ \draw[BookGray,dashed] (v)--(p\i);
+}
+\ifnum\stage=2
+ \draw[BookBlue,line width=1.4pt] (p1) to[out=0,in=80] (2.3,0) -- (1.95,-.88) -- (p3);
+ \node[circle,draw=BookBlue,fill=BookGold!30,inner sep=2pt] at (2.3,0) {3};
+ % Alternate path colors: 1--3--1--3.
+ \node[circle,draw=BookBlue,fill=BookBlue!22,inner sep=2pt] at (1.95,-.88) {1};
+ \draw[BookBlue,dashed,line width=1.4pt] (p1) -- (v) -- (p3);
+ \node[font=\scriptsize,BookBlue] at (0,-2.15) {闭曲线阻隔 2、4};
+\else
+ \node[font=\scriptsize,BookBlue] at (0,-2.15) {交换含 1 的分量};
+\fi
+\foreach \i/\clr in {1/BookBlue,2/BookTeal,3/BookGold,4/BookGray,5/Plum}
+ \node[circle,draw=BookGray,fill=\clr!30,minimum size=6mm,inner sep=1pt] at (p\i) {\i};
+\node[circle,draw=BookGray,dashed,fill=white,inner sep=3pt] at (v) {$v$};
+\end{scope}
+}
+\end{tikzpicture}

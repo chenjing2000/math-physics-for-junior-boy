@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x={(.95cm,0cm)},y={(0cm,1cm)},z={(-.42cm,-.32cm)},>=Stealth]
+\draw[->,BookGray] (0,0,0)--(10,0,0) node[right] {$x$};
+\draw[->,BookGray] (0,-1.35,0)--(0,1.6,0) node[above] {$y$};
+\draw[->,BookGray] (0,0,-1.4)--(0,0,1.7) node[below left] {$z$};
+\draw[BookBlue,thick,samples=121,domain=0:9.5] plot (\x,{sin(90*\x)},0);
+\draw[BookTeal,thick,samples=121,domain=0:9.5] plot (\x,0,{sin(90*\x)});
+\foreach \x in {0.5,1,1.5,2.5,3,3.5,4.5,5,5.5,6.5,7,7.5,8.5,9}{
+ \draw[BookBlue!65,->] (\x,0,0)--(\x,{sin(90*\x)},0);
+ \draw[BookTeal!65,->] (\x,0,0)--(\x,0,{sin(90*\x)});
+}
+\node[BookBlue,above] at (5,1.12,0) {电场 $\symbf{E}$};
+\node[BookTeal,below] at (5,0,1.25) {磁场 $\symbf{B}$};
+\draw[<->,BookGray] (1,1.55,0)--(5,1.55,0) node[midway,above] {$\lambda$};
+\end{tikzpicture}

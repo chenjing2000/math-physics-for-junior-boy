@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\fill[BookGold] (0,0) circle (4pt);
+\node[below] at (0,-.22) {背景源};
+\fill[BookGray!50] (4,0) circle (.45);
+\node[font=\scriptsize] at (4,.66) {透镜质量};
+\draw[BookGray,dashed] (0,0)--(8,0);
+\draw[BookGray,dashed] (4,-1.65)--(4,1.65);
+\draw[BookBlue,thick] (0,0)--(4,1.05)--(8,0);
+\draw[BookTeal,thick] (0,0)--(4,-1.05)--(8,0);
+\draw[BookBlue,dashed] (4,1.05)--(0,2.1);
+\draw[BookTeal,dashed] (4,-1.05)--(0,-2.1);
+\fill[BookGray] (8,0) circle (3pt);
+\node[below] at (8,-.22) {观察者};
+\node[above] at (0,2.1) {表观像方向};
+\node[below] at (0,-2.1) {表观像方向};
+\end{tikzpicture}

@@ -1,0 +1,10 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[BookGray!50] (0,2)--(8,2);
+\draw[BookGray!50] (0,0)--(8,0);
+\draw[BookBlue,thick,domain=0:8,samples=150] plot (\x,{2+.35*sin(360*\x/1.6)});
+\draw[BookGold,thick,domain=0:8,samples=150] plot (\x,{.35*sin(360*\x/3.2)});
+\draw[<->,BookBlue] (.4,2.6)--(2,2.6) node[midway,above] {$\lambda_e$};
+\draw[<->,BookGold] (.8,.6)--(4,.6) node[midway,above] {$\lambda_o=2\lambda_e$};
+\node[anchor=east] at (-.12,2) {发射};
+\node[anchor=east] at (-.12,0) {接收};
+\end{tikzpicture}

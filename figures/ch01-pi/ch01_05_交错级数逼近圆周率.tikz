@@ -1,0 +1,11 @@
+\begin{tikzpicture}
+\begin{axis}[width=.92\linewidth,height=5.8cm,xmin=1,xmax=20,ymin=2.5,ymax=4.1,
+ xlabel={项数 $N$},ylabel={部分和 $S_N$},xtick={1,5,10,15,20},
+ grid=major,grid style={gray!15},tick label style={font=\small},
+ legend style={draw=none,font=\small,at={(.98,.97)},anchor=north east}]
+\addplot[BookBlue,thick,mark=*,mark size=1.4pt] coordinates {(1,4.00000000) (2,2.66666667) (3,3.46666667) (4,2.89523810) (5,3.33968254) (6,2.97604618) (7,3.28373848) (8,3.01707182) (9,3.25236593) (10,3.04183962) (11,3.23231581) (12,3.05840277) (13,3.21840277) (14,3.07025462) (15,3.20818565) (16,3.07915339) (17,3.20036552) (18,3.08607980) (19,3.19418791) (20,3.09162381)};
+\addlegendentry{$S_N$}
+\addplot[BookTeal,thick,dashed,domain=1:20,samples=2]{3.141592653589793};
+\addlegendentry{$\pi$}
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small},b/.style={draw=BookGray,rounded corners,align=center,minimum height=.9cm,inner sep=4pt}]
+\node[b,fill=BookBlue!10] (src) at (0,1.1) {纠缠源};
+\node[b,fill=BookTeal!7] (a) at (-3.1,0) {A 站\\方向 $a$ 或 $a'$};
+\node[b,fill=BookTeal!7] (b) at (3.1,0) {B 站\\方向 $b$ 或 $b'$};
+\draw[->,BookBlue,thick] (src)--(a);
+\draw[->,BookBlue,thick] (src)--(b);
+\node[b] (ra) at (-3.1,-1.6) {结果 $\pm1$};
+\node[b] (rb) at (3.1,-1.6) {结果 $\pm1$};
+\draw[->,BookGray] (a)--(ra);
+\draw[->,BookGray] (b)--(rb);
+\node[b,fill=BookGold!10] (c) at (0,-3) {汇总记录并计算 $S$};
+\draw[->,BookGray,dashed] (ra)--(c);
+\draw[->,BookGray,dashed] (rb)--(c);
+\end{tikzpicture}

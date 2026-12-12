@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Stealth,font=\small,line join=round]
+\begin{scope}
+\fill[BookGray!13] (0,0) rectangle (4.5,4);
+\coordinate (a) at (.5,.5);
+\coordinate (b) at (4,.5);
+\coordinate (c) at (2.25,3.5);
+\coordinate (o) at (2.25,1.5);
+\fill[BookBlue!22] (a)--(b)--(o)--cycle;
+\fill[BookTeal!30] (a)--(c)--(o)--cycle;
+\fill[BookGold!30] (b)--(c)--(o)--cycle;
+\draw[BookGray,thick] (0,0) rectangle (4.5,4);
+\draw[BookGray,thick] (a)--(b)--(c)--cycle (o)--(a) (o)--(b) (o)--(c);
+\node at (2.25,.9) {A};
+\node at (1.4,1.9) {B};
+\node at (3.1,1.9) {C};
+\node at (4.03,3.5) {D};
+\end{scope}
+\draw[->,thick,BookGray] (4.8,2)--(5.7,2);
+\begin{scope}[xshift=6cm]
+\coordinate (A) at (2.05,1.4);
+\coordinate (B) at (.2,.35);
+\coordinate (C) at (3.9,.35);
+\coordinate (D) at (2.05,3.8);
+\draw[BookGray,thick] (B)--(C)--(D)--cycle (A)--(B) (A)--(C) (A)--(D);
+\foreach \p/\clr in {A/BookBlue,B/BookTeal,C/BookGold,D/BookGray}
+ \node[circle,draw=BookGray,fill=\clr!28,inner sep=3pt] at (\p) {\p};
+\end{scope}
+\end{tikzpicture}

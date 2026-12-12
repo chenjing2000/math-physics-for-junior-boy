@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\foreach \y/\sgn/\lab in {1/1/同相,-1/-1/反相}{
+ \node[anchor=east] at (-.35,\y) {\lab};
+ \draw[->,BookBlue,very thick] (0,\y)--(1,\y) node[midway,above] {$a$};
+ \node at (1.45,\y) {$+$};
+ \draw[->,BookTeal,very thick] (2.65,\y)--({2.65+\sgn},\y) node[midway,above] {$b$};
+ \node at (4,\y) {$=$};
+ \ifnum\sgn=1
+ \draw[->,BookGold,very thick] (4.5,\y)--(6.5,\y) node[midway,above] {$2a$};
+ \else
+ \fill[BookGold] (4.5,\y) circle (2.2pt) node[right] {$0$};
+ \fi
+}
+\end{tikzpicture}

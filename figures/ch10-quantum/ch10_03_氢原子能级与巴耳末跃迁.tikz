@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1cm,y=.39cm,>=Stealth,every node/.style={font=\small}]
+\draw[->,BookGray] (-.5,-13.9)--(-.5,1.1) node[above] {$E$（eV）};
+\foreach \n/\e/\lab in {1/-13.6/-13.6,2/-3.4/-3.40,3/-1.511/-1.51}{
+ \draw[BookBlue,thick] (0,\e)--(3.7,\e);
+ \node[left] at (-.5,\e) {\lab};
+ \node[right] at (3.7,\e) {$n=\n$};
+}
+\draw[BookGray,dashed] (0,0)--(3.7,0) node[right] {电离阈值};
+\draw[->,BookGold,very thick] (1.5,-1.511)--(1.5,-3.4);
+\node[anchor=west,align=left] at (2,-5.2) {$656$ nm\\巴耳末红线};
+\draw[BookGold] (1.6,-2.5)--(2,-4.7);
+\end{tikzpicture}

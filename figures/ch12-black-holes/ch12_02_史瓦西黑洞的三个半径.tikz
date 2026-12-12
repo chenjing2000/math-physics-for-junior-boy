@@ -1,0 +1,13 @@
+\begin{tikzpicture}[every node/.style={font=\small}]
+\fill[BookGray!18] (0,0) circle (.9);
+\draw[BookGray,very thick] (0,0) circle (.9);
+\draw[BookGold,thick,dashed] (0,0) circle (1.35);
+\draw[BookTeal,thick,dashed] (0,0) circle (2.7);
+\node at (0,0) {$r_s$};
+\draw[BookGray] (55:.9)--(2.1,2.2)--(2.9,2.2);
+\node[anchor=west] at (2.9,2.2) {事件视界};
+\draw[BookGold] (10:1.35)--(2.9,.9);
+\node[anchor=west] at (2.9,.9) {光子球};
+\draw[BookTeal] (0:2.7)--(3.1,-.7);
+\node[anchor=west,align=left] at (3.1,-.7) {最内稳定\\圆轨道};
+\end{tikzpicture}

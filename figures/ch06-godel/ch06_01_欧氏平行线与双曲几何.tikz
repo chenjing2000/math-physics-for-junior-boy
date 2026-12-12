@@ -1,0 +1,20 @@
+\begin{tikzpicture}[every node/.style={font=\small}]
+\begin{scope}[shift={(-3,0)}]
+ \draw[BookBlue,thick] (-2,-.65)--(2,-.65) node[right] {$l$};
+ \draw[BookTeal,thick] (-2,.75)--(2,.75);
+ \fill[BookGold] (0,.75) circle (2.2pt) node[above] {$P$};
+ \node at (0,-1.8) {欧氏平面};
+\end{scope}
+\begin{scope}[shift={(2.6,0)},scale=1.6]
+ \begin{scope}
+  \clip (0,0) circle (1);
+  \draw[BookBlue,thick] (-1,0)--(1,0);
+  \draw[BookTeal,thick] (.6,1.25) circle ({sqrt(.6*.6+.75*.75)});
+  \draw[BookTeal,thick,dashed] (-.6,1.25) circle ({sqrt(.6*.6+.75*.75)});
+ \end{scope}
+ \draw[BookGray] (0,0) circle (1);
+ \fill[BookGold] (0,.5) circle (1.5pt) node[above] {$P$};
+ \node[BookBlue] at (.78,-.15) {$l$};
+ \node at (0,-1.22) {双曲平面};
+\end{scope}
+\end{tikzpicture}

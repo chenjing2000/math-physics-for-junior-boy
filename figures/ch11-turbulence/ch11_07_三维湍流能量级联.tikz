@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\node[align=center] at (0,1.5) {供能};
+\draw[->,BookGold,thick] (.45,0)--(1.25,0);
+\draw[->,BookBlue,very thick] (2.45,-.95) arc[start angle=-90,end angle=230,radius=.95];
+\draw[->,BookGray,thick] (3.6,0)--(4.35,0);
+\foreach \y in {-.63,.63}{\draw[->,BookTeal,thick] (5.1,{\y-.49}) arc[start angle=-90,end angle=230,radius=.49];}
+\draw[->,BookGray,thick] (5.8,0)--(6.35,0);
+\foreach \x in {6.65,7.2}{\foreach \y in {-.55,0,.55}{\draw[->,BookTeal,thick] (\x,{\y-.2}) arc[start angle=-90,end angle=240,radius=.2];}}
+\draw[->,BookGold,thick] (7.55,0)--(8.25,0);
+\foreach \x in {8.45,8.7,8.95}{\draw[BookGold,thick] (\x,-.45) to[out=60,in=-120] ({\x+.1},0) to[out=60,in=-120] (\x,.45);}
+\node at (2.4,-1.55) {大尺度};
+\node at (5.1,-1.55) {中间尺度};
+\node at (6.9,-1.55) {小尺度};
+\node[align=center] at (8.7,1.2) {黏性\\耗散};
+\end{tikzpicture}

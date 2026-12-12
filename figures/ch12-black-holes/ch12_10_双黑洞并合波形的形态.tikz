@@ -1,0 +1,9 @@
+\begin{tikzpicture}
+\begin{axis}[width=.94\linewidth,height=5.4cm,xlabel={时间（任意单位）},ylabel={相对应变},xmin=0,xmax=10,ymin=-1.1,ymax=1.1,grid=major,tick label style={font=\small}]
+\addplot[BookBlue,thick,domain=0:7,samples=250]{(.12+.88*(x/7)^3)*sin(90*x+15*x^2)};
+\addplot[BookBlue,thick,domain=7:10,samples=180]{exp(-1.25*(x-7))*sin(300*(x-7)+1365)};
+\draw[BookGold,dashed] (axis cs:7,-1.05)--(axis cs:7,1.05);
+\node[font=\small] at (axis cs:3,.9) {旋近};
+\node[font=\small] at (axis cs:8.5,.9) {衰减};
+\end{axis}
+\end{tikzpicture}

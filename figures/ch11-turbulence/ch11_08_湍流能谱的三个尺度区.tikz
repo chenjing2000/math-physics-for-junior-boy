@@ -1,0 +1,10 @@
+\begin{tikzpicture}
+\begin{loglogaxis}[width=.94\linewidth,height=6cm,xlabel={无量纲波数},ylabel={无量纲能谱},xmin=1,xmax=10000,ymin=1e-9,ymax=3,grid=major,tick label style={font=\small},label style={font=\small}]
+\addplot[BookBlue,very thick] coordinates {(1,.12)(2,.6)(4,1.1)(8,.7)(10,.5)(20,.15749)(50,.0342)(100,.01077)(200,.00339)(500,.000737)(1000,.000232)(2000,.00003)(4000,0.0000007)(8000,0.000000002)};
+\addplot[BookGold,dashed,thick,domain=15:1000,samples=70]{.5*(x/10)^(-5/3)};
+\node[anchor=west,font=\small] at (axis cs:1.2,0.008) {供能区};
+\node[anchor=west,font=\small] at (axis cs:25,.000003) {惯性区};
+\node[anchor=east,font=\small] at (axis cs:8800,.0000001) {耗散区};
+\node[BookGold,font=\small] at (axis cs:210,.1) {$-5/3$};
+\end{loglogaxis}
+\end{tikzpicture}

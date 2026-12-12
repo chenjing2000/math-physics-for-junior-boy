@@ -1,0 +1,16 @@
+\begin{tikzpicture}
+\begin{axis}[width=.88\linewidth,height=5.4cm,xmin=2,xmax=22,ymin=0,ymax=1.55,
+xlabel={$t$},ylabel={$1/\ln t$},grid=major,grid style={gray!15},tick label style={font=\small}]
+\path[fill=BookGold!25,draw=BookGold!75] (axis cs:2,0) rectangle (axis cs:4,0.9102392);
+\path[fill=BookGold!25,draw=BookGold!75] (axis cs:4,0) rectangle (axis cs:6,0.6213349);
+\path[fill=BookGold!25,draw=BookGold!75] (axis cs:6,0) rectangle (axis cs:8,0.5138983);
+\path[fill=BookGold!25,draw=BookGold!75] (axis cs:8,0) rectangle (axis cs:10,0.4551196);
+\path[fill=BookGold!25,draw=BookGold!75] (axis cs:10,0) rectangle (axis cs:12,0.4170324);
+\path[fill=BookGold!25,draw=BookGold!75] (axis cs:12,0) rectangle (axis cs:14,0.3898712);
+\path[fill=BookGold!25,draw=BookGold!75] (axis cs:14,0) rectangle (axis cs:16,0.3692694);
+\path[fill=BookGold!25,draw=BookGold!75] (axis cs:16,0) rectangle (axis cs:18,0.3529561);
+\path[fill=BookGold!25,draw=BookGold!75] (axis cs:18,0) rectangle (axis cs:20,0.3396233);
+\path[fill=BookGold!25,draw=BookGold!75] (axis cs:20,0) rectangle (axis cs:22,0.3284587);
+\addplot[BookBlue,thick,domain=2:22,samples=120]{1/ln(x)};
+\end{axis}
+\end{tikzpicture}

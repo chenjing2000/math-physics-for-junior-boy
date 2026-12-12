@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small},b/.style={draw=BookBlue!70,fill=BookBlue!5,rounded corners,minimum width=3cm,minimum height=.85cm,align=center}]
+\node[b] (p) at (-2.5,0) {候选证明};
+\node[b] (s) at (2.5,0) {目标命题};
+\node[b] (n) at (-2.5,-1.4) {整数编码 $p$};
+\node[b] (q) at (2.5,-1.4) {整数编码 $q$};
+\node[b,minimum width=5cm,fill=BookTeal!8] (c) at (0,-2.9) {$\operatorname{Prf}_T(p,q)$\\是否为合法证明？};
+\draw[->,BookGray] (p)--(n);
+\draw[->,BookGray] (s)--(q);
+\draw[->,BookGray] (n)--(c);
+\draw[->,BookGray] (q)--(c);
+\node[align=center] at (0,-4) {对给定的 $p,q$，检查在有限步内结束};
+\end{tikzpicture}

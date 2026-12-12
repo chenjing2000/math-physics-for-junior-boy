@@ -1,0 +1,10 @@
+\begin{tikzpicture}
+\begin{loglogaxis}[width=.93\linewidth,height=6.2cm,xmin=.00001,xmax=2,ymin=.000001,ymax=1e17,xlabel={尺度因子 $a$},ylabel={$\rho_i/\rho_{\mathrm{crit},0}$},grid=major,legend pos=north east,legend style={font=\small},tick label style={font=\small}]
+\addplot[BookGold,thick,domain=.00001:2,samples=100,samples at={.00001,.0001,.001,.01,.1,1,2}]{.00009/x^4};
+\addlegendentry{辐射}
+\addplot[BookBlue,thick,domain=.00001:2,samples at={.00001,.0001,.001,.01,.1,1,2}]{.3/x^3};
+\addlegendentry{物质}
+\addplot[BookTeal,thick] coordinates {(.00001,.69991)(2,.69991)};
+\addlegendentry{宇宙学常数}
+\end{loglogaxis}
+\end{tikzpicture}

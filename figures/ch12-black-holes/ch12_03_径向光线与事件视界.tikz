@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\fill[BookGray!10] (.4,.05) rectangle (4.1,3.65);
+\draw[->,BookGray] (0,0)--(8.8,0) node[right] {$r$};
+\draw[->,BookGray] (.4,0)--(.4,4) node[above] {$T$};
+\draw[BookGold,very thick,dashed] (4.1,.05)--(4.1,3.65);
+\node[above] at (4.1,3.65) {$r=r_s$};
+\foreach \x/\a/\b in {2/-1.45/-.4,4.1/-1.2/0,6.8/-1.05/.32}{
+ \fill[BookGray] (\x,1.3) circle (2pt);
+ \draw[->,BookBlue,very thick] (\x,1.3)--++(\a,1.5);
+ \draw[->,BookTeal,very thick] (\x,1.3)--++(\b,1.5);
+}
+\node at (2.1,.65) {内部};
+\node at (6.7,.65) {外部};
+\node[BookBlue] at (1.8,3.4) {向内};
+\node[BookTeal] at (7.4,3.25) {向外};
+\end{tikzpicture}

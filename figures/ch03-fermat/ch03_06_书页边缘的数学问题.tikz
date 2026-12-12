@@ -1,0 +1,21 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\clip (0,0) rectangle (11.6,5.4);
+\shade[top color=BookGray!80!black,bottom color=BookGold!40!black] (0,0) rectangle (11.6,5.4);
+\foreach \y in {.25,.8,1.35,1.9,2.45,3,3.55,4.1,4.65,5.2}
+ {\draw[BookGold!40!black,opacity=.4] (0,\y)--(11.6,\y+.1);}
+\fill[black,opacity=.3] (1.05,.38)--(5.6,.65)--(10.4,.4)--(10.8,4.85)--(5.7,4.6)--(1,4.9)--cycle;
+\fill[BookGold!15] (1.0,.65)--(5.65,.9)--(5.65,4.65)--(1.0,4.85)--cycle;
+\fill[BookGold!9] (5.65,.9)--(10.55,.65)--(10.55,4.85)--(5.65,4.65)--cycle;
+\draw[BookGold!55!black,thick] (5.65,.9)--(5.65,4.65);
+\foreach \i in {0,...,10}{
+ \pgfmathsetmacro{\yy}{4.4-.30*\i}
+ \draw[BookGray!75,line width=.45pt] (1.4,\yy)--(4.98,\yy-.08);
+ \draw[BookGray!65,line width=.45pt] (6.0,\yy-.08)--(8.25,\yy-.15);
+}
+\node[fill=BookGold!15,inner sep=3pt,text=BookGray,font=\small] at (3.35,2.8) {$a^2+b^2=c^2$};
+\node[fill=BookGold!9,inner sep=3pt,text=BookGray,font=\small,rotate=-4] at (7.2,2.65) {$a^n+b^n=c^n$};
+\draw[BookBlue!85!black,thick] (8.65,3.6) to[out=-20,in=100] (9.45,3.1) to[out=-100,in=20] (9.1,2.7);
+\node[text=BookBlue!85!black,font=\Large,rotate=-10] at (9.45,3.45) {?};
+\draw[BookGold!80!black,line width=2.5pt,line cap=round] (8.8,.30)--(11.1,2.2);
+\fill[BookGray!70] (10.9,2.0)--(11.1,2.45)--(11.28,2.02)--cycle;
+\end{tikzpicture}

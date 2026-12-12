@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\fill[BookTeal!25] (-.65,0) ellipse (1.65 and .85);
+\fill[BookTeal!45] (1.05,0) ellipse (.7 and .55);
+\draw[BookBlue,very thick,dashed] (-2.7,0) ellipse (1.1 and 1.35);
+\draw[BookBlue,very thick,dashed] (2.75,0) ellipse (.85 and 1.05);
+\foreach \x/\y in {-3/.4,-2.6/-.4,-2.1/.25,-2.95/-.65,2.4/.5,2.85/-.35,3/.1}{\fill[BookGold] (\x,\y) circle (3pt);}
+\draw[->,BookGray,thick] (-2.5,1.55)--(-3.5,1.55);
+\draw[->,BookGray,thick] (2.4,1.55)--(3.4,1.55);
+\node at (0,-1.5) {热气体相对滞后};
+\node at (-2.7,-2.05) {质量峰与星系};
+\node at (2.75,-2.05) {质量峰与星系};
+\end{tikzpicture}

@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+\begin{axis}[width=.82\linewidth,height=5.3cm,xmin=64,xmax=76,ymin=.4,ymax=3.6,ytick={1,2,3},yticklabels={Planck 2018,Freedman 2025,Riess 2025},xlabel={$H_0$（$\mathrm{km\,s^{-1}Mpc^{-1}}$）},grid=major,tick label style={font=\small}]
+\addplot[BookBlue,very thick,mark=none] coordinates {(66.9,1)(67.9,1)};
+\addplot[BookTeal,very thick,mark=none] coordinates {(68.455,2)(72.325,2)};
+\addplot[BookGold,very thick,mark=none] coordinates {(72.30,3)(74.06,3)};
+\addplot[only marks,mark=*,BookGray] coordinates {(67.4,1)(70.39,2)(73.18,3)};
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,9 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small},b/.style={draw=BookBlue!70,rounded corners,fill=BookBlue!5,align=center,minimum height=1cm,inner sep=5pt}]
+\node[b] (a) at (0,0) {A 的实例\\$x$};
+\node[b] (b) at (4,0) {B 的实例\\$f(x)$};
+\node[b,fill=BookTeal!8] (c) at (4,-1.8) {B 的求解器\\是或否};
+\node[b,fill=BookTeal!8] (d) at (0,-1.8) {A 的答案\\是或否};
+\draw[->,BookGray,thick] (a)--node[above,font=\scriptsize] {多项式转换} (b);
+\draw[->,BookGray,thick] (b)--(c);
+\draw[->,BookGray,thick] (c)--node[below,font=\scriptsize] {答案相同} (d);
+\end{tikzpicture}

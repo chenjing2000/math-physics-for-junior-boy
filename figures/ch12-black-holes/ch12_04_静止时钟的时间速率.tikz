@@ -1,0 +1,6 @@
+\begin{tikzpicture}
+\begin{axis}[width=.94\linewidth,height=5.5cm,xlabel={$r/r_s$},ylabel={$d\tau/dt$},xmin=1,xmax=10,ymin=0,ymax=1,grid=major,tick label style={font=\small}]
+\addplot[BookBlue,very thick,domain=1.001:10,samples=160]{sqrt(1-1/x)};
+\addplot[only marks,mark=*,BookGold] coordinates {(2,.7071068)(4,.8660254)};
+\end{axis}
+\end{tikzpicture}

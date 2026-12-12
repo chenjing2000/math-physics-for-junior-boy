@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[BookGray,thick,rounded corners] (-.7,-.4) rectangle (.7,.4);
+\node at (0,0) {电子源};
+\draw[->,BookBlue,thick] (.7,0)--(2.1,0);
+\foreach \a/\b in {-1.8/-.65,-.4/.4,.65/1.8}{\draw[BookGray,very thick] (2.4,\a)--(2.4,\b);}
+\draw[BookBlue,dashed] (2.4,.525)--(5.6,0);
+\draw[BookBlue,dashed] (2.4,-.525)--(5.6,0);
+\draw[BookGray,very thick] (5.6,-1.8)--(5.6,1.8);
+\foreach \y in {-1.4,-.72,-.15,.02,.13,.69,1.42}{\fill[BookTeal] (5.6,\y) circle (1.65pt);}
+\draw[BookTeal,thick,domain=-1.8:1.8,samples=100,variable=\q] plot ({5.9+.9*exp(-.45*\q*\q)*(cos(240*\q))^2},{\q});
+\node[above] at (2.4,1.8) {双缝};
+\node[above] at (5.6,1.8) {探测屏};
+\node[below,align=center] at (6.45,-1.8) {累计概率\\密度示意};
+\end{tikzpicture}

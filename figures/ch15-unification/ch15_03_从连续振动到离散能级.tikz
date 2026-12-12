@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[->,BookGray] (-1.65,0)--(1.7,0) node[right] {$x$};
+\draw[->,BookGray] (0,0)--(0,3.05) node[above] {$U$};
+\draw[BookBlue,thick,domain=-1.5:1.5,samples=80] plot (\x,{1.05*\x*\x});
+\node at (0,-.55) {经典势能};
+\begin{scope}[shift={(4.1,0)}]
+\draw[->,BookGray] (0,0)--(0,3.15) node[above] {$E$};
+\foreach \y/\n in {.32/0,.96/1,1.6/2,2.24/3,2.88/4}{
+\draw[BookTeal,thick] (.25,\y)--(2.15,\y);
+\node[anchor=west] at (2.15,\y) {$n=\n$};
+}
+\draw[<->,BookGold] (1.15,.32)--(1.15,.96);
+\node[anchor=west,fill=white,inner sep=1pt] at (1.18,.64) {$\hbar\omega$};
+\node at (1.2,-.55) {量子能级};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,22 @@
+\begin{tikzpicture}[>=Stealth]
+\foreach \y in {0,1.8}{
+  \draw[BookGray,thick] (-3,\y)--(3,\y);
+}
+\node[font=\small,BookGray,above] at (-2.3,1.8) {平行线};
+\coordinate (M) at (0,0.55);
+\draw[BookGold,very thick] (-0.375,-0.099)--(0.375,1.199);
+\fill[BookGold] (M) circle (2pt);
+\draw[BookTeal,dashed] (M)--(0,0);
+\draw[BookTeal,dashed] (M)--(-1.05,0.55);
+\draw[<->,BookTeal,thick] (-0.92,0)--(-0.92,0.55)
+  node[midway,left,font=\small,black] {$y$};
+\draw[<->,BookBlue,thick] (2.55,0)--(2.55,1.8)
+  node[midway,right,font=\small,black] {$d$};
+\draw[BookGray,dashed] (M)--(1.15,0.55);
+\draw[BookBlue,thick] (0.52,0.55)
+  arc[start angle=0,end angle=60,radius=0.52];
+\node[font=\small] at (0.68,0.84) {$\theta$};
+\draw[<->,BookGold,thick] (-0.16,-0.223)--(0.59,1.075)
+  node[midway,right=5pt,font=\small,black] {$\ell$};
+\node[font=\small] at (0,-0.52) {针与下方直线相交};
+\end{tikzpicture}

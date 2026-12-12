@@ -1,0 +1,23 @@
+\begin{tikzpicture}[font=\small,>=Stealth]
+\foreach \x/\stage in {0/1,4.1/2,8.2/3}{
+\begin{scope}[xshift=\x cm]
+\coordinate (v) at (0,0);
+\foreach \i/\a/\clr in {1/90/BookBlue,2/210/BookTeal,3/330/BookGold}{
+ \coordinate (p\i) at (\a:1.22);
+ \ifnum\stage=2\else \draw[BookGray,thick] (v)--(p\i);\fi
+ \node[circle,draw=BookGray,fill=\clr!25,minimum size=6mm,inner sep=1pt] at (p\i) {\i};
+}
+\ifnum\stage=1
+ \node[circle,draw=BookGray,dashed,fill=white,inner sep=3pt] at (v) {$v$};
+ \node at (0,-1.65) {待着色};
+\fi
+\ifnum\stage=2 \node at (0,-1.65) {暂时删除};\fi
+\ifnum\stage=3
+ \node[circle,draw=BookGray,fill=Plum!27,minimum size=6mm,inner sep=1pt] at (v) {4};
+ \node at (0,-1.65) {恢复顶点};
+\fi
+\end{scope}
+}
+\draw[->,thick,BookGray] (1.55,0)--(2.55,0);
+\draw[->,thick,BookGray] (5.65,0)--(6.65,0);
+\end{tikzpicture}

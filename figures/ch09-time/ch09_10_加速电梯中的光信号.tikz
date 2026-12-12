@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[BookGray,thick,rounded corners] (-1.25,0) rectangle (1.25,3.7);
+\draw[BookTeal,very thick] (-.48,.38)--(.48,.38);
+\draw[BookBlue,very thick] (-.48,3.32)--(.48,3.32);
+\draw[->,BookGold,very thick] (0,.55)--(0,3.14) node[midway,right] {光信号};
+\draw[->,BookTeal,very thick] (1.85,1.4)--(1.85,3) node[above] {$a$};
+\draw[<->,BookGray] (-1.65,.38)--(-1.65,3.32) node[midway,left] {$h$};
+\node[below] at (0,0) {发射器};
+\node[above] at (0,3.7) {接收器};
+\node[anchor=west,align=left] at (2.5,1.85) {传播时间约 $h/c$\\速度增加约 $ah/c$\\接收频率降低};
+\end{tikzpicture}

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small},b/.style={draw=BookBlue!65,fill=BookBlue!5,rounded corners,minimum size=7mm,inner sep=2pt}]
+\foreach \i/\sym/\num/\pr in {0/0/1/2,1/+/3/3,2/0/1/5,3/=/5/7,4/0/1/11}{
+ \node[b] (s\i) at ({1.6*\i},0) {$\sym$};
+ \node[b,fill=BookTeal!7] (n\i) at ({1.6*\i},-1.15) {$\num$};
+ \node at ({1.6*\i},-2.15) {$\pr^{\num}$};
+ \draw[->,BookGray] (s\i)--(n\i);
+ \draw[->,BookGray] (n\i)--({1.6*\i},-1.88);
+}
+\node[anchor=east] at (-.6,0) {符号};
+\node[anchor=east] at (-.6,-1.15) {编号};
+\node[anchor=east] at (-.6,-2.15) {质数幂};
+\node[draw=BookGold,rounded corners,inner sep=5pt] (v) at (3.2,-3.35) {各项相乘：$49\,916\,790$};
+\draw[->,BookGray] (3.2,-2.48)--(v);
+\end{tikzpicture}

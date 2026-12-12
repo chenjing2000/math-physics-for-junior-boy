@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[BookGray,rounded corners] (-3.4,-.35) rectangle (-2.05,.35);
+\node at (-2.72,0) {激光};
+\draw[BookGold,thick,->] (-2.05,0)--(-.3,0);
+\draw[BookGray,very thick] (-.22,-.22)--(.22,.22);
+\draw[BookGray,very thick] (-.65,3.15)--(.65,3.15);
+\draw[BookGray,very thick] (3.15,-.65)--(3.15,.65);
+\draw[->,BookBlue,thick] (-.08,.2)--(-.08,3.05);
+\draw[->,BookBlue,thick] (.08,3.05)--(.08,.2);
+\draw[->,BookTeal,thick] (.2,.08)--(3.05,.08);
+\draw[->,BookTeal,thick] (3.05,-.08)--(.2,-.08);
+\draw[BookBlue,thick,->] (0,-.25)--(0,-1.6);
+\draw[BookGray,fill=BookGray!10] (-.7,-1.9) rectangle (.7,-1.6);
+\node[below] at (0,-1.9) {光电探测器};
+\node[left] at (-.2,1.55) {4 km};
+\node[above] at (1.65,.15) {4 km};
+\node[above] at (0,3.15) {反射镜};
+\node[right] at (3.15,0) {反射镜};
+\end{tikzpicture}

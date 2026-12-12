@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Stealth]
+\foreach \cx/\n in {0/6,4.2/12,8.4/24}{
+ \begin{scope}[shift={(\cx,0)}]
+  \def\r{1.55}
+  \pgfmathsetmacro{\outerradius}{\r/cos(180/\n)}
+  \draw[BookGold,thick] (0:\outerradius)
+    \foreach \k in {1,...,\n}{ -- ({360*\k/\n}:\outerradius)} -- cycle;
+  \draw[BookGray,thick] (0,0) circle (\r);
+  \draw[BookBlue,thick] (0:\r)
+    \foreach \k in {1,...,\n}{ -- ({360*\k/\n}:\r)} -- cycle;
+  \node[font=\small] at (0,-2.1) {\n\ 边形};
+ \end{scope}
+}
+\draw[BookBlue,thick] (0,-2.8)--(.7,-2.8) node[right,font=\small] {内接};
+\draw[BookGray,thick] (3.5,-2.8)--(4.2,-2.8) node[right,font=\small] {圆周};
+\draw[BookGold,thick] (7,-2.8)--(7.7,-2.8) node[right,font=\small] {外切};
+\end{tikzpicture}

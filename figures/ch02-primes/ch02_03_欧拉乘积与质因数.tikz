@@ -1,0 +1,16 @@
+\begin{tikzpicture}[
+  every node/.style={font=\small},
+  factor/.style={draw=BookBlue!60,rounded corners=2pt,fill=BookBlue!5,inner sep=5pt},
+  selected/.style={draw=BookTeal,fill=BookTeal!12,rounded corners=2pt,inner sep=5pt},
+  arrow/.style={-{Stealth},BookTeal,thick}]
+  \node[factor] (a) at (0,0) {$1+\frac{1}{2^2}+\frac{1}{2^4}+\cdots$};
+  \node[factor] (b) at (4,0) {$1+\frac{1}{3^2}+\frac{1}{3^4}+\cdots$};
+  \node[factor] (c) at (8,0) {$1+\frac{1}{5^2}+\frac{1}{5^4}+\cdots$};
+  \node[selected] (aa) at (0,-1.25) {$\frac{1}{2^4}$};
+  \node[selected] (bb) at (4,-1.25) {$\frac{1}{3^2}$};
+  \node[selected] (cc) at (8,-1.25) {$1$};
+  \foreach \x/\y in {a/aa,b/bb,c/cc}{\draw[arrow] (\x)--(\y);}
+  \node[draw=BookTeal,rounded corners,inner sep=6pt] (out) at (4,-2.8)
+    {$\frac{1}{2^4}\times\frac{1}{3^2}\times1=\frac{1}{12^2}$};
+  \foreach \x in {aa,bb,cc}{\draw[arrow] (\x)--(out);}
+\end{tikzpicture}

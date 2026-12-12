@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[BookGray,very thick] (0,-1.9)--(7.5,-1.9) (0,1.9)--(7.5,1.9);
+\draw[BookGray,dashed] (0,0)--(7.5,0);
+\foreach \y in {-1.5,-1,-.5,0,.5,1,1.5}{
+ \draw[->,BookBlue,thick] (1,\y)--({1+4*(1-(\y/1.9)^2)},\y);
+}
+\draw[BookTeal,thick,domain=-1.9:1.9,samples=80,variable=\q] plot ({1+4*(1-(\q/1.9)^2)},{\q});
+\draw[<->,BookGray] (.45,0)--(.45,1.9) node[midway,left] {$R$};
+\node[above] at (5,0) {$u_{\max}$};
+\node[above] at (3.5,1.9) {静止管壁};
+\node[below] at (3.5,-1.9) {$u(r)=u_{\max}(1-r^2/R^2)$};
+\end{tikzpicture}

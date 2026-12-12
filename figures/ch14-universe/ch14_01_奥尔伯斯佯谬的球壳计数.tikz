@@ -1,0 +1,11 @@
+\begin{tikzpicture}[every node/.style={font=\small},>=Stealth]
+\foreach \r in {0.75,1.5,2.25}{\draw[BookGray!65] (0,0) circle (\r);}
+\foreach \r/\n in {.6/5,1.28/11,2.03/18}{
+ \foreach \i in {1,...,\n}{\fill[BookGold] ({360*\i/\n+11}:\r) circle (1.6pt);}
+}
+\fill[BookBlue] (0,0) circle (3pt);
+\node[below right] at (0,0) {观察者};
+\draw[<->,BookTeal,thick] (2.25,0)--(1.5,0) node[midway,above] {$dr$};
+\draw[->,BookGray] (0,0)--(-2.05,0) node[midway,above] {$r$};
+\node[anchor=west,align=left] at (2.6,1.2) {恒星数 $\propto r^2$\\单颗辐照度 $\propto r^{-2}$};
+\end{tikzpicture}

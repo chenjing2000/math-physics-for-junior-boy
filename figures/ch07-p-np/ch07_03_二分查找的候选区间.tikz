@@ -1,0 +1,21 @@
+\begin{tikzpicture}[x=.58cm,y=.8cm,every node/.style={font=\scriptsize}]
+\foreach \r/\lo/\hi/\mid in {0/1/16/8,1/9/16/12,2/13/16/14,3/13/13/13}{
+ \foreach \i in {1,...,16}{
+  \ifnum\i<\lo
+   \node[text=BookGray!35] at (\i,-\r) {\i};
+  \else
+   \ifnum\i>\hi
+    \node[text=BookGray!35] at (\i,-\r) {\i};
+   \else
+    \ifnum\i=\mid
+     \node[draw=BookGold,fill=BookGold!20,minimum size=5mm,inner sep=0pt] at (\i,-\r) {\i};
+    \else
+     \node[draw=BookBlue!45,fill=BookBlue!5,minimum size=5mm,inner sep=0pt] at (\i,-\r) {\i};
+    \fi
+   \fi
+  \fi
+ }
+ \pgfmathtruncatemacro{\stepn}{\r+1}
+ \node[anchor=east] at (.25,-\r) {第 \stepn 次};
+}
+\end{tikzpicture}

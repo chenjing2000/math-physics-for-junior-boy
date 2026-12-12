@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[BookGray,very thick] (0,0)--(9,0);
+\fill[BookBlue!7] (0,0) to[out=30,in=190] (8.7,1.8)--(8.7,0)--cycle;
+\draw[BookBlue,dashed,thick] (0,0) to[out=30,in=190] (8.7,1.8);
+\foreach \x/\d in {1.2/.54,3.5/1.08,6/1.48}{
+ \foreach \q in {.18,.4,.65,.9,1.2}{
+  \pgfmathsetmacro{\u}{min(1,2*\q-\q*\q)}
+  \draw[->,BookTeal,thick] (\x,{\d*\q})--++({1.45*\u},0);
+ }
+}
+\draw[->,BookGold,thick] (.6,2.5)--(2.4,2.5) node[above] {$U_\infty$};
+\node[above] at (6.6,1.95) {边界层外缘};
+\node[below] at (4.5,0) {静止平板};
+\end{tikzpicture}

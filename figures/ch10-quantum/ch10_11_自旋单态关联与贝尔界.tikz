@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+\begin{axis}[width=.94\linewidth,height=5.8cm,xlabel={方向夹角（度）},ylabel={关联 $E$},xmin=0,xmax=180,ymin=-1.05,ymax=1.05,xtick={0,45,90,135,180},grid=major,legend pos=north west,legend style={font=\small},tick label style={font=\small}]
+\addplot[BookBlue,very thick,domain=0:180,samples=90]{-cos(x)};
+\addlegendentry{量子单态}
+\addplot[BookGray,dashed,thick,domain=0:180,samples=2]{-1+2*x/180};
+\addlegendentry{一种局域模型}
+\end{axis}
+\end{tikzpicture}

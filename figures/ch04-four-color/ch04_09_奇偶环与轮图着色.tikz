@@ -1,0 +1,23 @@
+\begin{tikzpicture}[every node/.style={font=\small},vertex/.style={circle,draw=BookGray,thick,minimum size=6mm,inner sep=0pt}]
+\foreach \shift/\n/\captiontext in {0/4/{甲：偶数环},3.55/5/{乙：奇数环},7.1/5/{丙：轮图}}{
+ \begin{scope}[xshift=\shift cm]
+  \foreach \i in {1,...,\n}{
+   \coordinate (p\i) at ({90+360*(\i-1)/\n}:1.12);
+  }
+  \foreach \i in {1,...,\n}{
+   \pgfmathtruncatemacro{\j}{mod(\i,\n)+1}
+   \draw[BookGray,thick] (p\i)--(p\j);
+  }
+  \ifdim\shift pt>6pt
+   \foreach \i in {1,...,\n}{\draw[BookGray,thick] (0,0)--(p\i);}
+   \node[vertex,fill=gray!25] at (0,0) {4};
+  \fi
+  \foreach \i in {1,...,\n}{
+   \pgfmathtruncatemacro{\co}{ifthenelse(\i==5,3,mod(\i-1,2)+1)}
+   \ifcase\co\or\def\shade{BookBlue!22}\or\def\shade{BookGold!38}\or\def\shade{BookTeal!28}\fi
+   \node[vertex,fill=\shade] at (p\i) {\co};
+  }
+  \node at (0,-1.6) {\captiontext};
+ \end{scope}
+}
+\end{tikzpicture}

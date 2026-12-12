@@ -1,0 +1,45 @@
+\documentclass[UTF8,11pt,twoside,openany,fontset=none]{ctexbook}
+
+% 全书统一的宏包、字体、页面与视觉环境。
+% 修改排版时优先修改 config/，不要在章节文件中重复定义格式。
+\input{config/preamble}
+\input{config/layout}
+\input{config/boxes}
+
+% 本轮联合审阅第 14、15 章；整书验收前移除 includeonly 和临时章号设置。
+\includeonly{chapters/cosmos/ch14-universe,chapters/cosmos/ch15-unification}
+
+\begin{document}
+\frontmatter
+\input{frontmatter/titlepage}
+\input{frontmatter/preface}
+\tableofcontents
+
+\mainmatter
+\part{数学——数字与逻辑的边界}
+\include{chapters/mathematics/ch01-pi}
+\include{chapters/mathematics/ch02-primes}
+\include{chapters/mathematics/ch03-fermat}
+\include{chapters/mathematics/ch04-four-color}
+\include{chapters/mathematics/ch05-infinity}
+\include{chapters/mathematics/ch06-godel}
+\include{chapters/mathematics/ch07-p-np}
+
+\part{物理——自然界隐藏的规律}
+\include{chapters/physics/ch08-light}
+\include{chapters/physics/ch09-time}
+\include{chapters/physics/ch10-quantum}
+\include{chapters/physics/ch11-turbulence}
+
+\part{宇宙——人类尚未解开的谜题}
+\include{chapters/cosmos/ch12-black-holes}
+\include{chapters/cosmos/ch13-dark-matter}
+% 本轮连续两章审阅：第 14 章从正式章号 14 开始，第 15 章自然递增。
+\setcounter{chapter}{13}
+\include{chapters/cosmos/ch14-universe}
+\include{chapters/cosmos/ch15-unification}
+
+\backmatter
+\input{backmatter/closing}
+\input{backmatter/glossary}
+\end{document}

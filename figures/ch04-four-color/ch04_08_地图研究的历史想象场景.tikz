@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\clip (0,0) rectangle (11.6,4.6);
+\shade[top color=BookGray!70,bottom color=BookGold!45!black] (0,0) rectangle (11.6,4.6);
+\fill[BookGold!12] (.65,.5)--(8.9,.85)--(8.65,4.15)--(.9,3.85)--cycle;
+\begin{scope}[shift={(1.25,.95)},x=.95cm,y=.83cm]
+\fill[BookBlue!24] (0,0)--(2.2,.2)--(2.9,1.6)--(1.5,2.9)--(0,2.7)--cycle;
+\fill[BookTeal!30] (2.2,.2)--(4,.1)--(4.3,1.4)--(2.9,1.6)--cycle;
+\fill[BookGold!32] (1.5,2.9)--(2.9,1.6)--(4.3,1.4)--(4.1,3.05)--cycle;
+\fill[Plum!23] (4,.1)--(6.9,0)--(6.6,2.8)--(4.1,3.05)--(4.3,1.4)--cycle;
+\draw[BookGray,thick] (0,0)--(2.2,.2)--(4,.1)--(6.9,0)--(6.6,2.8)--(4.1,3.05)--(1.5,2.9)--(0,2.7)--cycle;
+\draw[BookGray,thick] (2.2,.2)--(2.9,1.6)--(1.5,2.9) (2.9,1.6)--(4.3,1.4)--(4.1,3.05) (4.3,1.4)--(4,.1);
+\end{scope}
+\foreach \y/\clr in {.9/BookBlue,1.65/BookTeal,2.4/BookGold,3.15/Plum}{
+ \draw[\clr!85!black,line width=5pt,line cap=round] (9.3,\y)--(10.85,\y+.2);
+ \fill[BookGold!60] (9.1,\y-.02)--(9.38,\y+.13)--(9.34,\y-.09)--cycle;
+}
+\end{tikzpicture}

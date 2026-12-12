@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+\begin{axis}[width=.43\linewidth,height=4.8cm,xmin=1,xmax=5,ymin=0,ymax=5.5,xlabel={$r/r_0$},ylabel={$M/M_0$},grid=major,tick label style={font=\small},label style={font=\small}]
+\addplot[BookBlue,thick] coordinates {(1,1)(5,5)};
+\end{axis}
+\begin{axis}[at={(.51\linewidth,0)},anchor=south west,width=.43\linewidth,height=4.8cm,xmin=1,xmax=5,ymin=0,ymax=1.05,xlabel={$r/r_0$},ylabel={$\rho/\rho_0$},grid=major,tick label style={font=\small},label style={font=\small}]
+\addplot[BookTeal,very thick,domain=1:5,samples=100]{1/x^2};
+\end{axis}
+\end{tikzpicture}

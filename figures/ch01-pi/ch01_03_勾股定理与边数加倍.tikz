@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=1.8]
+\coordinate (O) at (0,0);
+\coordinate (A) at (150:1);
+\coordinate (B) at (30:1);
+\coordinate (M) at (0,.5);
+\coordinate (P) at (0,1);
+\draw[gray!55] (0,0) circle (1);
+\fill[BookGold!20] (A)--(M)--(P)--cycle;
+\draw[BookBlue,thick] (A)--(B) node[pos=.73,below] {$s_n$};
+\draw[BookTeal,thick] (A)--(P)--(B);
+\draw[BookGray] (O)--(A) node[midway,below left] {$1$};
+\draw[BookGray] (O)--(P);
+\draw (0,.42)--(-.08,.42)--(-.08,.5);
+\foreach \p/\pos in {O/below,A/left,B/right,M/below right,P/above}
+ {\fill[BookGray] (\p) circle (.7pt) node[\pos] {$\p$};}
+\node[BookTeal,above left] at (-.44,.78) {$s_{2n}$};
+\end{tikzpicture}

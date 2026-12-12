@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[->,BookGray] (-.65,0)--(-.65,4.1) node[above] {$t$};
+\draw[BookGray,thick] (0,0)--(0,4);
+\draw[BookGray,thick] (5.1,0)--(5.1,4);
+\draw[->,BookBlue,thick] (0,.5)--(5.1,2);
+\draw[->,BookTeal,thick] (5.1,2)--(0,3.5);
+\foreach \x/\y in {0/.5,5.1/2,0/3.5}{\fill[BookGold] (\x,\y) circle (2.2pt);}
+\node[left] at (0,.5) {$t_1$};
+\node[left] at (0,3.5) {$t_2$};
+\node[right] at (5.1,2) {$t_B$};
+\node[below] at (0,0) {A 钟};
+\node[below] at (5.1,0) {B 钟};
+\node[above,BookGray] at (2.55,3.75) {时间向上（示意）};
+\end{tikzpicture}

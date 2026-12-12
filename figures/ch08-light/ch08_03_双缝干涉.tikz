@@ -1,0 +1,28 @@
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth]
+\draw[BookGray,line width=3pt] (3,-2)--(3,-.68);
+\draw[BookGray,line width=3pt] (3,-.52)--(3,.52);
+\draw[BookGray,line width=3pt] (3,.68)--(3,2);
+\foreach \x in {.6,1.4,2.2}{\draw[BookBlue!55] (\x,-1.6)--(\x,1.6);}
+\draw[BookBlue,->,thick] (.2,0)--(2.8,0);
+\node[font=\small,above] at (1.4,1.65) {相干入射光};
+\begin{scope}
+\clip (3,-2) rectangle (9,2);
+\foreach \r in {.5,1,1.5,2,2.5,3,3.5,4,4.5,5,5.5,6,6.5}{
+\draw[BookBlue!30] (3,.6) ++(-90:\r) arc(-90:90:\r);
+\draw[BookTeal!30] (3,-.6) ++(-90:\r) arc(-90:90:\r);
+}
+\end{scope}
+\fill[BookBlue] (3,.6) circle(1.5pt);
+\fill[BookTeal] (3,-.6) circle(1.5pt);
+\draw[BookGray,thick] (9,-2)--(9,2);
+\draw[BookBlue,thick] (3,.6)--(9,.9);
+\draw[BookTeal,thick] (3,-.6)--(9,.9);
+\fill (9,.9) circle(1.5pt) node[above left,font=\scriptsize] {$P$};
+\node[above,font=\small] at (3,2.05) {双缝};
+\node[above,font=\small] at (9.7,2.05) {屏幕条纹};
+\foreach \j in {0,...,39}{
+ \pgfmathsetmacro{\yy}{-2+\j*.1}
+ \pgfmathsetmacro{\cc}{100*(cos(180*\yy/.9))^2}
+ \fill[BookGold!\cc!black] (9.4,\yy) rectangle (10.2,\yy+.1);
+}
+\end{tikzpicture}

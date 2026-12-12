@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Stealth,x=.58cm,y=.58cm,every node/.style={font=\small}]
+\draw[->,BookGray] (-.5,0)--(6,0) node[right] {$x$（光年）};
+\draw[->,BookGray] (0,-.3)--(0,11.2) node[above] {$t$（年）};
+\draw[BookGray!35,dashed] (0,5)--(4,5)--(4,0);
+\draw[BookGray!35,dashed] (0,10)--(4,10);
+\draw[BookBlue,very thick] (0,0)--(0,10);
+\draw[BookTeal,very thick] (0,0)--(4,5)--(0,10);
+\foreach \x/\y/\lab in {0/0/出发,4/5/掉头,0/10/重逢}{
+ \fill[BookGold] (\x,\y) circle (2.3pt) node[right=3pt] {\lab};
+}
+\node[left] at (0,5) {5};
+\node[left] at (0,10) {10};
+\node[below] at (4,0) {4};
+\node[BookBlue,left] at (0,7.4) {地球};
+\node[BookTeal,right] at (2.5,2.65) {飞船};
+\end{tikzpicture}

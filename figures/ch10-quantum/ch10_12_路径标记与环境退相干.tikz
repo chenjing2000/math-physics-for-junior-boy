@@ -1,0 +1,9 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small},b/.style={draw=BookGray,rounded corners,align=center,inner sep=5pt,minimum height=.85cm}]
+\node[b,fill=BookBlue!8] (a) at (0,0) {$|L\rangle+|R\rangle$\\相干叠加};
+\node[b,fill=BookTeal!8] (b) at (0,-1.7) {$|L\rangle|e_L\rangle+|R\rangle|e_R\rangle$\\粒子与环境关联};
+\node[b] (c) at (-2.7,-3.6) {联合系统\\仍可相干演化};
+\node[b,fill=BookGold!10] (d) at (2.7,-3.6) {只测粒子\\干涉减弱或消失};
+\draw[->,BookGray] (a)--node[right,font=\scriptsize] {相互作用} (b);
+\draw[->,BookGray] (b)--(c);
+\draw[->,BookGray] (b)--(d);
+\end{tikzpicture}

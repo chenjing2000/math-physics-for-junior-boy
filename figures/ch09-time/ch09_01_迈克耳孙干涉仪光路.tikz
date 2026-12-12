@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\coordinate (B) at (0,0);
+\draw[BookGray,very thick] (-.32,-.32)--(.32,.32);
+\draw[BookGray,very thick] (-.62,2.8)--(.62,2.8);
+\draw[BookGray,very thick] (3.1,-.62)--(3.1,.62);
+\draw[->,BookGold,thick] (-3.6,0)--(-.38,0);
+\draw[->,BookBlue,thick] (-.09,.2)--(-.09,2.72);
+\draw[->,BookBlue,thick] (.09,2.72)--(.09,.2);
+\draw[->,BookTeal,thick] (.2,.09)--(3.02,.09);
+\draw[->,BookTeal,thick] (3.02,-.09)--(.2,-.09);
+\draw[->,BookBlue,thick] (-.09,-.2)--(-.09,-1.8);
+\draw[->,BookTeal,thick] (.09,-.2)--(.09,-1.8);
+\draw[BookGray,fill=BookGray!12] (-.7,-2.12) rectangle (.7,-1.8);
+\node[below] at (0,-2.12) {观察干涉条纹};
+\node[above] at (-2.1,0) {光源};
+\node[above] at (0,2.8) {反射镜};
+\node[right] at (3.1,0) {反射镜};
+\node[anchor=west] at (.45,-.43) {分束镜};
+\node[BookBlue,left] at (-.15,1.45) {$L$};
+\node[BookTeal,above] at (1.6,.12) {$L$};
+\end{tikzpicture}

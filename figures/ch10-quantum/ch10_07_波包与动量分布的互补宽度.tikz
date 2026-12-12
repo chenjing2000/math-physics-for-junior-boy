@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=.74cm,y=1cm,every node/.style={font=\small}]
+\foreach \row/\sx/\sp in {0/1.3/.38,1/.45/1.11}{
+ \begin{scope}[shift={(0,{-2.6*\row})}]
+ \draw[->,BookGray] (-2.5,0)--(2.5,0) node[right] {$x$};
+ \draw[BookBlue,thick,domain=-2.4:2.4,samples=80,variable=\q] plot ({\q},{1.5*exp(-\q*\q/(2*\sx*\sx))});
+ \begin{scope}[shift={(6.6,0)}]
+ \draw[->,BookGray] (-2.5,0)--(2.5,0) node[right] {$p$};
+ \draw[BookTeal,thick,domain=-2.4:2.4,samples=80,variable=\q] plot ({\q},{1.5*exp(-\q*\q/(2*\sp*\sp))});
+ \end{scope}
+ \end{scope}
+}
+\node at (0,2) {位置分布};
+\node at (6.6,2) {动量分布};
+\end{tikzpicture}

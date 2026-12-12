@@ -1,0 +1,82 @@
+% XeLaTeX 专用字体与宏包设置。
+\usepackage{fontspec}
+\usepackage{xeCJK}
+
+\setmainfont{Source Serif 4}[Ligatures=TeX,Numbers=Lining]
+\setsansfont{Source Sans 3}[Ligatures=TeX]
+\setmonofont{JetBrains Mono}
+% 中文正文采用 Windows 宋体；中文粗体使用黑体，不使用合成粗体或斜体。
+\setCJKmainfont{SimSun}[BoldFont={SimHei}]
+\setCJKsansfont{Source Han Sans SC}
+\setCJKmonofont{Source Han Sans SC}
+% fontset=none 时显式定义 ctex 的中文标题字体族。
+\setCJKfamilyfont{zhhei}{Source Han Sans SC}
+\setCJKfamilyfont{zhsong}{SimSun}[BoldFont={SimHei}]
+
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\setmathfont{Latin Modern Math}
+
+\usepackage[dvipsnames,svgnames]{xcolor}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{siunitx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.pathreplacing,patterns}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[most]{tcolorbox}
+\usepackage{caption}
+\usepackage{csquotes}
+
+\usepackage[
+  backend=biber,
+  style=authoryear,
+  sorting=nyt,
+  maxcitenames=2,
+  maxbibnames=99,
+  giveninits=true,
+  uniquename=init
+]{biblatex}
+\addbibresource{bibliography/references.bib}
+% 访问日期仅用于来源记录，不作为出版年份或引用年份的回退值。
+\DeclareLabeldate{%
+  \field{date}
+  \field{year}
+  \literal{nodate}
+}
+% xurl 在 biblatex 之后加载，启用文献 URL 断行设置。
+\usepackage{xurl}
+
+\usepackage{hyperref}
+\hypersetup{
+  unicode=true,
+  colorlinks=true,
+  linkcolor=MidnightBlue,
+  citecolor=DarkGreen,
+  urlcolor=MidnightBlue,
+  pdftitle={从一个问题开始：数学与物理的探索之旅}
+}
+\usepackage[nameinlink,noabbrev]{cleveref}
+% 中文正文中的交叉引用与图表标题使用一致的名称。
+\crefname{figure}{图}{图}
+\Crefname{figure}{图}{图}
+\crefname{table}{表}{表}
+\Crefname{table}{表}{表}
+
+% 参考文献采用独立的紧凑排版，不影响正文。
+\renewcommand*{\bibfont}{%
+  \normalfont\small\setstretch{1.15}\raggedright\urlstyle{same}%
+}
+% 仅在本章已有引用或延伸阅读时调用。
+\newcommand{\chapterreferences}{%
+  \begingroup
+  \setlength{\bibitemsep}{0.35em}%
+  \setlength{\bibparsep}{0pt}%
+  \printbibliography[heading=subbibliography,title={参考资料与延伸阅读}]%
+  \endgroup
+}

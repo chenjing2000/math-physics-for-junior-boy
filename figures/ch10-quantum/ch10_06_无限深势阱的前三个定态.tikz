@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=3.1cm,y=.67cm,every node/.style={font=\small}]
+\foreach \n in {1,2,3}{
+ \begin{scope}[shift={(0,{-4*(\n-1)})}]
+ \draw[BookGray] (0,-1.6)--(0,1.6) (1,-1.6)--(1,1.6);
+ \draw[BookGray!55] (0,0)--(1,0);
+ \draw[BookBlue,thick,domain=0:1,samples=60,variable=\q] plot ({\q},{sqrt(2)*sin(180*\n*\q)});
+ \node[anchor=east] at (-.12,0) {$n=\n$};
+ \begin{scope}[shift={(1.55,-.8)}]
+ \draw[BookGray] (0,0)--(1,0);
+ \draw[BookGray] (0,0)--(0,2.3) (1,0)--(1,2.3);
+ \draw[BookTeal,thick,domain=0:1,samples=60,variable=\q] plot ({\q},{2*(sin(180*\n*\q))^2});
+ \end{scope}
+ \end{scope}
+}
+\node at (.5,2.15) {波函数};
+\node at (2.05,2.15) {概率密度};
+\node at (.5,-10.05) {$x/L$};
+\node at (2.05,-10.05) {$x/L$};
+\end{tikzpicture}

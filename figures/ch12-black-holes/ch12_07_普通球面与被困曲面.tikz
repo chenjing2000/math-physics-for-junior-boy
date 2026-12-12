@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\begin{scope}
+\draw[BookGray,thick] (0,0) circle (1);
+\draw[BookTeal,dashed] (0,0) circle (1.55);
+\draw[BookBlue,dashed] (0,0) circle (.52);
+\draw[->,BookTeal,thick] (1,0)--(1.55,0);
+\draw[->,BookBlue,thick] (-1,0)--(-.52,0);
+\node at (0,-1.95) {普通球面};
+\node[above] at (0,1.55) {一增一减};
+\end{scope}
+\begin{scope}[shift={(4.7,0)}]
+\draw[BookGray,thick] (0,0) circle (1);
+\draw[BookTeal,dashed] (0,0) circle (.76);
+\draw[BookBlue,dashed] (0,0) circle (.43);
+\draw[->,BookTeal,thick] (1,0)--(.76,0);
+\draw[->,BookBlue,thick] (-1,0)--(-.43,0);
+\node at (0,-1.95) {被困曲面};
+\node[above] at (0,1.55) {两族均减小};
+\end{scope}
+\end{tikzpicture}

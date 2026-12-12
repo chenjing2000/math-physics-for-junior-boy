@@ -1,0 +1,14 @@
+\begin{tikzpicture}
+\begin{axis}[width=.84\linewidth,height=6.3cm,axis equal image,
+ xmin=0,xmax=1.08,ymin=0,ymax=1.08,
+ xlabel={$x=a/c$},ylabel={$y=b/c$},
+ grid=major,grid style={gray!15},tick label style={font=\small},
+ legend style={draw=none,font=\small,at={(.96,.96)},anchor=north east}]
+\addplot[BookBlue,thick,domain=0:90,samples=181] ({cos(x)},{sin(x)});
+\addlegendentry{$x^2+y^2=1$}
+\addplot[BookGold,thick,dashed,domain=0:90,samples=181] ({max(0,cos(x))^(2/3)},{max(0,sin(x))^(2/3)});
+\addlegendentry{$x^3+y^3=1$}
+\addplot[BookBlue,only marks,mark=*,mark size=2pt] coordinates {(.6,.8) (.8,.6)};
+\node[BookBlue,font=\scriptsize,below left] at (axis cs:.6,.8) {$(3/5,4/5)$};
+\end{axis}
+\end{tikzpicture}

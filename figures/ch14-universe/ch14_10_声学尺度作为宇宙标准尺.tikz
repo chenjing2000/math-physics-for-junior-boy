@@ -1,0 +1,11 @@
+\begin{tikzpicture}[every node/.style={font=\small}]
+\draw[BookGray!60,dashed] (0,0) circle (1.35);
+\fill[BookBlue] (0,0) circle (3pt);
+\foreach \a in {15,60,105,160,215,270,315}{\fill[BookTeal] (\a:1.35) circle (2.2pt);}
+\draw[<->,BookGray] (0,0)--(1.35,0) node[midway,below] {$r_d$};
+\node[below] at (0,-1.6) {优选分离尺度};
+\begin{axis}[at={(2.2cm,-1.6cm)},anchor=south west,width=5.8cm,height=4.4cm,xmin=70,xmax=210,ymin=0,ymax=1.4,xlabel={共动分离（Mpc）},ylabel={相对相关量},ytick=\empty,xtick={100,150,200},label style={font=\small},tick label style={font=\small}]
+\addplot[BookBlue,thick,domain=70:210,samples=100]{.2+30/x+.65*exp(-((x-147)/12)^2)};
+\draw[BookGold,dashed] (axis cs:147,0)--(axis cs:147,1.2);
+\end{axis}
+\end{tikzpicture}

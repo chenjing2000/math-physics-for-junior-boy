@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1.58cm,y=.57cm,font=\small]
+\draw[BookGray!50] (0,0)--(6.283185,0);
+\draw[BookBlue,thick,domain=0:6.283185,samples=201,variable=\x] plot (\x,{sin(deg(3*\x))});
+\node[anchor=south west,font=\scriptsize] at (0,1.6) {第一种振荡};
+\begin{scope}[yshift=-2.28cm]
+\draw[BookGray!50] (0,0)--(6.283185,0);
+\draw[BookGold,thick,domain=0:6.283185,samples=201,variable=\x] plot (\x,{.45*sin(deg(11*\x+.8))});
+\node[anchor=south west,font=\scriptsize] at (0,1.6) {第二种振荡};
+\end{scope}
+\begin{scope}[yshift=-4.56cm]
+\draw[BookGray!50] (0,0)--(6.283185,0);
+\draw[BookTeal,thick,domain=0:6.283185,samples=201,variable=\x] plot (\x,{sin(deg(3*\x))+.45*sin(deg(11*\x+.8))});
+\node[anchor=south west,font=\scriptsize] at (0,1.6) {叠加};
+\end{scope}
+\end{tikzpicture}

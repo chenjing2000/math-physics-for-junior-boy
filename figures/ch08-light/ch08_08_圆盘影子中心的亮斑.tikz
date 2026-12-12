@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>=Latex,every node/.style={font=\small}]
+\coordinate (S) at (0,0); \coordinate (P) at (6.1,0);
+\draw[densely dashed,gray] (-.3,0)--(6.5,0);
+\draw[very thick,gray] (3,-1.15)--(3,1.15);
+\draw[gray,thick] (6.1,-1.65)--(6.1,1.65);
+\draw[BookGold,thick] (S)--(3,1.15)--(P);
+\draw[BookGold,thick] (S)--(3,-1.15)--(P);
+\fill[BookGold] (S) circle (2pt) node[below left] {$S$};
+\fill[BookGold] (P) circle (2pt) node[below right] {$P$};
+\node[above] at (3,1.2) {不透明圆盘};
+\node[above] at (6.1,1.65) {屏幕};
+\begin{scope}[shift={(8.3,0)}]
+\fill[gray!18] (0,0) circle (1.35);
+\fill[black!83] (0,0) circle (1.03);
+\draw[gray!50,line width=.7pt] (0,0) circle (1.08);
+\draw[gray!65,line width=.6pt] (0,0) circle (1.20);
+\fill[white] (0,0) circle (.105);
+\node[below] at (0,-1.45) {影子正视示意};
+\end{scope}
+\end{tikzpicture}

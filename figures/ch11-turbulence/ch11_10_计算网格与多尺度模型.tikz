@@ -1,0 +1,11 @@
+\begin{tikzpicture}[every node/.style={font=\small}]
+\foreach \off/\step/\lab in {0/.9/较粗网格,5/.3/较细网格}{
+ \begin{scope}[shift={(\off,0)}]
+ \draw[BookGray!45,step=\step] (0,0) grid (3.6,3.6);
+ \draw[BookGray,thick] (0,0) rectangle (3.6,3.6);
+ \draw[->,BookBlue,very thick] (1.8,.85) arc[start angle=-90,end angle=230,radius=.95];
+ \draw[->,BookTeal,thick] (2.75,2.55) arc[start angle=-90,end angle=230,radius=.26];
+ \node at (1.8,-.55) {\lab};
+ \end{scope}
+}
+\end{tikzpicture}

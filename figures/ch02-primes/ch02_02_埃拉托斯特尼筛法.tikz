@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=.71cm,y=.55cm]
+  \foreach \n in {1,...,100}{
+    \pgfmathtruncatemacro{\xx}{mod(\n-1,10)}
+    \pgfmathtruncatemacro{\yy}{-floor((\n-1)/10)}
+    \node[draw=gray!18,fill=gray!8,text=gray!80!black,
+          minimum width=.65cm,minimum height=.5cm,font=\small] at (\xx,\yy) {\n};
+  }
+  \node[draw=BookGold,fill=BookGold!15,minimum width=.65cm,minimum height=.5cm,font=\small] at (0,0) {1};
+  \foreach \n in {2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97}{
+    \pgfmathtruncatemacro{\xx}{mod(\n-1,10)}
+    \pgfmathtruncatemacro{\yy}{-floor((\n-1)/10)}
+    \node[fill=BookBlue,text=white,minimum width=.65cm,minimum height=.5cm,font=\small] at (\xx,\yy) {\n};
+  }
+  \node[font=\small,text=BookBlue,anchor=west] at (0,-10) {25 个质数};
+\end{tikzpicture}

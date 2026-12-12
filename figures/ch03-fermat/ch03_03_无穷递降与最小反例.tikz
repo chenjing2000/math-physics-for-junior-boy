@@ -1,0 +1,10 @@
+\begin{tikzpicture}[>=Stealth,font=\small,
+ item/.style={draw=BookBlue,fill=BookBlue!5,rounded corners,minimum height=9mm,align=center}]
+\node[item,minimum width=9cm] (a) at (0,0) {假设存在正整数解};
+\node[item,minimum width=7cm] (b) at (0,-1.35) {选择尺度最小的正整数解};
+\node[item,minimum width=5.2cm] (c) at (0,-2.7) {构造尺度更小的解};
+\node[draw=BookGold,fill=BookGold!10,rounded corners,align=center,minimum width=4.2cm,minimum height=9mm] (d) at (0,-4.05) {与最小性矛盾};
+\draw[->,thick,BookGray] (a)--(b);
+\draw[->,thick,BookGray] (b)--(c);
+\draw[->,thick,BookGray] (c)--(d);
+\end{tikzpicture}

@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\node[anchor=east] at (-.6,0) {自然数};
+\node[anchor=east] at (-.6,-1.4) {偶数};
+\foreach \i in {1,...,6}{
+ \pgfmathtruncatemacro{\j}{2*\i}
+ \node[draw=BookBlue,fill=BookBlue!8,rounded corners,minimum size=7mm] (a\i) at ({(\i-1)*1.18},0) {$\i$};
+ \node[draw=BookTeal,fill=BookTeal!8,rounded corners,minimum size=7mm] (b\i) at ({(\i-1)*1.18},-1.4) {$\j$};
+ \draw[->,BookGray] (a\i)--(b\i);
+}
+\node at (7.08,0) {$\cdots$};
+\node at (7.08,-1.4) {$\cdots$};
+\node[BookGray] at (3,-2.1) {配对规则：乘以 2};
+\end{tikzpicture}

@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\draw[BookGray,thick] (0,3.2)--(0,0)--(3.05,0)--(3.05,1.1);
+\draw[BookGray,thick] (3.05,1.7)--(3.05,3.2);
+\fill[BookBlue!9] (.03,.03) rectangle (3.02,2.65);
+\draw[BookBlue] (0,2.65)--(3.05,2.65);
+\draw[BookGray,thick] (3.05,1.7)--(3.65,1.55)--(9,1.55);
+\draw[BookGray,thick] (3.05,1.1)--(3.65,1.25)--(9,1.25);
+\draw[BookTeal,very thick,->] (1.6,3.45)--(1.6,1.4)--(3.6,1.4);
+\draw[BookTeal,thick] (3.6,1.4)--(8.65,1.4);
+\node[above] at (1.6,3.45) {染料};
+\node at (1.3,.48) {储水箱};
+\node[above] at (5.5,1.55) {玻璃管};
+\draw[BookGray,thick] (8.35,1.16)--(8.65,1.64)--(8.65,1.16)--(8.35,1.64)--cycle;
+\node[above] at (8.5,1.72) {阀门};
+\draw[->,BookBlue] (5.5,2.35)--(7.2,2.35) node[midway,above] {水流};
+\begin{scope}[shift={(0,-1.3)}]
+\foreach \y/\lab in {0/低流速,-1.05/较高流速}{
+ \draw[BookGray,thick] (2,\y+.35)--(9,\y+.35) (2,\y-.35)--(9,\y-.35);
+ \node[anchor=east] at (1.8,\y) {\lab};
+}
+\draw[BookTeal,thick] (2,0)--(9,0);
+\fill[BookTeal!12] (4,-1.38) rectangle (9,-.72);
+\draw[BookTeal,thick] (2,-1.05)--(3.4,-1.05);
+\draw[BookTeal,thick,domain=3.4:9,samples=100,variable=\q] plot ({\q},{-1.05+.27*(1-exp(-(\q-3.4)))*sin(380*\q+35*sin(190*\q))});
+\end{scope}
+\end{tikzpicture}

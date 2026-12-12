@@ -1,0 +1,15 @@
+\begin{tikzpicture}[every node/.style={font=\small},p/.style={draw=BookGray!65,rounded corners=2pt,minimum width=1.35cm,minimum height=.62cm,inner sep=2pt}]
+\foreach \x/\lab in {0/第一代,1.55/第二代,3.1/第三代}{\node at (\x,1.1) {\lab};}
+\foreach \x/\a/\b/\c/\d in {0/u/d/e/\nu_e,1.55/c/s/\mu/\nu_\mu,3.1/t/b/\tau/\nu_\tau}{
+\node[p,fill=BookBlue!10] at (\x,0) {$\a$};
+\node[p,fill=BookBlue!10] at (\x,-.82) {$\b$};
+\node[p,fill=BookTeal!10] at (\x,-1.8) {$\c$};
+\node[p,fill=BookTeal!10] at (\x,-2.62) {$\d$};
+}
+\node[anchor=east] at (-.82,-.41) {夸克};
+\node[anchor=east] at (-.82,-2.2) {轻子};
+\node at (5.4,1.1) {规范玻色子};
+\foreach \y/\s in {0/\gamma,-.82/g,-1.64/W^\pm,-2.46/Z}{\node[p,fill=BookGold!15] at (5.4,\y) {$\s$};}
+\node[p,fill=BookGray!12] at (5.4,-3.48) {$H$};
+\node[anchor=east] at (4.62,-3.48) {希格斯};
+\end{tikzpicture}

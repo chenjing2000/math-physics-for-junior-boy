@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+\begin{axis}[width=.94\linewidth,height=5.7cm,xlabel={蒸发进程（示意）},ylabel={辐射细粒度熵（相对值）},xmin=0,xmax=1,ymin=0,ymax=1.05,xtick={0,.5,1},xticklabels={开始,中途,结束},ytick=\empty,legend pos=north west,legend style={font=\small}]
+\addplot[BookGold,dashed,thick] coordinates {(0,0)(1,1)};
+\addlegendentry{简单半经典预期}
+\addplot[BookBlue,very thick] coordinates {(0,0)(.5,.5)(1,0)};
+\addlegendentry{理想幺正预期}
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>=Stealth]
+\begin{scope}
+ \fill[BookBlue!5] (0,0) circle (1);
+ \draw[BookBlue,line width=1.2pt] (0,0) circle (1);
+ \draw[BookGold,<->,thick] (-1,0)--(1,0)
+   node[midway,below=3pt,fill=white,inner sep=1pt] {$d$};
+ \fill[BookGray] (0,0) circle (1.2pt);
+ \node[BookBlue,above] at (0,1) {周长 $C$};
+\end{scope}
+\begin{scope}[xshift=5cm]
+ \fill[BookBlue!5] (0,0) circle (2);
+ \draw[BookBlue,line width=1.2pt] (0,0) circle (2);
+ \draw[BookGold,<->,thick] (-2,0)--(2,0)
+   node[midway,below=3pt,fill=white,inner sep=1pt] {$2d$};
+ \fill[BookGray] (0,0) circle (1.2pt);
+ \node[BookBlue,above] at (0,2) {周长 $2C$};
+\end{scope}
+\node[font=\small] at (0,-2.6) {原来的圆};
+\node[font=\small] at (5,-2.6) {放大两倍};
+\end{tikzpicture}
