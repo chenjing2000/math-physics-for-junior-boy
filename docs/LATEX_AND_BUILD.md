@@ -110,9 +110,9 @@ xelatex main.tex
 
 第一次编译可能出现交叉引用尚未解析的提示；完成上述编译序列后再检查最终日志。
 
-## 当前编译目标与整书复验门槛（2026-12-11）
+## 当前编译目标与整书复验门槛（2026-12-12）
 
-当前开发分支仍启用 \includeonly{chapters/cosmos/ch14-universe,chapters/cosmos/ch15-unification}，在第 14 章前临时设置 \setcounter{chapter}{13}。用户同步后直接在 VSCode 编译 main.tex；日常交付仅说明目标章节，不重复提供终端编译命令。第 14 章图宽与章标题已局部整改，待 Windows 复验。进入整书验收之前不要擅自切换完整模式。
+用户确认进入R7，当前main.tex已移除临时includeonly与chapter计数器，恢复全部15章及前后置内容。同步后先在VSCode执行 LaTeX Workshop: Clean up auxiliary files，再完整编译根目录main.tex，确保XeLaTeX/Biber完整运行并收敛。若仍残留旧章节aux，应清除生成的辅助文件（不删除正文或图源）。提交整书PDF、最终main.log与main.blg供验收。
 
 正式整书验收时移除 includeonly 和所有临时 chapter 计数器；清理旧辅助文件并通过完整编译链重建目录、书签、页码、图表号和文献。检查全部页面及最终日志。局部 PDF 中的累计页码与旧目录不可作为完整结果。
 
